@@ -97,13 +97,13 @@
 | P053 | `/besoins/assurance-apres-resiliation/` | Besoins professionnels | 09 | secondaire | **VALIDÉ** | — |
 | P054 | `/besoins/renouvellement-assurance-professionnelle/` | Besoins professionnels | 09 | secondaire | **VALIDÉ** | — |
 | P055 | `/besoins/assurance-multi-etablissements/` | Besoins professionnels | 09 | secondaire | **VALIDÉ** | — |
-| P056 | `/conseils/` | Conseils & informations | 10 | PRINCIPALE | PRÉSENTÉ | — |
-| P057 | `/conseils/assurances-obligatoires/` | Conseils & informations | 10 | secondaire | PRÉSENTÉ | — |
-| P058 | `/conseils/prix-assurance-pro/` | Conseils & informations | 10 | secondaire | PRÉSENTÉ | — |
-| P059 | `/conseils/rc-pro-ou-multirisque/` | Conseils & informations | 10 | secondaire | PRÉSENTÉ | — |
-| P060 | `/conseils/prevention-risques/` | Conseils & informations | 10 | secondaire | PRÉSENTÉ | — |
-| P061 | `/conseils/faq/` | Conseils & informations | 10 | PRINCIPALE | PRÉSENTÉ | — |
-| P062 | `/conseils/glossaire/` | Conseils & informations | 10 | secondaire | PRÉSENTÉ | — |
+| P056 | `/conseils/` | Conseils & informations | 10 | PRINCIPALE | VALIDÉ | — |
+| P057 | `/conseils/assurances-obligatoires/` | Conseils & informations | 10 | secondaire | VALIDÉ | — |
+| P058 | `/conseils/prix-assurance-pro/` | Conseils & informations | 10 | secondaire | VALIDÉ | — |
+| P059 | `/conseils/rc-pro-ou-multirisque/` | Conseils & informations | 10 | secondaire | VALIDÉ | — |
+| P060 | `/conseils/prevention-risques/` | Conseils & informations | 10 | secondaire | VALIDÉ | — |
+| P061 | `/conseils/faq/` | Conseils & informations | 10 | PRINCIPALE | VALIDÉ | — |
+| P062 | `/conseils/glossaire/` | Conseils & informations | 10 | secondaire | VALIDÉ | — |
 | P063 | `/informations/` | Conseils & informations | 11 | PRINCIPALE | EN ATTENTE | — |
 | P064 | `/informations/qui-sommes-nous/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
 | P065 | `/informations/fonctionnement/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
