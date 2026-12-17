@@ -17,8 +17,8 @@
 
 | Lot | Pages | Thème | Statut | Date de validation |
 |-----|-------|-------|--------|--------------------|
-| 01 | 6 | Pages piliers & conversion | EN ATTENTE DE VALIDATION | — (présenté le 2026-12-17) |
-| 02 | 5 | Entreprises — profils dirigeants | EN ATTENTE | — |
+| 01 | 6 | Pages piliers & conversion | **VALIDÉ** | 2026-12-17 — PR #1 fusionnée |
+| 02 | 5 | Entreprises — profils dirigeants | **VALIDÉ** | 2026-12-17 — PR #2 |
 | 03 | 9 | Santé & protection sociale | EN ATTENTE | — |
 | 04 | 6 | Épargne & retraite | EN ATTENTE | — |
 | 05 | 5 | Responsabilités — RC Pro & cyber | EN ATTENTE | — |
@@ -42,17 +42,17 @@
 
 | ID | URL | Catégorie | Lot | Page clé | Statut | Anomalie visuelle connue |
 |----|-----|-----------|-----|----------|--------|--------------------------|
-| P001 | `/` | Accueil | 01 | PRINCIPALE | PRÉSENTÉ | RÉSOLU : ALT image 3 mécaniciens corrigé ; hero vérifié exact (faux positif d'audit) |
-| P002 | `/assurances/` | Assurances professionnelles | 01 | PRINCIPALE | PRÉSENTÉ | RÉSOLU : ALT « conseillère » → conseiller |
-| P003 | `/contact/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
-| P004 | `/contact/devis/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
-| P005 | `/contact/diagnostic-assurances/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
-| P006 | `/contact/rappel/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
-| P007 | `/entreprises/` | Profils entreprises | 02 | PRINCIPALE | EN ATTENTE | — |
-| P008 | `/entreprises/creation-entreprise/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
-| P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
-| P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
-| P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
+| P001 | `/` | Accueil | 01 | PRINCIPALE | **VALIDÉ** | RÉSOLU : ALT image 3 mécaniciens corrigé ; hero vérifié exact (faux positif d'audit) |
+| P002 | `/assurances/` | Assurances professionnelles | 01 | PRINCIPALE | **VALIDÉ** | RÉSOLU : ALT « conseillère » → conseiller |
+| P003 | `/contact/` | Conversion & formulaires | 01 | PRINCIPALE | **VALIDÉ** | — |
+| P004 | `/contact/devis/` | Conversion & formulaires | 01 | PRINCIPALE | **VALIDÉ** | — |
+| P005 | `/contact/diagnostic-assurances/` | Conversion & formulaires | 01 | PRINCIPALE | **VALIDÉ** | — |
+| P006 | `/contact/rappel/` | Conversion & formulaires | 01 | PRINCIPALE | **VALIDÉ** | — |
+| P007 | `/entreprises/` | Profils entreprises | 02 | PRINCIPALE | **VALIDÉ** | — |
+| P008 | `/entreprises/creation-entreprise/` | Profils entreprises | 02 | secondaire | **VALIDÉ** | — |
+| P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | secondaire | **VALIDÉ** | — |
+| P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | secondaire | **VALIDÉ** | — |
+| P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | secondaire | **VALIDÉ** | — |
 | P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | PRINCIPALE | EN ATTENTE | — |
 | P013 | `/assurances/sante-prevoyance/sante-independants/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
 | P014 | `/assurances/sante-prevoyance/prevoyance-independants/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
@@ -160,13 +160,16 @@
 |------|-----|----------|--------------|
 | 2026-12-17 | — | Plan de 18 lots validé par l'utilisateur | Inventaire P001→P111 approuvé |
 | 2026-12-17 | 01 | Présenté — EN ATTENTE DE VALIDATION | Audit, corrections ALT, enrichissements, SEO, CTA, contrôles techniques effectués |
+| 2026-12-17 | 01 | **VALIDÉ** par l'utilisateur (PR + fusion demandés) | Commit d166c7f, PR #1 fusionnée sur main |
+| 2026-12-17 | 02 | Présenté — EN ATTENTE DE VALIDATION | 5 pages enrichies, contrôles OK (610 liens) |
+| 2026-12-17 | 02 | **VALIDÉ** par l'utilisateur | PR + fusion demandées, puis lot 03 |
 
 ## Progression éditoriale (à compléter lot par lot)
 
 | Lot | Pages traitées | Titres/SEO | Contenus ajoutés | CTA | Images/ALT | Tests | Rapport présenté |
 |-----|----------------|------------|------------------|-----|------------|-------|------------------|
 | 01 | 6/6 | 6 H1 revus (longueurs 41–56 c., conforme au site), 6 meta descriptions réécrites, 6 FAQPage JSON-LD ajoutés (BreadcrumbList préservés ×5) | 7 nouvelles sections (2 accueil, 1 tableau comparatif, 5 pédagogiques), tableau 8 familles d'assurance, 16 questions FAQ ajoutées (30 au total), 2 blocs sources Service-Public/Légifrance | 18 CTA (3/page, formulations diversifiées, destinations vérifiées) | 2 ALT corrigés (home-business-needs 3 mécaniciens, assurances-business-risk-review conseiller), 1 ALT hero vérifié exact (faux positif d'audit) | Contrôles OK : équilibre des balises, H1 unique, liens internes 0 mort, JSON-LD valides, FAQ visible = JSON-LD, numérotation sections unique, alt non vides |
-| 02 | 0/5 | — | — | — | — | — | — |
+| 02 | 5/5 | 4 H1 enrichis (1 conservé), 2 titles resserrés (≤75), 5 FAQPage JSON-LD ajoutés | +13 questions FAQ (26 au total), 4 blocs sources (F23668, F23667, F33754, INPI) | 15 CTA (3/page), 3 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : balises, H1 uniques, 0 lien mort (610), FAQ visible = JSON-LD, titles ≤75 |
 | 03 | 0/9 | — | — | — | — | — | — |
 | 04 | 0/6 | — | — | — | — | — | — |
 | 05 | 0/5 | — | — | — | — | — | — |
