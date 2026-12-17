@@ -19,7 +19,7 @@
 |-----|-------|-------|--------|--------------------|
 | 01 | 6 | Pages piliers & conversion | **VALIDÉ** | 2026-12-17 — PR #1 fusionnée |
 | 02 | 5 | Entreprises — profils dirigeants | **VALIDÉ** | 2026-12-17 — PR #2 |
-| 03 | 9 | Santé & protection sociale | EN ATTENTE | — |
+| 03 | 9 | Santé & protection sociale | **VALIDÉ** | 2026-12-17 — PR #3 |
 | 04 | 6 | Épargne & retraite | EN ATTENTE | — |
 | 05 | 5 | Responsabilités — RC Pro & cyber | EN ATTENTE | — |
 | 06 | 9 | Multirisque professionnel | EN ATTENTE | — |
@@ -53,15 +53,15 @@
 | P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | secondaire | **VALIDÉ** | — |
 | P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | secondaire | **VALIDÉ** | — |
 | P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | secondaire | **VALIDÉ** | — |
-| P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | PRINCIPALE | EN ATTENTE | — |
-| P013 | `/assurances/sante-prevoyance/sante-independants/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
-| P014 | `/assurances/sante-prevoyance/prevoyance-independants/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
-| P015 | `/assurances/sante-prevoyance/prevoyance-dirigeant/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
-| P016 | `/assurances/sante-prevoyance/prevoyance-collective/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | Équipe médicale → scène RH |
-| P017 | `/assurances/sante-prevoyance/mutuelle-collective/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
-| P018 | `/assurances/sante-prevoyance/protection-sociale-collective/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
-| P019 | `/assurances/sante-prevoyance/loi-madelin/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
-| P020 | `/assurances/protection-sociale/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | PRINCIPALE | **VALIDÉ** | — |
+| P013 | `/assurances/sante-prevoyance/sante-independants/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | — |
+| P014 | `/assurances/sante-prevoyance/prevoyance-independants/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | Réponse carence enrichie (source Ameli) |
+| P015 | `/assurances/sante-prevoyance/prevoyance-dirigeant/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | — |
+| P016 | `/assurances/sante-prevoyance/prevoyance-collective/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | RÉSOLU : équipe médicale → scène RH générée (différents métiers) |
+| P017 | `/assurances/sante-prevoyance/mutuelle-collective/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | — |
+| P018 | `/assurances/sante-prevoyance/protection-sociale-collective/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | — |
+| P019 | `/assurances/sante-prevoyance/loi-madelin/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | — |
+| P020 | `/assurances/protection-sociale/` | Santé & protection sociale | 03 | secondaire | **VALIDÉ** | — |
 | P021 | `/assurances/epargne-retraite/` | Épargne & retraite | 04 | PRINCIPALE | EN ATTENTE | — |
 | P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | secondaire | EN ATTENTE | — |
 | P023 | `/assurances/epargne-retraite/per-individuel/` | Épargne & retraite | 04 | secondaire | EN ATTENTE | — |
@@ -163,6 +163,7 @@
 | 2026-12-17 | 01 | **VALIDÉ** par l'utilisateur (PR + fusion demandés) | Commit d166c7f, PR #1 fusionnée sur main |
 | 2026-12-17 | 02 | Présenté — EN ATTENTE DE VALIDATION | 5 pages enrichies, contrôles OK (610 liens) |
 | 2026-12-17 | 02 | **VALIDÉ** par l'utilisateur | PR + fusion demandées, puis lot 03 |
+| 2026-12-17 | 03 | **VALIDÉ** par l'utilisateur | Rapport A–F ; image RH générée et intégrée ; +18 FAQ, 27 CTA, 4 sources, 9 FAQPage ; PR + fusion |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -170,7 +171,7 @@
 |-----|----------------|------------|------------------|-----|------------|-------|------------------|
 | 01 | 6/6 | 6 H1 revus (longueurs 41–56 c., conforme au site), 6 meta descriptions réécrites, 6 FAQPage JSON-LD ajoutés (BreadcrumbList préservés ×5) | 7 nouvelles sections (2 accueil, 1 tableau comparatif, 5 pédagogiques), tableau 8 familles d'assurance, 16 questions FAQ ajoutées (30 au total), 2 blocs sources Service-Public/Légifrance | 18 CTA (3/page, formulations diversifiées, destinations vérifiées) | 2 ALT corrigés (home-business-needs 3 mécaniciens, assurances-business-risk-review conseiller), 1 ALT hero vérifié exact (faux positif d'audit) | Contrôles OK : équilibre des balises, H1 unique, liens internes 0 mort, JSON-LD valides, FAQ visible = JSON-LD, numérotation sections unique, alt non vides |
 | 02 | 5/5 | 4 H1 enrichis (1 conservé), 2 titles resserrés (≤75), 5 FAQPage JSON-LD ajoutés | +13 questions FAQ (26 au total), 4 blocs sources (F23668, F23667, F33754, INPI) | 15 CTA (3/page), 3 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : balises, H1 uniques, 0 lien mort (610), FAQ visible = JSON-LD, titles ≤75 |
-| 03 | 0/9 | — | — | — | — | — | — |
+| 03 | 9/9 | 8 H1 enrichis (1 conservé, 41–61 c.), 9 meta ≤ 165, 9 FAQPage JSON-LD ajoutés (BreadcrumbList préservés ×9) | +18 questions FAQ (6/page, 54 au total sur le lot), réponse « carence » enrichie avec source Ameli (3 jours, 12 mois d'affiliation) | 27 CTA (3/page, libellés uniques par page), 4 blocs sources (Ameli IJ, F33754 ×3) | 1 image remplacée : prevoyance-collective → scène RH générée 1264×848 (métiers variés, photoréaliste ; ancien fichier conservé sur disque) | Contrôles OK : 112 fichiers, 13 884 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 9 pages + image en HTTP 200 |
 | 04 | 0/6 | — | — | — | — | — | — |
 | 05 | 0/5 | — | — | — | — | — | — |
 | 06 | 0/9 | — | — | — | — | — | — |
