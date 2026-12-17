@@ -1,0 +1,185 @@
+# SUIVI D'OPTIMISATION — 111 PAGES COMPARATEUR PRO
+
+> Mission : transformation éditoriale, SEO, visuelle et commerciale du site Comparateur Pro.
+> Ce fichier est le suivi unique de progression. Mis à jour après chaque lot.
+> Règle : aucun lot suivant sans validation explicite de l'utilisateur.
+
+## Règles de la mission
+
+- Lots de **5 à 10 pages maximum**, regroupements thématiques.
+- Par lot : audit → corrections visuelles → enrichissement éditorial → SEO → conversion → tests → rapport → **validation utilisateur**.
+- **Ne pas refondre le design** : couleurs, typographies, composants, formulaires, URLs, JS et navigation conservés.
+- Aucune URL modifiée. Aucun témoignage/chiffre/partenaire inventé. Comparateur Pro = service de mise en relation, pas un assureur.
+- Sources officielles obligatoires pour toute donnée réglementaire (URSSAF, Ameli, Service-Public, BOFiP, Légifrance, BOSS) avec URL + date de consultation.
+- Audit visuel préalable livré dans `AUDIT_VISUEL_IMAGES.md` (aucune correction visuelle encore appliquée).
+
+## Statuts de lots
+
+| Lot | Pages | Thème | Statut | Date de validation |
+|-----|-------|-------|--------|--------------------|
+| 01 | 6 | Pages piliers & conversion | EN ATTENTE DE VALIDATION | — (présenté le 2026-12-17) |
+| 02 | 5 | Entreprises — profils dirigeants | EN ATTENTE | — |
+| 03 | 9 | Santé & protection sociale | EN ATTENTE | — |
+| 04 | 6 | Épargne & retraite | EN ATTENTE | — |
+| 05 | 5 | Responsabilités — RC Pro & cyber | EN ATTENTE | — |
+| 06 | 9 | Multirisque professionnel | EN ATTENTE | — |
+| 07 | 5 | Construction & protection juridique | EN ATTENTE | — |
+| 08 | 5 | Véhicules pro & activité professionnelle | EN ATTENTE | — |
+| 09 | 5 | Besoins professionnels | EN ATTENTE | — |
+| 10 | 7 | Conseils & guides | EN ATTENTE | — |
+| 11 | 9 | Informations & conformité | EN ATTENTE | — |
+| 12 | 5 | Assistance & accompagnement | EN ATTENTE | — |
+| 13 | 8 | Métiers — Artisans & BTP | EN ATTENTE | — |
+| 14 | 6 | Métiers — Commerce & distribution | EN ATTENTE | — |
+| 15 | 5 | Métiers — Hôtellerie, formation & associations | EN ATTENTE | — |
+| 16 | 5 | Métiers — Services conseil & digital | EN ATTENTE | — |
+| 17 | 5 | Métiers — Santé libéral & immobilier | EN ATTENTE | — |
+| 18 | 6 | Métiers — Industrie, transport & services | EN ATTENTE | — |
+
+**Répartition : 18 lots — 111 pages (6 à 9 pages par lot).**
+
+## Inventaire complet P001 → P111
+
+| ID | URL | Catégorie | Lot | Page clé | Statut | Anomalie visuelle connue |
+|----|-----|-----------|-----|----------|--------|--------------------------|
+| P001 | `/` | Accueil | 01 | PRINCIPALE | PRÉSENTÉ | RÉSOLU : ALT image 3 mécaniciens corrigé ; hero vérifié exact (faux positif d'audit) |
+| P002 | `/assurances/` | Assurances professionnelles | 01 | PRINCIPALE | PRÉSENTÉ | RÉSOLU : ALT « conseillère » → conseiller |
+| P003 | `/contact/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
+| P004 | `/contact/devis/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
+| P005 | `/contact/diagnostic-assurances/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
+| P006 | `/contact/rappel/` | Conversion & formulaires | 01 | PRINCIPALE | PRÉSENTÉ | — |
+| P007 | `/entreprises/` | Profils entreprises | 02 | PRINCIPALE | EN ATTENTE | — |
+| P008 | `/entreprises/creation-entreprise/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
+| P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
+| P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
+| P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | secondaire | EN ATTENTE | — |
+| P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | PRINCIPALE | EN ATTENTE | — |
+| P013 | `/assurances/sante-prevoyance/sante-independants/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P014 | `/assurances/sante-prevoyance/prevoyance-independants/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P015 | `/assurances/sante-prevoyance/prevoyance-dirigeant/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P016 | `/assurances/sante-prevoyance/prevoyance-collective/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | Équipe médicale → scène RH |
+| P017 | `/assurances/sante-prevoyance/mutuelle-collective/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P018 | `/assurances/sante-prevoyance/protection-sociale-collective/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P019 | `/assurances/sante-prevoyance/loi-madelin/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P020 | `/assurances/protection-sociale/` | Santé & protection sociale | 03 | secondaire | EN ATTENTE | — |
+| P021 | `/assurances/epargne-retraite/` | Épargne & retraite | 04 | PRINCIPALE | EN ATTENTE | — |
+| P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | secondaire | EN ATTENTE | — |
+| P023 | `/assurances/epargne-retraite/per-individuel/` | Épargne & retraite | 04 | secondaire | EN ATTENTE | — |
+| P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | secondaire | EN ATTENTE | — |
+| P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | secondaire | EN ATTENTE | — |
+| P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | secondaire | EN ATTENTE | — |
+| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | PRINCIPALE | EN ATTENTE | — |
+| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | MOYEN : image réception → scène d'intervention client |
+| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | — |
+| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | — |
+| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | Illustrations génériques à améliorer |
+| P032 | `/assurances/multirisque-pro/` | Assurances professionnelles | 06 | PRINCIPALE | EN ATTENTE | ÉLEVÉ : image chantier (doublon construction) à remplacer |
+| P033 | `/assurances/multirisque-pro/locaux-professionnels/` | Assurances professionnelles | 06 | PRINCIPALE | EN ATTENTE | — |
+| P034 | `/assurances/multirisque-pro/locaux-professionnels/bureaux/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
+| P035 | `/assurances/multirisque-pro/locaux-professionnels/entrepot/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
+| P036 | `/assurances/multirisque-pro/locaux-professionnels/local-commercial/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
+| P037 | `/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
+| P038 | `/assurances/multirisque-pro/locaux-professionnels/pno-professionnel/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
+| P039 | `/assurances/multirisque-pro/materiel-marchandises/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
+| P040 | `/assurances/multirisque-pro/perte-exploitation/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
+| P041 | `/assurances/construction/` | Assurances professionnelles | 07 | PRINCIPALE | EN ATTENTE | — |
+| P042 | `/assurances/construction/decennale/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
+| P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
+| P044 | `/assurances/construction/tous-risques-chantier/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
+| P045 | `/assurances/protection-juridique/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
+| P046 | `/assurances/vehicules-pro/` | Assurances professionnelles | 08 | PRINCIPALE | EN ATTENTE | — |
+| P047 | `/assurances/vehicules-pro/auto-utilitaire/` | Assurances professionnelles | 08 | secondaire | EN ATTENTE | — |
+| P048 | `/assurances/vehicules-pro/flotte-automobile/` | Assurances professionnelles | 08 | secondaire | EN ATTENTE | — |
+| P049 | `/assurances/vehicules-pro/marchandises-transportees/` | Assurances professionnelles | 08 | secondaire | EN ATTENTE | — |
+| P050 | `/assurances/activite-professionnelle/` | Assurances professionnelles | 08 | secondaire | EN ATTENTE | ALT électricien à corriger |
+| P051 | `/besoins/` | Besoins professionnels | 09 | PRINCIPALE | EN ATTENTE | — |
+| P052 | `/besoins/changer-assurance-professionnelle/` | Besoins professionnels | 09 | secondaire | EN ATTENTE | — |
+| P053 | `/besoins/assurance-apres-resiliation/` | Besoins professionnels | 09 | secondaire | EN ATTENTE | — |
+| P054 | `/besoins/renouvellement-assurance-professionnelle/` | Besoins professionnels | 09 | secondaire | EN ATTENTE | — |
+| P055 | `/besoins/assurance-multi-etablissements/` | Besoins professionnels | 09 | secondaire | EN ATTENTE | — |
+| P056 | `/conseils/` | Conseils & informations | 10 | PRINCIPALE | EN ATTENTE | — |
+| P057 | `/conseils/assurances-obligatoires/` | Conseils & informations | 10 | secondaire | EN ATTENTE | — |
+| P058 | `/conseils/prix-assurance-pro/` | Conseils & informations | 10 | secondaire | EN ATTENTE | — |
+| P059 | `/conseils/rc-pro-ou-multirisque/` | Conseils & informations | 10 | secondaire | EN ATTENTE | — |
+| P060 | `/conseils/prevention-risques/` | Conseils & informations | 10 | secondaire | EN ATTENTE | — |
+| P061 | `/conseils/faq/` | Conseils & informations | 10 | PRINCIPALE | EN ATTENTE | — |
+| P062 | `/conseils/glossaire/` | Conseils & informations | 10 | secondaire | EN ATTENTE | — |
+| P063 | `/informations/` | Conseils & informations | 11 | PRINCIPALE | EN ATTENTE | — |
+| P064 | `/informations/qui-sommes-nous/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P065 | `/informations/fonctionnement/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P066 | `/informations/partenaires-transparence/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P067 | `/informations/reclamations/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P068 | `/informations/mentions-legales/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P069 | `/informations/confidentialite/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P070 | `/informations/cookies/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P071 | `/informations/accessibilite/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P072 | `/assistance/` | Assistance & accompagnement | 12 | PRINCIPALE | EN ATTENTE | — |
+| P073 | `/assistance/qui-contacter-sinistre/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | ALT artisan à corriger |
+| P074 | `/assistance/suivi-demande/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | ALT personne à corriger |
+| P075 | `/assistance/attestations-contrats/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | — |
+| P076 | `/assistance/nous-contacter/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | — |
+| P077 | `/metiers/` | Assurances par métier | 13 | PRINCIPALE | EN ATTENTE | — |
+| P078 | `/metiers/artisanat/` | Assurances par métier | 13 | PRINCIPALE | EN ATTENTE | — |
+| P079 | `/metiers/artisanat/coiffure-esthetique/` | Assurances par métier | 13 | secondaire | EN ATTENTE | — |
+| P080 | `/metiers/btp/` | Assurances par métier | 13 | PRINCIPALE | EN ATTENTE | — |
+| P081 | `/metiers/btp/plombier/` | Assurances par métier | 13 | secondaire | EN ATTENTE | — |
+| P082 | `/metiers/btp/electricien/` | Assurances par métier | 13 | secondaire | EN ATTENTE | — |
+| P083 | `/metiers/btp/macon/` | Assurances par métier | 13 | secondaire | EN ATTENTE | — |
+| P084 | `/metiers/btp/peintre/` | Assurances par métier | 13 | secondaire | EN ATTENTE | — |
+| P085 | `/metiers/commerces/` | Assurances par métier | 14 | PRINCIPALE | EN ATTENTE | — |
+| P086 | `/metiers/commerces/boulangerie/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
+| P087 | `/metiers/commerces/commerce-alimentaire/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
+| P088 | `/metiers/commerce-de-gros/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
+| P089 | `/metiers/franchises/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
+| P090 | `/metiers/garages-automobile/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
+| P091 | `/metiers/hotellerie-restauration/` | Assurances par métier | 15 | PRINCIPALE | EN ATTENTE | — |
+| P092 | `/metiers/hotellerie-restauration/hotel/` | Assurances par métier | 15 | secondaire | EN ATTENTE | 2 images lit d'hôtel → préférer check-in |
+| P093 | `/metiers/hotellerie-restauration/restaurant/` | Assurances par métier | 15 | secondaire | EN ATTENTE | — |
+| P094 | `/metiers/formation/` | Assurances par métier | 15 | secondaire | EN ATTENTE | — |
+| P095 | `/metiers/associations/` | Assurances par métier | 15 | secondaire | EN ATTENTE | — |
+| P096 | `/metiers/services-conseil/` | Assurances par métier | 16 | PRINCIPALE | EN ATTENTE | — |
+| P097 | `/metiers/services-conseil/consultant/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
+| P098 | `/metiers/services-conseil/agence-communication/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
+| P099 | `/metiers/services-conseil/freelance-informatique/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
+| P100 | `/metiers/e-commerce/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
+| P101 | `/metiers/sante-professions-liberales/` | Assurances par métier | 17 | PRINCIPALE | EN ATTENTE | — |
+| P102 | `/metiers/sante-professions-liberales/professionnels-sante/` | Assurances par métier | 17 | secondaire | EN ATTENTE | — |
+| P103 | `/metiers/sante-professions-liberales/droit-chiffre/` | Assurances par métier | 17 | secondaire | EN ATTENTE | — |
+| P104 | `/metiers/immobilier/` | Assurances par métier | 17 | PRINCIPALE | EN ATTENTE | — |
+| P105 | `/metiers/immobilier/syndics-gestionnaires/` | Assurances par métier | 17 | secondaire | EN ATTENTE | — |
+| P106 | `/metiers/industrie/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
+| P107 | `/metiers/agriculture/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
+| P108 | `/metiers/transport-logistique/` | Assurances par métier | 18 | PRINCIPALE | EN ATTENTE | — |
+| P109 | `/metiers/transport-logistique/taxi-vtc/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
+| P110 | `/metiers/nettoyage/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
+| P111 | `/metiers/securite/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
+
+## Journal des validations
+
+| Date | Lot | Décision | Observations |
+|------|-----|----------|--------------|
+| 2026-12-17 | — | Plan de 18 lots validé par l'utilisateur | Inventaire P001→P111 approuvé |
+| 2026-12-17 | 01 | Présenté — EN ATTENTE DE VALIDATION | Audit, corrections ALT, enrichissements, SEO, CTA, contrôles techniques effectués |
+
+## Progression éditoriale (à compléter lot par lot)
+
+| Lot | Pages traitées | Titres/SEO | Contenus ajoutés | CTA | Images/ALT | Tests | Rapport présenté |
+|-----|----------------|------------|------------------|-----|------------|-------|------------------|
+| 01 | 6/6 | 6 H1 revus (longueurs 41–56 c., conforme au site), 6 meta descriptions réécrites, 6 FAQPage JSON-LD ajoutés (BreadcrumbList préservés ×5) | 7 nouvelles sections (2 accueil, 1 tableau comparatif, 5 pédagogiques), tableau 8 familles d'assurance, 16 questions FAQ ajoutées (30 au total), 2 blocs sources Service-Public/Légifrance | 18 CTA (3/page, formulations diversifiées, destinations vérifiées) | 2 ALT corrigés (home-business-needs 3 mécaniciens, assurances-business-risk-review conseiller), 1 ALT hero vérifié exact (faux positif d'audit) | Contrôles OK : équilibre des balises, H1 unique, liens internes 0 mort, JSON-LD valides, FAQ visible = JSON-LD, numérotation sections unique, alt non vides |
+| 02 | 0/5 | — | — | — | — | — | — |
+| 03 | 0/9 | — | — | — | — | — | — |
+| 04 | 0/6 | — | — | — | — | — | — |
+| 05 | 0/5 | — | — | — | — | — | — |
+| 06 | 0/9 | — | — | — | — | — | — |
+| 07 | 0/5 | — | — | — | — | — | — |
+| 08 | 0/5 | — | — | — | — | — | — |
+| 09 | 0/5 | — | — | — | — | — | — |
+| 10 | 0/7 | — | — | — | — | — | — |
+| 11 | 0/9 | — | — | — | — | — | — |
+| 12 | 0/5 | — | — | — | — | — | — |
+| 13 | 0/8 | — | — | — | — | — | — |
+| 14 | 0/6 | — | — | — | — | — | — |
+| 15 | 0/5 | — | — | — | — | — | — |
+| 16 | 0/5 | — | — | — | — | — | — |
+| 17 | 0/5 | — | — | — | — | — | — |
+| 18 | 0/6 | — | — | — | — | — | — |

@@ -425,6 +425,37 @@ h3 {
   color: var(--ink-soft);
 }
 
+/* Sections éditoriales de la page d'accueil : mêmes mesures que home-orientation,
+   pour intégrer FAQ et repères de risques sans altérer la composition existante. */
+.home-page .home-editorial {
+  width: min(100% - 2 * var(--gutter), 88rem);
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 5rem) 0 2.5rem;
+}
+
+.home-page .home-editorial h2 {
+  max-width: 24ch;
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 3.7vw, 3rem);
+  font-weight: 520;
+}
+
+.home-page .home-editorial > p:not(.section-note) {
+  max-width: 70ch;
+  color: var(--ink-soft);
+}
+
+.home-page .home-editorial .rich-list,
+.home-page .home-editorial .rich-faq,
+.home-page .home-editorial .editorial-source,
+.home-page .home-editorial .primary-cta {
+  margin-top: 1.6rem;
+}
+
+.home-page .home-editorial .primary-cta {
+  margin-bottom: 0.5rem;
+}
+
 /* Shared typography; the established homepage composition is preserved. */
 .home-page {
   background: var(--paper);
