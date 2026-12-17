@@ -23,7 +23,7 @@
 | 04 | 6 | Épargne & retraite | **VALIDÉ** | 2026-12-17 — PR #4 |
 | 05 | 5 | Responsabilités — RC Pro & cyber | **VALIDÉ** | 2026-12-17 — PR #5 |
 | 06 | 9 | Multirisque professionnel | **VALIDÉ** | 2026-12-17 — PR #6 |
-| 07 | 5 | Construction & protection juridique | EN ATTENTE | — |
+| 07 | 5 | Construction & protection juridique | **VALIDÉ** | 2026-12-17 — PR #7 |
 | 08 | 5 | Véhicules pro & activité professionnelle | EN ATTENTE | — |
 | 09 | 5 | Besoins professionnels | EN ATTENTE | — |
 | 10 | 7 | Conseils & guides | EN ATTENTE | — |
@@ -82,11 +82,11 @@
 | P038 | `/assurances/multirisque-pro/locaux-professionnels/pno-professionnel/` | Assurances professionnelles | 06 | secondaire | **VALIDÉ** | — |
 | P039 | `/assurances/multirisque-pro/materiel-marchandises/` | Assurances professionnelles | 06 | secondaire | **VALIDÉ** | — |
 | P040 | `/assurances/multirisque-pro/perte-exploitation/` | Assurances professionnelles | 06 | secondaire | **VALIDÉ** | — |
-| P041 | `/assurances/construction/` | Assurances professionnelles | 07 | PRINCIPALE | EN ATTENTE | — |
-| P042 | `/assurances/construction/decennale/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
-| P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
-| P044 | `/assurances/construction/tous-risques-chantier/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
-| P045 | `/assurances/protection-juridique/` | Assurances professionnelles | 07 | secondaire | EN ATTENTE | — |
+| P041 | `/assurances/construction/` | Assurances professionnelles | 07 | PRINCIPALE | **VALIDÉ** | — |
+| P042 | `/assurances/construction/decennale/` | Assurances professionnelles | 07 | secondaire | **VALIDÉ** | — |
+| P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | secondaire | **VALIDÉ** | — |
+| P044 | `/assurances/construction/tous-risques-chantier/` | Assurances professionnelles | 07 | secondaire | **VALIDÉ** | — |
+| P045 | `/assurances/protection-juridique/` | Assurances professionnelles | 07 | secondaire | **VALIDÉ** | — |
 | P046 | `/assurances/vehicules-pro/` | Assurances professionnelles | 08 | PRINCIPALE | EN ATTENTE | — |
 | P047 | `/assurances/vehicules-pro/auto-utilitaire/` | Assurances professionnelles | 08 | secondaire | EN ATTENTE | — |
 | P048 | `/assurances/vehicules-pro/flotte-automobile/` | Assurances professionnelles | 08 | secondaire | EN ATTENTE | — |
@@ -167,6 +167,7 @@
 | 2026-12-17 | 04 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +11 FAQ, 18 CTA, 4 sources, 6 FAQPage ; 0 anomalie image ; PR + fusion |
 | 2026-12-17 | 05 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +10 FAQ, 15 CTA, 3 sources, 5 FAQPage ; 2 anomalies image traitées ; PR + fusion |
 | 2026-12-17 | 06 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +17 FAQ, 27 CTA, 2 sources, 9 FAQPage ; 1 anomalie image ÉLEVÉE traitée ; PR + fusion |
+| 2026-12-17 | 07 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +10 FAQ, 15 CTA, 2 sources, 5 FAQPage ; 0 anomalie image ; PR + fusion |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -178,7 +179,7 @@
 | 04 | 6/6 | 5 H1 enrichis (1 déjà optimisé, 36–60 c.), 2 titles resserrés (≤75), 6 meta ≤ 165, 6 FAQPage JSON-LD ajoutés | +11 questions FAQ (6/page, 36 au total sur le lot), réponses sourcées Service-Public F15396/F36526 et economie.gouv.fr | 18 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 757 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 6 pages en HTTP 200 |
 | 05 | 5/5 | 4 H1 enrichis (1 conservé, 41–57 c.), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +10 questions FAQ (6/page, 30 au total sur le lot), réponses sourcées Légifrance L1142-2 et Cybermalveillance.gouv.fr | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | 2 anomalies traitées : image réception → orphelin rc-exploitation-client-repair ; hero cyber régénéré (cyber-hero-alerte.jpg) — anciens fichiers conservés | Contrôles OK : 111 pages, 13 767 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 5 pages + 2 images en HTTP 200 |
 | 06 | 9/9 | 6 H1 enrichis (3 déjà optimisés, 47–57 c.), 9 meta ≤ 165, 9 FAQPage JSON-LD ajoutés | +17 questions FAQ (6/page, 36 au total sur le lot) | 27 CTA (3/page, libellés uniques par page), 8 libellés hero dupliqués diversifiés | 1 anomalie ÉLEVÉE traitée : doublon chantier construction → orphelin multirisque-florist-workplace (0 usage,1264×848) — ancien fichier conservé ; 2 blocs sources F23668 ajoutés (locaux, local commercial) | Contrôles OK : 111 pages, 13 785 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 9 pages + image en HTTP 200 |
-| 07 | 0/5 | — | — | — | — | — | — |
+| 07 | 5/5 | 1 H1 enrichi (réserré à 54 c.), 4 déjà optimisés, 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +10 questions FAQ (6/page, 30 au total sur le lot), réponses sourcées Légifrance L241-1 (décennale) et L242-1 (dommages-ouvrage) | 15 CTA (3/page, libellés uniques par page), 5 libellés hero dupliqués diversifiés | 0 anomalie image (usage chantier construction légitime) | Contrôles OK : 111 pages, 13 795 liens 0 mort, H1 uniques ≤65, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 5 pages en HTTP 200 |
 | 08 | 0/5 | — | — | — | — | — | — |
 | 09 | 0/5 | — | — | — | — | — | — |
 | 10 | 0/7 | — | — | — | — | — | — |
