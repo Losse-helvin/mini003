@@ -21,7 +21,7 @@
 | 02 | 5 | Entreprises — profils dirigeants | **VALIDÉ** | 2026-12-17 — PR #2 |
 | 03 | 9 | Santé & protection sociale | **VALIDÉ** | 2026-12-17 — PR #3 |
 | 04 | 6 | Épargne & retraite | **VALIDÉ** | 2026-12-17 — PR #4 |
-| 05 | 5 | Responsabilités — RC Pro & cyber | EN ATTENTE | — |
+| 05 | 5 | Responsabilités — RC Pro & cyber | **VALIDÉ** | 2026-12-17 — PR #5 |
 | 06 | 9 | Multirisque professionnel | EN ATTENTE | — |
 | 07 | 5 | Construction & protection juridique | EN ATTENTE | — |
 | 08 | 5 | Véhicules pro & activité professionnelle | EN ATTENTE | — |
@@ -68,11 +68,11 @@
 | P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | secondaire | **VALIDÉ** | — |
 | P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | secondaire | **VALIDÉ** | — |
 | P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | secondaire | **VALIDÉ** | — |
-| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | PRINCIPALE | EN ATTENTE | — |
-| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | MOYEN : image réception → scène d'intervention client |
-| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | — |
-| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | — |
-| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | secondaire | EN ATTENTE | Illustrations génériques à améliorer |
+| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | PRINCIPALE | **VALIDÉ** | — |
+| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | secondaire | **VALIDÉ** | RÉSOLU : image réception → orphelin rc-exploitation-client-repair (intervention chez le client) |
+| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | secondaire | **VALIDÉ** | — |
+| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | secondaire | **VALIDÉ** | — |
+| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | secondaire | **VALIDÉ** | RÉSOLU : hero cyber régénéré (alerte réseau, lumière froide) |
 | P032 | `/assurances/multirisque-pro/` | Assurances professionnelles | 06 | PRINCIPALE | EN ATTENTE | ÉLEVÉ : image chantier (doublon construction) à remplacer |
 | P033 | `/assurances/multirisque-pro/locaux-professionnels/` | Assurances professionnelles | 06 | PRINCIPALE | EN ATTENTE | — |
 | P034 | `/assurances/multirisque-pro/locaux-professionnels/bureaux/` | Assurances professionnelles | 06 | secondaire | EN ATTENTE | — |
@@ -165,6 +165,7 @@
 | 2026-12-17 | 02 | **VALIDÉ** par l'utilisateur | PR + fusion demandées, puis lot 03 |
 | 2026-12-17 | 03 | **VALIDÉ** par l'utilisateur | Rapport A–F ; image RH générée et intégrée ; +18 FAQ, 27 CTA, 4 sources, 9 FAQPage ; PR + fusion |
 | 2026-12-17 | 04 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +11 FAQ, 18 CTA, 4 sources, 6 FAQPage ; 0 anomalie image ; PR + fusion |
+| 2026-12-17 | 05 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +10 FAQ, 15 CTA, 3 sources, 5 FAQPage ; 2 anomalies image traitées ; PR + fusion |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -174,7 +175,7 @@
 | 02 | 5/5 | 4 H1 enrichis (1 conservé), 2 titles resserrés (≤75), 5 FAQPage JSON-LD ajoutés | +13 questions FAQ (26 au total), 4 blocs sources (F23668, F23667, F33754, INPI) | 15 CTA (3/page), 3 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : balises, H1 uniques, 0 lien mort (610), FAQ visible = JSON-LD, titles ≤75 |
 | 03 | 9/9 | 8 H1 enrichis (1 conservé, 41–61 c.), 9 meta ≤ 165, 9 FAQPage JSON-LD ajoutés (BreadcrumbList préservés ×9) | +18 questions FAQ (6/page, 54 au total sur le lot), réponse « carence » enrichie avec source Ameli (3 jours, 12 mois d'affiliation) | 27 CTA (3/page, libellés uniques par page), 4 blocs sources (Ameli IJ, F33754 ×3) | 1 image remplacée : prevoyance-collective → scène RH générée 1264×848 (métiers variés, photoréaliste ; ancien fichier conservé sur disque) | Contrôles OK : 112 fichiers, 13 884 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 9 pages + image en HTTP 200 |
 | 04 | 6/6 | 5 H1 enrichis (1 déjà optimisé, 36–60 c.), 2 titles resserrés (≤75), 6 meta ≤ 165, 6 FAQPage JSON-LD ajoutés | +11 questions FAQ (6/page, 36 au total sur le lot), réponses sourcées Service-Public F15396/F36526 et economie.gouv.fr | 18 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 757 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 6 pages en HTTP 200 |
-| 05 | 0/5 | — | — | — | — | — | — |
+| 05 | 5/5 | 4 H1 enrichis (1 conservé, 41–57 c.), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +10 questions FAQ (6/page, 30 au total sur le lot), réponses sourcées Légifrance L1142-2 et Cybermalveillance.gouv.fr | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | 2 anomalies traitées : image réception → orphelin rc-exploitation-client-repair ; hero cyber régénéré (cyber-hero-alerte.jpg) — anciens fichiers conservés | Contrôles OK : 111 pages, 13 767 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 5 pages + 2 images en HTTP 200 |
 | 06 | 0/9 | — | — | — | — | — | — |
 | 07 | 0/5 | — | — | — | — | — | — |
 | 08 | 0/5 | — | — | — | — | — | — |
