@@ -553,3 +553,34 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Voies de recours** : quatre voies distinctes, jamais confondues, et aucun délai propre au service promis ; la médiation est présentée comme non contraignante.
 - **Clause de marque** : ne pas recopier mot pour mot la phrase « Comparateur Pro n'est pas un assureur » déjà présente en pied de page et en FAQ ; variantes obligatoires.
 - H1, title et meta inchangés ; FAQ 6 → 7 par page avec JSON-LD synchronisé ; liens internes contrôlés (0 mort sur les 111 pages) ; bigrammes de douze mots contrôlés hors navigation et pied de page.
+
+---
+
+## N. Lot 12 — Plan éditorial : assistance (P072–P076)
+
+**Périmètre : 5 pages** (2 561 mots, cible 1 200–1 800 par page). FAQ : 6 → 7 sur les cinq pages. Un lot où le risque principal est la promesse : un site d'assistance ne doit ni annoncer un délai qu'aucun texte ne lui impose, ni se présenter comme l'interlocuteur d'un sinistre.
+
+| Page | Path | Mots | Sections ajoutées | Sources |
+|---|---|---|---|---|
+| **P072** | `/assistance/` | 396 | *« Trois moments où l'on a besoin d'aide, et qui répond »* + *« Ce que l'assistance ne peut pas faire »* | R49, R50, R51, R52 |
+| **P073** | `.../qui-contacter-sinistre/` | 539 | *« Le délai de déclaration, et son point de départ »* + *« Qui fait quoi après la déclaration »* | R49, R42, R2 |
+| **P074** | `.../suivi-demande/` | 538 | *« Ce qui a un délai légal, et ce qui n'en a pas »* + *« Les cinq références à conserver »* | R51, R45, R37 |
+| **P075** | `.../attestations-contrats/` | 512 | *« Ce que doit contenir une attestation d'assurance »* + *« Attestation périodique ou nominative : quand l'une ne suffit plus »* | R50 |
+| **P076** | `.../nous-contacter/` | 576 | *« À qui écrire selon le sujet »* + *« Une demande écrite qui obtient une réponse »* | R52, R45, R44, R2 |
+
+### Détail des apports
+- **P072 (hub assistance)** : les trois moments où un professionnel cherche de l'aide — un sinistre (déclaration à l'assureur, cinq jours ouvrés au minimum, deux jours en cas de vol), une attestation à produire (devis, facture, chantier, marché public), le suivi d'une demande (aucun délai légal pour une demande commerciale) — avec, pour chacun, l'interlocuteur compétent et le texte qui le désigne ; puis les quatre choses que l'assistance ne peut pas faire : modifier un contrat, déclarer un sinistre à la place de l'assuré, décider d'une indemnisation, se substituer à la médiation.
+- **P073 (qui contacter)** : le mécanisme de l'article L113-2, 4° — avis à l'assureur dès la connaissance du sinistre et au plus tard dans le délai du contrat, minimum de cinq jours ouvrés, deux jours ouvrés en cas de vol, vingt-quatre heures en cas de mortalité du bétail, prolongation possible d'un commun accord, déchéance pour retard soumise à la preuve d'un préjudice et écartée en cas de force majeure ; puis la chaîne des intervenants après la déclaration — gestionnaire, expert, assureur — et les deux garde-fous : prescription de deux ans (L114-1) et médiation après réclamation écrite.
+- **P074 (suivi)** : un tableau qui sépare ce qui est encadré par un texte et ce qui ne l'est pas — droits sur les données (un mois, deux mois de prolongation motivée), réclamation assurance (silence de deux mois), saisine du BCT (quinze jours), action en justice (deux ans) — face à une demande commerciale, pour laquelle aucun délai n'est imposé et aucune promesse n'est donc faite ; puis les cinq références à conserver pour suivre un dossier sans dépendre de la mémoire : date d'envoi, référence du dossier, nom de l'interlocuteur, liste des pièces, preuve de transmission.
+- **P075 (attestations)** : le contenu obligatoire d'une attestation d'assurance décennale, d'après l'article L243-2 et l'arrêté du 5 janvier 2016 — titre et mentions centrales, identité et identifiant de l'assuré, assureur et numéro de contrat, période de validité, date d'établissement, puis le périmètre (activités, dates d'ouverture de chantier, étendue géographique, coût des opérations, techniques, franchise absolue et contrat collectif le cas échéant) ; puis la différence entre attestation périodique et attestation nominative de chantier, les cas où la première ne suffit plus, l'exigence aux devis et factures, la justification en marché public (L241-1) et la mention en cas de vente dans les dix ans (L243-2).
+- **P076 (nous contacter)** : un tableau des destinataires par sujet — contrat et sinistre à l'assureur, conseil et proposition à l'intermédiaire, contenu du site à l'éditeur, données au responsable de traitement, litige persistant à la médiation — appuyé sur l'article L112-2 (modalités de réclamation et de médiation dans les documents) et sur l'article 1-1 de la LCEN pour l'identification de l'éditeur ; puis les éléments d'une demande écrite qui obtient une réponse, avec les délais réellement opposables (un mois pour les données) et aucun délai inventé pour le reste.
+
+### Garde-fous lot 12
+- **Aucune promesse de délai propre au service** : la seule durée citée comme opposable est celle du RGPD (un mois, plus deux) ; les autres délais appartiennent à l'assureur, au BCT ou au juge.
+- **Le site n'est jamais présenté comme destinataire d'un sinistre** : la déclaration se fait auprès de l'assureur, dans les formes du contrat ; l'assistance oriente, elle ne déclare pas.
+- **L113-2, 4°** : cinq jours ouvrés est un **minimum contractuel**, pas un délai légal unique ; deux jours ouvrés en vol, vingt-quatre heures en mortalité du bétail ; le point de départ est la **connaissance** du sinistre.
+- **Déchéance** : uniquement si une clause la prévoit, si l'assureur prouve un préjudice, et jamais en cas de cas fortuit ou de force majeure.
+- **Attestation décennale** : aucune reproduction de modèle, aucun plafond ni montant inventé ; le rôle de l'arrêté du 5 janvier 2016 est expliqué, avec la formule finale qui limite la portée de l'attestation aux clauses du contrat.
+- **Une demande de devis ne vaut pas preuve d'assurance** — cohérent avec la FAQ existante, sans la contredire.
+- Ne pas recopier la clause de marque ni les formulations du lot 10 sur L114-1 ; variantes obligatoires.
+- H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.

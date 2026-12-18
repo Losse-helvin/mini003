@@ -573,3 +573,41 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 9/9 dans la cible ; H1, title et meta **0 régression** (comparaison avec HEAD page par page) ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** (section, div, table, ul, ol, details) ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 11** en double.
 
 **Capture** : section « Ce que la loi exige de publier » de P068 (tableau des mentions LCEN et encadré sources), rendue correctement.
+
+---
+
+## Lot 12 — Assistance : sinistre, suivi, attestations, contact (P072–P076) : présenté le 18/12/2026
+
+**Périmètre** : 5 pages de la rubrique `assistance/` (hub, qui contacter en cas de sinistre, suivi d'une demande, attestations, nous contacter), plan §N, sources R49–R52.
+
+**Mots : 2 487 → 6 192 (+149 %)**, 5/5 dans la cible (1 211 à 1 248 mots).
+
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P072 `/assistance/` | 374 | **1 211** | 6 → 7 |
+| P073 qui contacter en cas de sinistre | 526 | **1 248** | 6 → 7 |
+| P074 suivi d'une demande | 527 | **1 244** | 6 → 7 |
+| P075 attestations et contrats | 499 | **1 241** | 6 → 7 |
+| P076 nous contacter | 561 | **1 244** | 6 → 7 |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P072** : « Trois moments où l'on a besoin d'aide, et qui répond » (tableau situation / interlocuteur / délai opposable : sinistre L113-2, attestation L243-2, suivi sans délai légal, désaccord et médiation, données RGPD) + « Ce que l'assistance ne peut pas faire » (modifier un contrat, déclarer un sinistre, décider d'une indemnisation, tenir le rôle du médiateur).
+- **P073** : « Le délai de déclaration, et son point de départ » (L113-2, 4° : cinq jours ouvrés minimum, deux jours ouvrés en cas de vol, vingt-quatre heures pour la mortalité du bétail, point de départ à la connaissance, déchéance conditionnée à un préjudice prouvé et écartée en cas de force majeure) + « Qui fait quoi après la déclaration » (enregistrement, expertise et interruption de la prescription L114-2, position de l'assureur, désaccord et médiation, délai de deux ans).
+- **P074** : « Ce qui a un délai légal, et ce qui n'en a pas » (tableau : données un mois, réclamation deux mois, médiation un an, BCT quinze jours, justice deux ans, et aucune durée pour une demande commerciale) + « Les cinq références à conserver » (date d'envoi, référence, interlocuteur, pièces, preuve de transmission).
+- **P075** : « Ce que doit contenir une attestation d'assurance » (tableau des mentions minimales de l'arrêté du 5 janvier 2016 : identification, assuré et SIREN, assureur et contrat, validité, périmètre, formule de portée) + « Attestation périodique ou nominative : quand l'une ne suffit plus » (limites de la périodique, trois cas de nominative, usages devis et factures, marché public, vente dans les dix ans, quatre erreurs fréquentes).
+- **P076** : « À qui écrire selon le sujet » (tableau des destinataires : assureur, intermédiaire, éditeur, responsable de traitement, médiateur) + « Une demande écrite qui obtient une réponse » (cinq éléments, trois avantages de l'écrit, trois erreurs, bascule entre demande commerciale et réclamation).
+
+**Garde-fous §N tenus**
+- **Aucune promesse de délai propre au service** : la seule durée opposable citée comme telle est celle du RGPD (un mois, plus deux, avec motifs) ; les autres délais appartiennent à l'assureur, au BCT ou au juge. La page de suivi indique explicitement qu'aucun texte n'impose de délai à un site d'information.
+- **Le site n'est jamais présenté comme destinataire d'un sinistre** : la déclaration reste un acte de l'assuré adressé à l'assureur, dans les formes du contrat.
+- **L113-2, 4°** : cinq jours ouvrés présentés comme un **minimum contractuel**, avec les deux exceptions (vol, mortalité du bétail) et le point de départ à la connaissance du sinistre.
+- **Déchéance** : clause nécessaire, préjudice à établir par l'assureur, jamais en cas de cas fortuit ou de force majeure.
+- **Attestation décennale** : aucun modèle reproduit, aucun plafond ni montant inventé ; le rôle de l'arrêté du 5 janvier 2016 et la formule de portée sont expliqués.
+- **Cohérence avec la FAQ existante** : une demande de devis ne vaut toujours pas preuve d'assurance.
+- Aucune adresse, aucun numéro de téléphone et aucune donnée d'entreprise inventés.
+
+**FAQ** : 6 → 7 sur les cinq pages, HTML et JSON-LD vérifiés question par question ; `details` = 7 partout.
+
+**Contrôles** : 5/5 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 12** en double.
+
+**Capture** : section « Ce que doit contenir une attestation d'assurance » de P075 (tableau des mentions minimales et encadré sources), rendue correctement.

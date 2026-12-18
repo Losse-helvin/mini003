@@ -2,15 +2,15 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — **LOT 09 VALIDÉ ET FUSIONNÉ** (P051–P055, besoins, 3 355 → 6 690 mots, +99 %, PR #29) — **LOT 10 VALIDÉ ET FUSIONNÉ** (P056–P062, conseils, 5 067 → 10 951 mots, +116 %, PR #30) — **LOT 11 VALIDÉ ET FUSIONNÉ** (P063–P071, informations, 5 441 → 11 798 mots, +117 %, PR #31).
+Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — **LOT 09 VALIDÉ ET FUSIONNÉ** (P051–P055, besoins, 3 355 → 6 690 mots, +99 %, PR #29) — **LOT 10 VALIDÉ ET FUSIONNÉ** (P056–P062, conseils, 5 067 → 10 951 mots, +116 %, PR #30) — **LOT 11 VALIDÉ ET FUSIONNÉ** (P063–P071, informations, 5 441 → 11 798 mots, +117 %, PR #31) — **LOT 12 PRÉSENTÉ** (P072–P076, assistance, 2 487 → 6 192 mots, +149 %, en attente de validation).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
-| P075 | `/assistance/attestations-contrats/` | Assistance & accompagnement | 12 | 512 | 9 | 6 | 12 | EN ATTENTE |
-| P072 | `/assistance/` | Assistance & accompagnement | 12 | 396 | 8 | 6 | 12 | EN ATTENTE |
-| P076 | `/assistance/nous-contacter/` | Assistance & accompagnement | 12 | 576 | 10 | 6 | 12 | EN ATTENTE |
-| P073 | `/assistance/qui-contacter-sinistre/` | Assistance & accompagnement | 12 | 539 | 9 | 6 | 12 | EN ATTENTE |
-| P074 | `/assistance/suivi-demande/` | Assistance & accompagnement | 12 | 538 | 9 | 6 | 12 | EN ATTENTE |
+| P075 | `/assistance/attestations-contrats/` | Assistance & accompagnement | 12 | 512 | 9 | 6 | 12 | PRÉSENTÉ |
+| P072 | `/assistance/` | Assistance & accompagnement | 12 | 396 | 8 | 6 | 12 | PRÉSENTÉ |
+| P076 | `/assistance/nous-contacter/` | Assistance & accompagnement | 12 | 576 | 10 | 6 | 12 | PRÉSENTÉ |
+| P073 | `/assistance/qui-contacter-sinistre/` | Assistance & accompagnement | 12 | 539 | 9 | 6 | 12 | PRÉSENTÉ |
+| P074 | `/assistance/suivi-demande/` | Assistance & accompagnement | 12 | 538 | 9 | 6 | 12 | PRÉSENTÉ |
 | P050 | `/assurances/activite-professionnelle/` | Assurances professionnelles | 08 | 657 | 10 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
 | P042 | `/assurances/construction/decennale/` | Assurances professionnelles | 07 | 756 | 14 | 6 | 07 | VALIDÉ — lot 7 (PR #27, 18/12) |
 | P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | 773 | 14 | 6 | 07 | VALIDÉ — lot 7 (PR #27, 18/12) |
