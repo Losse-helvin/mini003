@@ -452,3 +452,33 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 5/5 dans la cible ; H1/title/meta/CTA — 0 régression ; **111 pages / 13 967 liens internes — 0 mort** ; FAQ doublons **0** ; bigrammes : seul reste la clause légale « Comparateur Pro n'est pas un assureur », volontairement identique sur toutes les pages (garde-fou éditorial).
 
 **Capture** : section « Trois jours, un an : les délais qui décident d'un recours » de P049 (cinq étapes numérotées, encadré source) et FAQ 7 questions de la même page.
+
+## Lot 9 — Besoins : changer, résilier, renouveler (P051–P055) : présenté le 18/12/2026
+
+**Périmètre** : 5 pages (P051 hub besoins, P052 changer d'assurance, P053 après résiliation, P054 renouvellement, P055 multi-établissements), plan §K, sources R36–R37.
+
+**Mots : 3 355 → 6 690 (+99 %)** — 5/5 dans la cible, FAQ 6 → 7 partout :
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P051 besoins (hub) | 551 | **1 231** | 6 → **7** |
+| P052 changer d'assurance | 748 | **1 491** | 6 → **7** |
+| P053 après résiliation | 705 | **1 396** | 6 → **7** |
+| P054 renouvellement | 679 | **1 286** | 6 → **7** |
+| P055 multi-établissements | 672 | **1 286** | 6 → **7** |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P051** : « Trois moments où un contrat se repose en question » (échéance et préavis de deux mois, changement de situation, sinistre ou refus — trois calendriers distincts) + « Ce que la loi ne permet pas de faire » (champ limité de la loi Hamon et de la loi Chatel, absence de rétroactivité, réforme du 26 mai 2026 avec sa réserve).
+- **P052** : « Résilier à l'échéance : le droit commun du contrat professionnel » (L113-12 : un an, deux mois de préavis, point de départ au cachet de la poste, symétrie assureur/assuré, préavis de six mois pour les collectivités) + « Loi Hamon, loi Chatel : ce qu'elles ne couvrent pas » (L113-15-2 et R113-11 ; L113-15-1 ; ouverture L113-15-2-1 pour les PME).
+- **P053** : « Un refus n'est pas une impasse : le bureau central de tarification » (R37 : L212-1 modifié, mention obligatoire du recours dans le refus, rôle limité à la prime et à la franchise, décision en trois mois, saisine sous quinze jours, refus implicite, L243-4 et L252-1) + « Déclarer l'historique sans se tromper » (L113-8 vs L113-9 sur la déclaration inexacte).
+- **P054** : « L'avis d'échéance et le préavis de deux mois » (quatre étapes, L113-12 et L113-15-1) + « Ce qui se révise au renouvellement, et sur quelles pièces » (L121-1 pour la valeur, L113-2 3° pour les circonstances nouvelles, relevé de sinistralité).
+- **P055** : « Un contrat, plusieurs sites : ce que la déclaration doit couvrir » (fiche par établissement, L113-2) + « Ajouter ou fermer un site en cours d'année » (déclaration dès le bail, période de travaux, conséquences L113-8/L113-9).
+
+**Vérification de source effectuée en cours de lot** : l'article **L113-15-2-1** (résiliation des microentreprises et PME, loi 2026-403 art. 30), qui était signalé comme « à vérifier » au plan, a été **contrôlé sur Légifrance** avant citation. Le texte est confirmé, en vigueur depuis le 28/05/2026, avec sa **réserve d'application** : il ne s'applique qu'aux contrats conclus ou tacitement reconduits à compter de la publication du décret en Conseil d'État. La réserve est écrite sur P051 et P052.
+
+**Garde-fous §K tenus** : loi Hamon **jamais étendue** aux contrats professionnels ; loi Chatel présentée avec son champ (particuliers) et non appliquée aux entreprises ; BCT limité à son rôle de fixation de la prime et de la franchise, jamais présenté comme un assureur ; aucun montant de prime, de franchise ou de majoration ; aucune affirmation non vérifiée à la source (une phrase sur la motivation de la résiliation par l'assureur a été retirée faute de vérification de L113-12-1, et remplacée par le texte de L113-12).
+
+**FAQ : 6 → 7 par page**, HTML + JSON-LD synchronisés (7/7 vérifié question par question), `details` = 1.
+
+**Contrôles** : 5/5 dans la cible ; H1/title/meta/CTA — 0 régression ; **111 pages / 13 967 liens internes — 0 mort** ; FAQ doublons **0** ; bigrammes : seul reste la clause « Comparateur Pro n'est pas un assureur », identique par construction sur tout le site.
+
+**Capture** : section « L'avis d'échéance et le préavis de deux mois » de P054 (quatre étapes numérotées, encadré sources).
