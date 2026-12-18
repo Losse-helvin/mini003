@@ -27,7 +27,7 @@
 | 08 | 5 | Véhicules pro & activité professionnelle | **VALIDÉ** | 2026-12-17 — PR #8 |
 | 09 | 5 | Besoins professionnels | **VALIDÉ** | 2026-12-17 — PR #9 |
 | 10 | 7 | Conseils & guides | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
-| 11 | 9 | Informations & conformité | EN ATTENTE | — |
+| 11 | 9 | Informations & conformité | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 12 | 5 | Assistance & accompagnement | EN ATTENTE | — |
 | 13 | 8 | Métiers — Artisans & BTP | EN ATTENTE | — |
 | 14 | 6 | Métiers — Commerce & distribution | EN ATTENTE | — |
@@ -104,15 +104,15 @@
 | P060 | `/conseils/prevention-risques/` | Conseils & informations | 10 | secondaire | VALIDÉ | — |
 | P061 | `/conseils/faq/` | Conseils & informations | 10 | PRINCIPALE | VALIDÉ | — |
 | P062 | `/conseils/glossaire/` | Conseils & informations | 10 | secondaire | VALIDÉ | — |
-| P063 | `/informations/` | Conseils & informations | 11 | PRINCIPALE | EN ATTENTE | — |
-| P064 | `/informations/qui-sommes-nous/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
-| P065 | `/informations/fonctionnement/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
-| P066 | `/informations/partenaires-transparence/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
-| P067 | `/informations/reclamations/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
-| P068 | `/informations/mentions-legales/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
-| P069 | `/informations/confidentialite/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
-| P070 | `/informations/cookies/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
-| P071 | `/informations/accessibilite/` | Conseils & informations | 11 | secondaire | EN ATTENTE | — |
+| P063 | `/informations/` | Conseils & informations | 11 | PRINCIPALE | VALIDÉ | — |
+| P064 | `/informations/qui-sommes-nous/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
+| P065 | `/informations/fonctionnement/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
+| P066 | `/informations/partenaires-transparence/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
+| P067 | `/informations/reclamations/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
+| P068 | `/informations/mentions-legales/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
+| P069 | `/informations/confidentialite/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
+| P070 | `/informations/cookies/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
+| P071 | `/informations/accessibilite/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
 | P072 | `/assistance/` | Assistance & accompagnement | 12 | PRINCIPALE | EN ATTENTE | — |
 | P073 | `/assistance/qui-contacter-sinistre/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | ALT artisan à corriger |
 | P074 | `/assistance/suivi-demande/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | ALT personne à corriger |
@@ -172,6 +172,7 @@
 | 2026-12-17 | 09 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +16 FAQ, 15 CTA, 5 titles resserrés, 5 FAQPage ; 0 anomalie image ; PR + fusion |
 | 2026-12-17 | 10 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +18 FAQ, 21 CTA, 7 titles resserrés, 7 FAQPage ; 0 anomalie image |
 | 2026-12-17 | 10 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +18 FAQ, 21 CTA, 7 titles resserrés, 7 FAQPage ; 0 anomalie image ; PR + fusion |
+| 2026-12-17 | 11 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +51 FAQ, 27 CTA, 2 titles, 9 FAQPage ; 0 anomalie image ; rejoué sur nouvelle branche après perte au changement |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -187,7 +188,7 @@
 | 08 | 5/5 | 0 H1 à changer (40–43 c., déjà descriptifs), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +10 questions FAQ (6/page, 30 au total sur le lot), réponses sourcées F23668 (véhicule) et annuaire INPI (activités réglementées) | 15 CTA (3/page, libellés uniques par page), 4 libellés hero dupliqués diversifiés | 1 anomalie FAIBLE traitée : ALT activite-professionnelle corrigée (sans toucher à l'image) | Contrôles OK : 111 pages, 13 805 liens 0 mort, H1 uniques, FAQ 6/page, CTA 3/page, JSON-LD valides, alt non vides, 5 pages en HTTP 200 |
 | 09 | 5/5 | 2 H1 enrichis (hub 12→49 c., multi-établissements), 5 titles resserrés (76–86 → 56–66), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +16 questions FAQ (6/page, 30 au total sur le lot), rappel « Comparateur Pro n’est pas un assureur » | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 815 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ 6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200 |
 | 10 | 7/7 | 6 H1 enrichis (1 conservé, 41–51 c.), 7 titles resserrés (78–88 → 58–69), 7 meta ≤ 165, 7 FAQPage JSON-LD ajoutés | +18 questions FAQ (6/page, page FAQ dédiée conservée à 8 ; 36 au total sur le lot), sources INPI citées | 21 CTA (3/page, libellés uniques par page), 6 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 829 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 7 pages en HTTP 200 | VALIDÉ + PR + FUSION |
-| 11 | 0/9 | — | — | — | — | — | — |
+| 11 | 9/9 | 9 H1 enrichis (39–54 c.), 1 title réécrit (81 → 54 c.) + 1 (84 → 60), 9 meta ≤ 165, 9 FAQPage JSON-LD ajoutés | +51 questions FAQ (6/page dont3 ajoutées à la FAQ d'accessibilité existante), aucune mention légale altérée, aucune déclaration de conformité inventée | 27 CTA (3/page, libellés uniques par page), 5 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 865 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 9 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 12 | 0/5 | — | — | — | — | — | — |
 | 13 | 0/8 | — | — | — | — | — | — |
 | 14 | 0/6 | — | — | — | — | — | — |
