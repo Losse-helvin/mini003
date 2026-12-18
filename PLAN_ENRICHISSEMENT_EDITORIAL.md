@@ -654,3 +654,33 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Garage** : la garde crée une responsabilité, elle ne crée pas une obligation d'assurance ; aucune jurisprudence citée par numéro d'arrêt ; le vol n'est pas présenté comme automatiquement couvert.
 - Ne pas recopier les développements du lot 06 sur la multirisque professionnelle, du lot 09 sur la résiliation, ni la clause de marque ; variantes obligatoires.
 - H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
+
+---
+
+## Q. Lot 15 — Plan éditorial : hébergement, restauration, formation, associations (P091–P095)
+
+**Périmètre : 5 pages** (4 038 mots, cible 1 200–1 800 par page). FAQ : 6 → 7 sur les cinq pages. Deux pages de ce lot sont parmi les plus courtes du site (hôtel 572, restaurant 552) : l'effort porte sur elles. Le fil du lot est la **responsabilité de celui qui accueille** — un voyageur, un convive, un stagiaire, un adhérent.
+
+| Page | Path | Mots | Sections ajoutées | Sources |
+|---|---|---|---|---|
+| **P091** | `/metiers/hotellerie-restauration/` | 953 | *« Trois activités, trois régimes de responsabilité »* + *« Ce que l'accueil ajoute au risque »* | R61, R62 |
+| **P092** | `.../hotellerie-restauration/hotel/` | 572 | *« Le dépôt hôtelier : une responsabilité qui ne se décline pas »* + *« Ce qu'un contrat d'hôtel doit couvrir »* | R62 |
+| **P093** | `.../hotellerie-restauration/restaurant/` | 552 | *« Une personne formée, tout le personnel instruit »* + *« Ce que l'hygiène ne dit pas du risque »* | R61, R47 |
+| **P094** | `/metiers/formation/` | 1 010 | *« La certification qualité, et ce qu'elle conditionne »* + *« Trois responsabilités propres à un organisme de formation »* | R64 |
+| **P095** | `/metiers/associations/` | 951 | *« Sport : ce qui est obligatoire, et ce qui ne l'est pas »* + *« Les quatre questions que se pose un dirigeant bénévole »* | R63 |
+
+### Détail des apports
+- **P091 (hub hôtellerie-restauration)** : un tableau des trois activités et de leurs régimes — hébergement (dépôt nécessaire de l'article 1952), restauration (hygiène, formation obligatoire d'au moins une personne), événementiel (accueil de public, sécurité) — avec, pour chacune, la responsabilité qui pèse et le texte qui la fonde ; puis ce que l'accueil ajoute au risque : biens confiés, personnes présentes, alcool, nuisibles, fermeture après sinistre.
+- **P092 (hôtel)** : le dépôt hôtelier tel qu'il est écrit — dépôt nécessaire (1952), responsabilité **illimitée** en cas de remise en mains propres ou de refus sans motif légitime, plafond légal de cent fois le prix de la location journalière dans les autres cas (1953), cinquante fois pour les objets laissés dans un véhicule stationné sur un lieu dont l'hôtelier a la jouissance privative, force majeure et animaux exclus (1954) ; puis ce qu'un contrat d'hôtel doit couvrir : biens des clients, objets de valeur et coffre, véhicules sur le parking privatif, perte d'exploitation.
+- **P093 (restaurant)** : la formation en hygiène alimentaire — obligation d'au moins une personne formée dans l'effectif (L233-4, décret du 24 juin 2011), quatorze heures selon l'arrêté du 12 février 2024, dispenses (trois ans d'expérience ou diplôme de la liste de l'arrêté du 18 novembre 2024) — et la différence entre cette personne formée et **tout le personnel** qui doit recevoir des instructions proportionnées (règlement 852/2004) ; puis ce que l'hygiène ne dit pas : intoxication alimentaire, produit défectueux, chute d'un client, atteinte aux biens.
+- **P094 (formation)** : la certification qualité — prestataires financés par un opérateur de compétences, l'État, les régions, la Caisse des dépôts ou France Travail (L6316-1), sept critères du R6316-1, certification de trois ans susceptible de suspension ; puis les trois responsabilités propres au métier : pédagogique (contenu promis), accueil des stagiaires (locaux, sécurité, personnes vulnérables), sous-traitance des formateurs — avec les documents qui les documentent.
+- **P095 (associations)** : ce qui est obligatoire et ce qui ne l'est pas — les associations **sportives** doivent souscrire des garanties couvrant leur responsabilité civile, celle de leurs préposés salariés ou bénévoles et celle des pratiquants (L321-1), sous peine de sanction pénale (L321-2), et l'exploitant d'un établissement d'activités physiques et sportives doit être couvert (L321-7) ; une association culturelle ou sociale n'a pas d'obligation générale équivalente ; puis les quatre questions du dirigeant bénévole : qui est couvert, à quel titre, pour quelles activités, et avec quelles preuves en cas de dommage.
+
+### Garde-fous lot 15
+- **Aucun montant** : ni amende, ni franchise, ni indemnisation. Les plafonds du dépôt hôtelier sont cités comme **multiplicateurs du prix de la chambre fixés par la loi** (cent fois, cinquante fois), jamais comme sommes.
+- **Dépôt hôtelier** : la responsabilité illimitée vise les objets **remis en mains propres** ou **refusés sans motif légitime** ; le plafond légal ne s'applique qu'aux autres cas, et tombe en cas de faute de l'hébergeur. Les panneaux « l'hôtel décline toute responsabilité » sont signalés comme sans effet.
+- **Formation hygiène** : quatorze heures présentées comme la durée de la formation nationale, pas comme un délai de mise en conformité ; les **dispenses** sont explicites ; aucune obligation d'assurance n'en est déduite.
+- **Certification qualité** : liée au **financement** des prestations (L6316-1), jamais présentée comme obligatoire pour toute formation ni comme un label d'assurance.
+- **Associations** : l'obligation du code du sport est réservée aux associations **sportives** et aux établissements d'activités physiques et sportives ; aucune obligation générale d'assurance n'est inventée pour les autres, mais la responsabilité personnelle des dirigeants est rappelée sans dramatisation.
+- Ne pas recopier les développements du lot 14 sur l'hygiène alimentaire (P086, P087) ni ceux du lot 06 sur la multirisque ; formulations distinctes obligatoires pour les températures et le plan de maîtrise sanitaire.
+- H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
