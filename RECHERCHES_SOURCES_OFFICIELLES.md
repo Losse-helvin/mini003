@@ -55,11 +55,67 @@ Date du jour : **17/12/2026**.
 
 ---
 
+
+### R5. Assurances du micro-entrepreneur — Service-Public Entreprendre
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P009 `/entreprises/micro-entrepreneurs/`, P008 (renvois) |
+| **Information collectée** | Obligations selon l'activité : **RCP** pour les activités/professions réglementées (avocats, santé…) ; **décennale** pour le BTP ; **RC médicale** pour la santé ; **assurance de chaque véhicule** utilisé (biens et transport de personnes) ; **local loué** : assurance obligatoire ; **salariés** : mutuelle obligatoire financée **au moins à 50 %** par l'employeur. Sans obligation, Service-Public recommande de se protéger (multirisque professionnelle = contrat adaptable). Éléments demandés par l'assureur : activité, CA, effectif, locaux/équipements, historique de sinistres. **Bureau central de tarification (BCT)** : après **2 refus d'assureurs**, saisine possible pour RC auto, décennale, catastrophes naturelles, RC médicale et RC des activités réglementées — le BCT **fixe la prime** appliquée. **Microassurance** : contrats à coût réduit pour VSE (<10 salariés et <2 M€), sous conditions (début d'activité, petits stocks, suivi par un réseau de création). |
+| **Source** | Service-Public Entreprendre — « Assurance du micro-entrepreneur » (F23667) et « Une micro-entreprise doit-elle être obligatoirement assurée ? » (F23668, vérifié le 22/09/2023) |
+| **URL** | https://entreprendre.service-public.gouv.fr/vosdroits/F23667 ; https://entreprendre.service-public.gouv.fr/vosdroits/F23668 |
+| **Date de consultation** | 17/12/2026 (F23667 vérifié le 07/07/2026 selon sa mention) |
+| **Usage prévu** | P009 : obligations + encadré BCT + FAQ refus. P008 : ordre de souscription. |
+
+### R6. Assurance de l'entreprise — Service-Public Entreprendre (TPE/PME)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P010 `/entreprises/tpe-pme/`, P007 |
+| **Information collectée** | Véhicules possédés ou loués : assurance obligatoire (RC + sinistres matériels selon contrat) ; **locataire** : assurance obligatoire des locaux ; propriétaire : non obligatoire mais vivement conseillée ; salariés : mutuelle obligatoire (**≥50 %** employeur) ; activités réglementées : RCP ou décennale. **Résiliation** : pour les entreprises de **moins de 10 salariés** et **CA ou total de bilan ≤2 M€**, tout contrat peut être **résilié à tout moment après un an d’engagement**, sans frais ni justification. |
+| **Source** | Service-Public Entreprendre — « Assurance de l’entreprise » (F37365, vérifié le 07/07/2026) |
+| **URL** | https://entreprendre.service-public.gouv.fr/vosdroits/F37365 |
+| **Date de consultation** | 17/12/2026 |
+| **Usage prévu** | P010 : section « deux droits concrets » + FAQ résiliation + FAQ mutuelle 50 %. |
+
+### R7. Créations d'entreprises 2025 — INSEE
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P008 `/entreprises/creation-entreprise/` |
+| **Information collectées** | **1 165 800 créations en 2025** (+5 % vs 2024, record) : **758 600 micro-entrepreneurs** (+6 %), **301 300 sociétés** (+6 %), 105 900 entreprises individuelles classiques (−4 %, plus bas depuis 2012). Activités marchandes non agricoles, France entière. |
+| **Source** | INSEE Première n°2092 — « Les créations d’entreprises en 2025 » (janvier 2026) |
+| **URL** | https://www.insee.fr/fr/statistiques/fichier/8721354/IP2092.pdf |
+| **Date de consultation** | 17/12/2026 |
+| **Usage prévu** | P008 : contexte chiffré de la section guichet unique. |
+
+### R8. Guichet unique des formalités d'entreprises — INPI
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P008 `/entreprises/creation-entreprise/` |
+| **Information collectées** | Depuis le **1er janvier 2023**, toutes les formalités de création/modification/cessation se déposent en ligne sur le **guichet unique** (formalites.entreprises.gouv.fr), opéré par l'**INPI** ; le récépissé « en attente d’immatriculation » peut servir pour des démarches dont les assurances ; **1,7 million de formalités de création** enregistrées en 2025 (6,2 M de formalités au total) — INPI. |
+| **Source** | INPI — « Chiffres clés de l’INPI 2025 » (communiqué du 5 février 2026) ; guichet unique (formalites.entreprises.gouv.fr) |
+| **URL** | https://www.inpi.fr/sites/default/files/2026-02/CP%20INPI_Chiffres%20cl%C3%A9s%20INPI%202025.pdf |
+| **Date de consultation** | 17/12/2026 |
+| **Usage prévu** | P008 : section « Le guichet unique INPI ». **Aucun tarif de formalité cité.** |
+
+### R9. Entreprises de taille intermédiaire — economie.gouv.fr
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P011 `/entreprises/eti-grandes-entreprises/`, P007 |
+| **Information collectées** | ETI = **250 à 4 999 salariés** avec CA ≤1,5 Md€ ou total de bilan ≤2 Md€ ; **ou** <250 salariés mais CA >50 M€ et bilan >43 M€. Catégorie créée par la **loi de modernisation de l’économie d’août 2008**. **5 400 ETI en France** (dont ~1 000 industrielles), ~**3 millions de salariés** (25 % des effectifs), **30 %** des investissements, **34 %** du CA à l’export, **23 %** de la dépense privée de R&D. |
+| **Source** | economie.gouv.fr — « Tour de France des ETI » (19/03/2025) et « Stratégie Nation ETI » (05/01/2022) |
+| **URL** | https://www.economie.gouv.fr/tour-france-eti |
+| **Date de consultation** | 17/12/2026 |
+| **Usage prévu** | P011 : section « Situer le profil ». P007 : seuils de la FAQ profil (avec la définition PME/ETI du même site). |
+
 ## À venir (recherches par lot)
 
 | Lot | Pages | Thèmes de recherche prévus |
 |-----|-------|----------------------------|
-| 02 | P007–P011 | Création entreprise (INPI, guichet-entreprises), micro-entrepreneur (URSSAF), TPE/PME — obligations au démarrage |
+| 02 | P007–P011 | ✅ FAIT (R5–R9 : Service-Public F23667/F37365, INSEE, INPI, economie.gouv.fr) — en attente d'accord |
 | 03 | P012–P021 | URSSAF indépendants, Ameli IJ/maternité, complémentaire santé obligatoire employeur (F33754), loi Madelin (BOFiP/Légifrance), prévoyance collective (BOSS) |
 | 04 | P022–P027 | Épargne salariale (économie.gouv.fr), PER/Agirc-Arrco (service-public), rémunération dirigeant |
 | 05 | P028–P032 | Cybermalveillance.gouv.fr, RGPD/CNIL 72 h, sinistre déclaration (Code des assurances L113-2) |

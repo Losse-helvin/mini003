@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOT 1 RÉALISÉ — EN ATTENTE DE VALIDATION** (24 enrichissements sur P001–P006, rapport dans `RAPPORT_ENRICHISSEMENT_LOTS.md`).
+Statut global : **LOT 1 VALIDÉ + APPROFONDI** (PR #19 + passe dense 17/12 : 5 580 → 8 549 mots, +53 %) — **LOT 2 : PLAN SOUMIS EN ATTENTE D'ACCORD** (5 recherches R5–R9, densité identique appliquée).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
@@ -23,7 +23,7 @@ Statut global : **LOT 1 RÉALISÉ — EN ATTENTE DE VALIDATION** (24 enrichissem
 | P023 | `/assurances/epargne-retraite/per-individuel/` | Épargne & retraite | 04 | 842 | 15 | 6 | 04 | EN ATTENTE |
 | P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | 963 | 16 | 6 | 04 | EN ATTENTE |
 | P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | 772 | 14 | 6 | 04 | EN ATTENTE |
-| P002 | `/assurances/` | Assurances professionnelles | 01 | 1026 | 11 | 5 | 01 | PRÉSENTÉ |
+| P002 | `/assurances/` | Assurances professionnelles | 01 | 1026 | 11 | 5 | 01 | VALIDÉ |
 | P032 | `/assurances/multirisque-pro/` | Assurances professionnelles | 06 | 890 | 13 | 6 | 06 | EN ATTENTE |
 | P034 | `/assurances/multirisque-pro/locaux-professionnels/bureaux/` | Assurances professionnelles | 06 | 807 | 13 | 6 | 06 | EN ATTENTE |
 | P035 | `/assurances/multirisque-pro/locaux-professionnels/entrepot/` | Assurances professionnelles | 06 | 804 | 13 | 6 | 06 | EN ATTENTE |
@@ -63,16 +63,16 @@ Statut global : **LOT 1 RÉALISÉ — EN ATTENTE DE VALIDATION** (24 enrichissem
 | P060 | `/conseils/prevention-risques/` | Conseils & informations | 10 | 841 | 13 | 6 | 10 | EN ATTENTE |
 | P058 | `/conseils/prix-assurance-pro/` | Conseils & informations | 10 | 859 | 13 | 6 | 10 | EN ATTENTE |
 | P059 | `/conseils/rc-pro-ou-multirisque/` | Conseils & informations | 10 | 788 | 13 | 6 | 10 | EN ATTENTE |
-| P004 | `/contact/devis/` | Conversion & formulaires | 01 | 513 | 10 | 5 | 01 | PRÉSENTÉ |
-| P005 | `/contact/diagnostic-assurances/` | Conversion & formulaires | 01 | 519 | 10 | 4 | 01 | PRÉSENTÉ |
-| P003 | `/contact/` | Conversion & formulaires | 01 | 444 | 10 | 5 | 01 | PRÉSENTÉ |
-| P006 | `/contact/rappel/` | Conversion & formulaires | 01 | 456 | 10 | 5 | 01 | PRÉSENTÉ |
-| P008 | `/entreprises/creation-entreprise/` | Profils entreprises | 02 | 946 | 13 | 6 | 02 | EN ATTENTE |
-| P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | 730 | 13 | 5 | 02 | EN ATTENTE |
-| P007 | `/entreprises/` | Profils entreprises | 02 | 574 | 12 | 5 | 02 | EN ATTENTE |
-| P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | 788 | 13 | 5 | 02 | EN ATTENTE |
-| P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | 758 | 13 | 5 | 02 | EN ATTENTE |
-| P001 | `/` | Accueil | 01 | 751 | 11 | 6 | 01 | PRÉSENTÉ |
+| P004 | `/contact/devis/` | Conversion & formulaires | 01 | 513 | 10 | 5 | 01 | VALIDÉ |
+| P005 | `/contact/diagnostic-assurances/` | Conversion & formulaires | 01 | 519 | 10 | 4 | 01 | VALIDÉ |
+| P003 | `/contact/` | Conversion & formulaires | 01 | 444 | 10 | 5 | 01 | VALIDÉ |
+| P006 | `/contact/rappel/` | Conversion & formulaires | 01 | 456 | 10 | 5 | 01 | VALIDÉ |
+| P008 | `/entreprises/creation-entreprise/` | Profils entreprises | 02 | 946 | 13 | 6 | 02 | PLAN PRÉSENTÉ |
+| P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | 730 | 13 | 5 | 02 | PLAN PRÉSENTÉ |
+| P007 | `/entreprises/` | Profils entreprises | 02 | 574 | 12 | 5 | 02 | PLAN PRÉSENTÉ |
+| P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | 788 | 13 | 5 | 02 | PLAN PRÉSENTÉ |
+| P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | 758 | 13 | 5 | 02 | PLAN PRÉSENTÉ |
+| P001 | `/` | Accueil | 01 | 751 | 11 | 6 | 01 | VALIDÉ |
 | P071 | `/informations/accessibilite/` | Conseils & informations | 11 | 637 | 10 | 6 | 11 | EN ATTENTE |
 | P069 | `/informations/confidentialite/` | Conseils & informations | 11 | 639 | 10 | 6 | 11 | EN ATTENTE |
 | P070 | `/informations/cookies/` | Conseils & informations | 11 | 616 | 10 | 6 | 11 | EN ATTENTE |

@@ -106,9 +106,78 @@ pas de vérification de l'intermédiaire.
 | 2 | Section complète **« Vos voies de recours si un désaccord persiste : la médiation »** — réclamation écrite préalable → réponse insatisfaisante ou 2 mois de silence → saisine du Médiateur **dans l'année**, **gratuite**, recevabilité sous 3 semaines, solution sous 90 jours, avis non contraignant (droit au juge conservé), prescription suspendue (art. 2238 CC, plancher 6 mois), adresse TSA 50110 75441 Paris Cedex 09, médiateur interne possible (coordonnées dans les CG) | **Avant la FAQ**, après la nouvelle section 1 | Grande valeur informationnelle + confiance dans le site |
 | 3 | FAQ : +1 « Puis-je saisir la médiation sans avocat ? » (oui — procédure écrite gratuite, représentation possible à ses frais) | FAQ existante | — |
 
+
 ---
 
-## C. Formats éditoriaux prévus (design actuel conservé)
+## C. PLAN DÉTAILLÉ — LOT 2 (P007–P011) — SOUMIS, EN ATTENTE D'ACCORD
+
+Sources consultées (détail dans `RECHERCHES_SOURCES_OFFICIELLES.md`, section R5–R9) :
+**Service-Public F23667 + F37365** (assurance micro / assurance de l'entreprise, vérifiés 07/07/2026) ·
+**INSEE IP2092 « Créations d'entreprises en 2025 »** (janvier 2026) + **INPI chiffres clés 2025** (février 2026) ·
+**economie.gouv.fr — définition ETI** (loi de modernisation de l'économie, août 2008).
+
+### C.1 — P007 `/entreprises/` — Hub profils (574 mots, FAQ 5)
+
+**Lacunes** : aucun seuil sourcé pour situer un profil ; pas de contexte sur la diversité des situations.
+
+| # | Contenu | Emplacement | Objectif |
+|---|---------|-------------|----------|
+| 1 | Section **« Bien situer son profil : TPE, PME, ETI, grande entreprise »** — définitions avec seuils officiels : PME <250 salariés et (CA ≤50 M€ ou bilan ≤43 M€) ; ETI250–4 999 salariés (ou <250 avec CA >50 M€ et bilan >43 M€) ; grandes entreprises ≥500 salariés — source economie.gouv.fr | Après `copy--1` (« Le statut est un repère »), avant `list--2` | Le visiteur situe son profil avant de choisir son entrée |
+| 2 | FAQ +1 : **« Quelle différence entre TPE, PME et ETI ? »** (seuils + renvoi) | FAQ existante | Objection « mon entreprise est-elle concernée ? » |
+
+### C.2 — P008 `/entreprises/creation-entreprise/` — Création (946 mots, FAQ 6)
+
+**Lacunes** : pas de rappel du guichet unique INPI ; pas d'ordre de souscription au démarrage.
+
+| # | Contenu | Emplacement | Objectif |
+|---|---------|-------------|----------|
+| 1 | Section **« Le guichet unique INPI : le point de départ de toutes les formalités »** — depuis le 1er janvier 2023 toutes les formalités en ligne (formalites.entreprises.gouv.fr, opérateur INPI) ; pour une micro-entreprise, dépôt au plus tôt 1 mois avant / au plus tard 15 jours après le début d'activité ; le récépissé « en attente d'immatriculation » sert déjà pour les démarches, dont les assurances ; **1,7 million de créations d'entreprises enregistrées en 2025** (INPI) — l'INSEE recense **1 165 800 créations** la même année (+5 %) | Après `copy--1`, avant `steps--2` | Ancre le parcours dans la réalité administrative sourcée |
+| 2 | Section **« Dans quel ordre souscrire au démarrage ? »** — distinguer : (a) **avant l'activité** : décennale avant le premier chantier (BTP), RC pro avant d'exercer une activité réglementée, véhicule assuré avant utilisation ; (b) **dès le démarrage** : local loué, matériel ; (c) **au fil de l'eau** : revue à chaque évolution — sans aucun délai inventé | Entre `list--5` et `criteria--6` | Décision chronologique concrète, avant « Avant de choisir » |
+| 3 | FAQ +1 : **« Faut-il assurer son entreprise dès la première commande ? »** — réponse : ça dépend de l'activité (réglementée = oui avant ; sinon, local/véhicule dès le début) — renvoi Service-Public F23667 | FAQ existante | Reprend l'ordre de souscription en format court |
+
+### C.3 — P009 `/entreprises/micro-entrepreneurs/` — Micro (788 mots, FAQ 5)
+
+**Lacunes** : obligations pas toutes listées ; aucun recours en cas de refus ; pas de microassurance.
+
+| # | Contenu | Emplacement | Objectif |
+|---|---------|-------------|----------|
+| 1 | Section **« Ce que la loi impose (et ne impose pas) »** — obligations selon l'activité : RCP pour les activités réglementées, décennale pour le BTP, RC médicale pour la santé, assurance de chaque véhicule utilisé, local loué, mutuelle des salariés financée **au moins à 50 %** par l'employeur ; même sans obligation, Service-Public recommande de se protéger (multirisque professionnelle adaptable) | Entre `list--2` et `table--3` | Grille claire obligatoire / recommandé — source F23667 |
+| 2 | Encadré **« Un assureur refuse ? Le Bureau central de tarification »** — après **2 refus d'assureurs**, saisine possible du BCT pour les assurances listées (responsabilité civile des véhicules, décennale, catastrophes naturelles, RC médicale, RC des activités réglementées) : le BCT **fixe la prime** que l'assureur doit appliquer | Avant la FAQ, après `criteria--6` | Réassurance majeure, information rare et officielle |
+| 3 | FAQ +1 : **« Un assureur peut-il refuser de m’assurer ? »** → oui pour les risques libres ; pour les obligations (liste ci-dessus), recours BCT après 2 refus | FAQ existante | Objection « je serai refusé » traitée |
+
+### C.4 — P010 `/entreprises/tpe-pme/` — TPE/PME (758 mots, FAQ 5)
+
+**Lacunes** : pas de droit de résiliation concret ; pas de contexte sur la révision des contrats.
+
+| # | Contenu | Emplacement | Objectif |
+|---|---------|-------------|----------|
+| 1 | Section **« Réviser ses contrats : deux droits concrets »** — (1) **résiliation à tout moment après un an d’engagement**, sans frais ni justification, pour les entreprises de **moins de 10 salariés** dont le chiffre d’affaires ou le total de bilan n’excède pas **2 M€** (Service-Public Entreprendre F37365) ; (2) réexamen à chaque changement structurel (recrutement, déménagement, nouveau site, nouvelle activité) | Après `steps--4` (« Organiser une revue des contrats »), avant `copy--5` | Le droit vient couronner la démarche de revue |
+| 2 | FAQ +1 : **« Puis-je résilier mon assurance professionnelle en cours d’année ? »** — après un an d’engagement, sans frais, pour les <10 salariés et <2 M€ ; sinon, dates d’échéance du contrat | FAQ existante | Objection « m’engager trop longtemps » traitée |
+| 3 | Vérifier que la FAQ mutuelle cite bien le **50 %** minimum employeur (F37365) — compléter si absent | FAQ existante | Obligation sociale sourcée |
+
+### C.5 — P011 `/entreprises/eti-grandes-entreprises/` — ETI & grandes entreprises (730 mots, FAQ 5)
+
+**Lacunes** : profil non défini (aucun seuil) ; pas de distinction obligations transversales / choix structurants.
+
+| # | Contenu | Emplacement | Objectif |
+|---|---------|-------------|----------|
+| 1 | Section **« Situer le profil : de l’ETI à la grande entreprise »** — définition officielle : ETI = **250 à 4 999 salariés** avec CA ≤1,5 Md€ ou bilan ≤2 Md€ (ou <250 salariés mais CA >50 M€ et bilan >43 M€) ; catégorie née de la **loi de modernisation de l’économie d’août 2008** ; **5 400 ETI en France**, ~**3 millions de salariés**, **30 % des investissements** et **34 % des exportations** des entreprises | Après `copy--1`, avant `list--2` | Ancrage chiffré officiel (economie.gouv.fr) |
+| 2 | Section **« Ce qui est déjà imposé, ce qui se choisit »** — imposé : RC pro des activités réglementées, décennale (constructeurs), assurance des véhicules, mutuelle salariés **≥50 %** (renvoi F37365) ; choisi et structurant : consolidation des garanties entre filiales, protection des biens multi-sites, responsabilité des dirigeants, cybersécurité — **sans inventer de couverture ni de montant** | Entre `table--3` et `steps--4` | Grille de décision pour un dossier complexe |
+| 3 | FAQ +1 : **« Faut-il un seul assureur pour tout le groupe ? »** — ni oui ni non : vue consolidée et arbitrages d’un côté, spécialisation par risque de l’autre ; à arbitrer entité par entité | FAQ existante | Objection « un seul contrat suffit-il ? » traitée sans promesse |
+
+---
+
+### Synthèse lot 2 : ~14 enrichissements sur 5 pages — AUCUNE modification avant accord
+
+> **Densité éditoriale exigée (demande utilisateur du 17/12/2026)** : chaque page du lot sera
+> approfondie au-delà de la simple section — paragraphes de fond, encadrés pratiques (modèles,
+> checklists, chronologies), tableaux de décision, réponses de FAQ substantielles. Cible : pages
+> de **1 200 à 1 800 mots** (moyenne actuelle du lot : 759). Sans remplissage : chaque bloc doit
+> apporter une connaissance, une méthode ou un réflexe nouveau, sourcé ou pratique.
+
+---
+
+## D. Formats éditoriaux prévus (design actuel conservé)
 
 - `rich-section--copy` : paragraphes approfondis ; `--list` : listes structurées ; `--steps` : étapes ;
   `--criteria` : comparatifs/critères ; `--table` : tableaux ; FAQ = `details/summary` existants.
@@ -116,7 +185,7 @@ pas de vérification de l'intermédiaire.
 - **H2 informatifs** (pas de « Fonctionnement » vague) ; titres ≤ naturels, pas de sur-optimisation.
 - CTA :3 par page maximum (structure actuelle respectée) ; libellés variés ; **jamais Comparateur Pro présenté comme assureur**.
 
-## D. Contrôles exigés avant rapport de lot
+## E. Contrôles exigés avant rapport de lot
 
 Cohérence éditoriale · fiabilité des sources (trace dans `RECHERCHES_SOURCES_OFFICIELLES.md`) ·
 absence de répétition inter-pages · titres · liens (test 0 mort) · rendu (curl 200 + vérification visuelle) ·
