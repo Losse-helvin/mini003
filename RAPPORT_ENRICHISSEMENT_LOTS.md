@@ -659,7 +659,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 14 — Commerces, franchises et garages (P085–P090) : présenté le 18/12/2026
+## Lot 14 — Commerces, franchises et garages (P085–P090) : VALIDÉ LE 18/12/2026 (PR #34)
 
 **Périmètre** : 6 pages (hub commerces, boulangerie, commerce alimentaire, commerce de gros, franchises, garages automobiles), plan §P, sources R57–R60.
 
