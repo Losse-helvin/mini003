@@ -482,3 +482,47 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 5/5 dans la cible ; H1/title/meta/CTA — 0 régression ; **111 pages / 13 967 liens internes — 0 mort** ; FAQ doublons **0** ; bigrammes : seul reste la clause « Comparateur Pro n'est pas un assureur », identique par construction sur tout le site.
 
 **Capture** : section « L'avis d'échéance et le préavis de deux mois » de P054 (quatre étapes numérotées, encadré sources).
+
+---
+
+## Lot 10 — Conseils & informations (P056–P062) : présenté le 18/12/2026
+
+**Périmètre** : 7 pages (P056 hub conseils, P057 assurances obligatoires, P058 prix, P059 RC pro ou multirisque, P060 prévention, P061 FAQ, P062 glossaire), plan §L, sources R38–R43.
+
+**Mots : 5 067 → 10 951 (+116 %)**, 7/7 dans la cible. Les deux colonnes sont comptées avec le même script de mesure ; la colonne « avant » du SUIVI (5 185) provenait d'un compteur légèrement différent (+2 % environ), l'écart est donc de méthode, pas de contenu.
+
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P056 conseils (hub) | 559 | **1 480** | 6 → 7 |
+| P057 assurances obligatoires | 784 | **1 628** | 6 → 7 |
+| P058 prix d'une assurance pro | 842 | **1 618** | 6 → 7 |
+| P059 RC pro ou multirisque | 771 | **1 551** | 6 → 7 |
+| P060 prévention des risques | 818 | **1 740** | 6 → 7 |
+| P061 FAQ | 572 | **1 386** | **8 → 9** |
+| P062 glossaire | 721 | **1 548** | 6 → 7 |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P056** : « Trois codes qui décident d'un contrat professionnel » (code des assurances L112-2 et L113-12, code du travail L4121-1/L4121-2/R4121-1/R4512-2, code de la route L211-1, code de commerce L133-3 et L133-6) + « Les délais qui reviennent dans toutes les démarches » (tableau de six délais avec point de départ : L113-2 3°, L113-12, L113-15-1, R250-2, L114-1, L113-15-2).
+- **P057** : « Les quatre assurances que la loi impose, et à qui » (tableau obligation / débiteur / texte : L211-1, L241-1, L242-1, L1142-2 du code de la santé publique) + « Quand un client exige plus que la loi » (art. 1103 et 1231-1 du code civil, L521-4, L112-2).
+- **P058** : « Ce que contient une cotisation, au-delà du risque » (TSCA : art. 991 et 1001 CGI, décret n° 2026-562 en vigueur le 01/07/2026, taux 9 / 12 / 15 / 18 / 33 / 13,4 %) + « Comparer à garanties égales : ce que le conseil écrit permet de vérifier » (L112-2, L521-4, réserve L521-5 sur les grands risques de L111-6).
+- **P059** : « Deux responsabilités, deux régimes » (1231-1, 1240, prescription de l'art. 2224) + « Contrat d'indemnité, garantie de responsabilité : deux façons d'être remboursé » (L121-1, quote-part et franchise, plafond de responsabilité, fiche « fonctionnement dans le temps »).
+- **P060** : « Neuf principes, et ce qu'ils changent dans un dossier d'assurance » (L4121-1 et les neuf principes de L4121-2 dans sa rédaction issue de la loi 2016-1088) + « Le document unique et la coactivité : deux documents différents » (R4121-1, R4121-2, quarante ans de L4121-3-1, R4512-2 et contenu minimal).
+- **P061** : « D'où viennent les réponses de cette FAQ » (méthode, sources primaires, ce que la FAQ ne tranche pas) + « Ce que la prescription change à une réponse » (L114-1 avec tableau des points de départ, exception de cinq ans sécheresse, L114-2, L114-3, distinction avec l'art. 2224).
+- **P062** : « Quatre mots qui décident d'une indemnisation » (franchise et quote-part L121-1, L113-8 vs L113-9 et déchéance contractuelle, subrogation L121-12) + « Les délais et le vocabulaire qui va avec » (prescription, interruption, suspension, délai de carence, tableau récapitulatif).
+
+**Garde-fous §L tenus**
+- **Aucun prix, aucune prime, aucune franchise en euros** : les seuls pourcentages publiés sont les taux de la taxe sur les conventions d'assurance, présentés comme des taux de taxe, avec la réserve que le classement du risque est fait par l'assureur.
+- **R4121-2 et non l'ancienne numérotation** pour la mise à jour du document unique ; les quarante ans portent sur la **conservation des versions**, pas sur une durée de validité.
+- **Document unique ≠ plan de prévention**, et le seuil de 400 heures est présenté avec son mode de calcul (toutes entreprises et sous-traitants confondus) et l'alternative des travaux dangereux listés.
+- **L4121-1 et L4121-2 visent l'employeur** : la page précise que l'entrepreneur sans salarié n'y est pas soumis dans les mêmes termes.
+- **Deux prescriptions distinctes** (deux ans en assurance, cinq ans en responsabilité de droit commun) ; jamais de fusion.
+- **L113-8 (nullité pour fausse déclaration intentionnelle) n'est pas confondu avec L113-9** (réduction proportionnelle) ni avec la déchéance contractuelle.
+- **P061** : nouvelle question sans reprise de la clause de marque ; 8 → 9 questions, JSON-LD synchronisé.
+
+**Correction structurelle effectuée en cours de lot** : l'outil d'insertion de FAQ utilisé depuis le lot 7 supprimait la balise `</div>` de fermeture du bloc de questions à chaque ajout. **31 pages** (lots 7, 8, 9 et 10) présentaient donc un `div` non refermé. La fermeture a été rétablie sur ces 31 pages, et le `</div>` orphelin signalé lors du lot 3 sur **8 pages** `informations/*` et `metiers/` a été retiré. Résultat : **111 pages sur 111 ont désormais des balises `div` équilibrées** (vérifié page par page).
+
+**FAQ** : 6 → 7 sur six pages, 8 → 9 sur P061, HTML et JSON-LD vérifiés question par question ; `details` = nombre de questions sur les 7 pages.
+
+**Contrôles** : 7/7 dans la cible (1 386 à 1 740 mots) ; H1, title et meta **0 régression** (comparaison avec HEAD page par page) ; **111 pages / 13 967 liens internes — 0 mort** ; 0 doublon de question de FAQ introduit ; bigrammes de douze mots : **aucun groupe du lot 10** en double (seuls subsistent les groupes de la clause de marque).
+
+**Capture** : section « Neuf principes, et ce qu'ils changent dans un dossier d'assurance » de P060 (liste numérotée 01 à 09, encadré sources), rendue correctement.

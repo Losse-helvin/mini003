@@ -149,7 +149,7 @@ Date du jour : **17/12/2026**.
 | 06 | P032–P040 *(corrigé d’après le SUIVI : multirisque-pro, locaux professionnels, matériel/storages, perte d’exploitation)* | ✅ VALIDÉ ET FUSIONNÉ (R26–R28 : Service-Public F37365/F38603, Légifrance L113-8/9, L121-1, L121-18 loi 2026-403) — PR #26, 18/12/2026 |
 | 07 | P041–P045 *(corrigé : P041 = hub construction, P045 = protection juridique)* | ✅ VALIDÉ ET FUSIONNÉ (R29–R32 : Service-Public F2958, Légifrance L241-1/L242-1/L243-1-1/L243-2/L243-3, L127-1 à L127-3, fiche Cerema/BDT n° 06 TRC) — PR #27, 18/12/2026 |
 | 08 | P046–P050 | ✅ VALIDÉ ET FUSIONNÉ (R33–R35 : Service-Public F23667, Légifrance L211-1 + L324-2 code de la route, code de commerce L133-1/L133-3/L133-6/L133-8) — PR #28, 18/12/2026 |
-| 09 | P051–P055 | ✅ FAIT (R36–R37 : Légifrance L113-12 loi 2026-403 art. 30, L113-15-1, L113-15-2 / R113-11, L212-1 L243-4 L252-1 R250-2 BCT loi 2026-403 art. 34) — en attente d’accord |
+| 09 | P051–P055 | ✅ VALIDÉ ET FUSIONNÉ (R36–R37 : Légifrance L113-12 loi 2026-403 art. 30, L113-15-1, L113-15-2 / R113-11, L212-1 L243-4 L252-1 R250-2 BCT loi 2026-403 art. 34) — PR #29, 18/12/2026 |
 | 10 | P056–P062 | ✅ FAIT (R38–R43 : Légifrance code du travail L4121-1/L4121-2/R4121-1/R4121-2/L4121-3-1/R4512-2, CGI 991 et 1001, code des assurances L521-1/L521-4/L521-5, L114-1/L114-2/L114-3/L121-12, L121-1 + code civil 1103/1231-1/1240/2224) — en attente d’accord |
 | 11 | P063–P071 | Mentions légales (LCEN), confidentialité (RGPD), cookies (CNIL), accessibilité (RGAA/Déclaration) |
 | 12 | P072–P076 | Réclamations (L113-2, L113-5), attestations, médiation (R2) |
