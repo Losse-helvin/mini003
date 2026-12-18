@@ -576,7 +576,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 12 — Assistance : sinistre, suivi, attestations, contact (P072–P076) : présenté le 18/12/2026
+## Lot 12 — Assistance : sinistre, suivi, attestations, contact (P072–P076) : VALIDÉ LE 18/12/2026 (PR #32)
 
 **Périmètre** : 5 pages de la rubrique `assistance/` (hub, qui contacter en cas de sinistre, suivi d'une demande, attestations, nous contacter), plan §N, sources R49–R52.
 
@@ -611,3 +611,48 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 5/5 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 12** en double.
 
 **Capture** : section « Ce que doit contenir une attestation d'assurance » de P075 (tableau des mentions minimales et encadré sources), rendue correctement.
+
+---
+
+## Lot 13 — Assurances par métier, premier groupe (P077–P084) : présenté le 18/12/2026
+
+**Périmètre** : 8 pages (hub métiers, artisanat, coiffure-esthétique, BTP et quatre métiers du bâtiment), plan §O, sources R53–R56.
+
+**Mots : 6 287 → 10 904 (+73 %)**, 8/8 dans la cible (1 224 à 1 785 mots).
+
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P077 `/metiers/` | 624 | **1 224** | 6 → 7 |
+| P078 artisanat | 861 | **1 425** | 6 → 7 |
+| P079 coiffure-esthétique | 523 | **1 255** | 6 → 7 |
+| P080 BTP | 1 301 | **1 785** | 6 → 7 |
+| P081 plombier | 801 | **1 294** | 6 → 7 |
+| P082 électricien | 750 | **1 306** | 6 → 7 |
+| P083 maçon | 688 | **1 290** | 6 → 7 |
+| P084 peintre | 739 | **1 325** | 6 → 7 |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P077** : « Pourquoi l'assureur ne raisonne pas par métier » (A243-1, activités techniques et nomenclatures, limitation au secteur déclaré, activités accessoires) + « Trois informations à préparer avant toute demande » (activités réelles, sous-traitance dans les deux sens, qualification et habilitations, puis l'historique).
+- **P078** : « Qualification professionnelle et assurance : deux questions distinctes » (loi du 23 mai 1946, art. 3 : contrôle effectif et permanent ; la qualification n'est pas une couverture) + « Ce que l'activité déclarée ne dit pas de votre risque » (produits, lieux, biens confiés, personnes présentes, prestations accessoires).
+- **P079** : « Coiffure et techniques esthétiques : deux régimes, deux risques » (loi de 1946 vs CSP R1311-2 et R1311-3, certification ARS de cinq ans issue de l'arrêté du 5 mars 2024, absence d'attestation d'assurance dans le dossier ARS, tatoueurs hors L1142-2) + « Ce qu'un contrat de RC professionnelle doit couvrir dans un salon » (six points, dont les lieux d'exercice et les techniques nommées).
+- **P080** : « Les trois garanties légales et leur point de départ commun » (tableau parfait achèvement un an / bon fonctionnement deux ans / décennale dix ans, réception comme point de départ) + « Activité déclarée : le point de rupture le plus fréquent » (A243-1, techniques courantes et non courantes).
+- **P081** : « Plomberie : l'activité, la technique et le désordre » (périmètre déclaré, qualification du désordre selon l'ouvrage) + « Trois délais auxquels un plombier est exposé » (un an, deux ans minimum, dix ans).
+- **P082** : « Électricité : équipements dissociables et garantie biennale » (1792-3 contre 1792-2) + « Les activités que l'on exerce sans les avoir déclarées » (photovoltaïque, bornes de recharge, courant faible, dépannage pour un tiers, conseil).
+- **P083** : « Gros œuvre, solidité et éléments indissociables » (1792, 1792-2, 1792-6, 1792-3) + « Reprise en sous-œuvre : ce que change la technique non courante » (quatre étapes, accord préalable de l'assureur).
+- **P084** : « Finitions et ravalement : le désordre signalé dans l'année » (parfait achèvement tous lots, exclusion de l'usure et de l'usage) + « Le ravalement est-il une activité distincte ? » (activités techniques, ITE et imperméabilité de façade, technique non courante, trois documents à conserver).
+
+**Garde-fous §O tenus**
+- **Aucun montant, plafond, franchise ni prime inventé** ; aucune obligation d'assurance déduite d'une qualification professionnelle.
+- **Trois garanties jamais confondues** : parfait achèvement (un an, 1792-6), bon fonctionnement (deux ans minimum, 1792-3), décennale (dix ans, 1792, étendue par 1792-2) — point de départ unique, la réception.
+- **A243-1** : présenté comme siège des clauses types et de la limitation au secteur déclaré ; aucune clause type recopiée, aucune jurisprudence citée par numéro d'arrêt.
+- **Techniques courantes et non courantes** : expliquées par leur mécanisme, sans liste exhaustive et sans présenter une technique comme interdite.
+- **Tatouage, maquillage permanent, perçage** : obligations sanitaires décrites (déclaration ARS, hygiène, certification), jamais présentées comme une obligation d'assurance ; il est écrit que le dossier ARS ne demande aucune attestation d'assurance et que ces professionnels ne figurent pas parmi les personnes visées par L1142-2.
+- **Coiffure** : art. 3 de la loi du 23 mai 1946 résumé par son principe ; pas de liste de diplômes, la dispense des communes de moins de 2 000 habitants n'est pas présentée comme une règle générale.
+- **Sous-traitance** : évoquée comme fait d'exploitation à déclarer, sans reprendre les développements des lots 06 et 08.
+- Aucune clause de marque recopiée ; variantes utilisées pour L241-1, L113-8 et L114-1.
+
+**FAQ** : 6 → 7 sur les huit pages, HTML et JSON-LD vérifiés ; `details` = 7 partout.
+
+**Contrôles** : 8/8 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 13** en double.
+
+**Capture** : section « Les trois garanties légales et leur point de départ commun » de P080 (tableau et encadré source), rendue correctement.
