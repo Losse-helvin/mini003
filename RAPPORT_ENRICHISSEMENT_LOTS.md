@@ -326,3 +326,29 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 15/15 ≥ 1 800 mots ; H1/title/meta/FAQ JSON-LD/CTA/hrefs — 0 régression ; 14 779 liens — 0 mort ; bigrammes 12 mots : **0 répétition hors garde-fous** (clause Comparateur Pro conservée, FAQ PERP P023 variante, formules chiffrées réécrites en variantes distinctes par page). Capture : section « limite de déduction » de P023.
 
 **Garde-fous respectés** : aucun tarif/chiffre/obligation inventé — toutes les valeurs portent une source datée ; P019 garde ses 3 liens officiels et aucun montant ; P026 décrit les dispositifs du texte (pièces à réunir), sans stratégie « optimisée » ; Comparateur Pro jamais assureur.
+
+## Lot 5 — RC & cyber (P027–P031) : PLAN ACCORDÉ ET RÉALISÉ (18/12/2026)
+
+**Périmètre** : 5 pages (P027 rc-pro hub, P028 rc-exploitation, P029 rc-dirigeants, P030 rc-medicale, P031 cyber), plan §G du `PLAN_ENRICHISSEMENT_EDITORIAL.md`, sources R19–R22.
+
+**Mots : 4 241 → 8 046 (+89 %)** — toutes pages dans la cible 1 200–1 800 :
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P027 rc-pro | 1 001 | **1 735** | 6 → **7** |
+| P028 rc-exploitation | 826 | **1 545** | 6 → **7** |
+| P029 rc-dirigeants | 761 | **1 579** | 6 → **7** |
+| P030 rc-medicale | 794 | **1 579** | 6 → **7** |
+| P031 cyber | 859 | **1 608** | 6 → **7** |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P027** : « Déclarer un sinistre : le calendrier légal » (R20 : avis ≥ 5 j ouvrés / 2 j vol, circonstances 15 j LR, déchéance 4 conditions cumulatives, prescription 2 ans L114-1 ; R21 : écrit, modèle R33756) + « RC exploitation, dirigeants, médicale : trois garanties avant de comparer ».
+- **P028** : « L'activité change : déclarer les circonstances nouvelles » (R20 : 15 jours, LR, L113-2) + « Après le sinistre : le dossier à constituer » (R21 : descriptif précis, photos, factures, tiers, écrit de préférence).
+- **P029** : « RC exploitation ≠ RC dirigeants : séparer les rôles » + « Ce que l'entreprise couvre, ce que le dirigeant doit vérifier » (préposés, mandat, obligation vs statuts/prêt).
+- **P030** : « L'obligation d'assurance du professionnel de santé » (R22 : L1142-2 libéraux/établissements, plafonds = minima par décret **aucun montant**, sanctions L1142-25) + « Base réclamation et garantie subséquente » (R22/L251-2 : 1er assureur au moment de la 1ʳᵉ réclamation, fait connu = dommage + fait engageant, ≥ 5 ans après résiliation).
+- **P031** : « Trois horloges après une attaque » (R19 : plainte 72 h loi 2023-22 art. 5 pour l'indemnisation ; CNIL 72 h art. 33 RGPD + art. 34 ; R20 : assureur ≥ 5 j ouvrés — formulations distinctes de la FAQ CNIL existante) + « Après l'attaque : la conduite à tenir » (R19 : alerte, **ne pas payer la rançon**, registre des événements, preuves avant réinstallation, 17cyber, 3018, déclaration sinistre).
+
+**FAQ : 6 → 7 par page**, HTML + JSON-LD synchronisés (7/7 partout), profondeur `details` = 1 (imbrication réparée après insertion).
+
+**Contrôles** : 5/5 dans la cible 1 200–1 800 ; H1/title/meta/CTA/hrefs 0 régression ; **14 779 liens — 0 mort** ; FAQ dup 0 (variante « Quels éléments réunir avant de demander une étude cyber ? » sur P031) ; bigrammes : **0 répétition issue des nouvelles sections** (restants : crédits `rich-source` identiques préexistants dans HEAD + clauses générales héritées des lots antérieurs). Capture : section « Trois horloges » de P031.
+
+**Garde-fous** : délais uniquement avec référence textuelle (5 j ouvrés / 2 j / 15 j / 72 h ×2 / 2 ans) ; **aucun plafond RC médicale** (décret en vigueur = source) ; FAQ CNIL existante non recopiée ; Comparateur Pro jamais assureur (« service d'étude ») ; P032 multirisque-pro non touchée (lot 06).
