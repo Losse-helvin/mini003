@@ -147,8 +147,8 @@ Date du jour : **17/12/2026**.
 | 04 | P022–P026 *(corrigé : P027 = lot 05)* | ✅ FAIT (R16–R18 : Service-Public épargne salariale/participation/intéressement, impots.gouv cession dirigeant, BOFiP) — en attente d’accord |
 | 05 | P027–P031 *(corrigé : P032 = lot 06)* | ✅ FAIT (R19–R22 : Cybermalveillance, Légifrance L113-2, Service-Public R33756, Légifrance L1142-2) — en attente d’accord |
 | 06 | P032–P040 *(corrigé d’après le SUIVI : multirisque-pro, locaux professionnels, matériel/storages, perte d’exploitation)* | ✅ VALIDÉ ET FUSIONNÉ (R26–R28 : Service-Public F37365/F38603, Légifrance L113-8/9, L121-1, L121-18 loi 2026-403) — PR #26, 18/12/2026 |
-| 07 | P041–P045 *(corrigé : P041 = hub construction, P045 = protection juridique)* | ✅ FAIT (R29–R32 : Service-Public F2958, Légifrance L241-1/L242-1/L243-1-1/L243-2/L243-3, L127-1 à L127-3, fiche Cerema/BDT n° 06 TRC) — en attente d’accord |
-| 08 | P046–P050 | Activité professionnelle, INPI annuaire, véhicules pro |
+| 07 | P041–P045 *(corrigé : P041 = hub construction, P045 = protection juridique)* | ✅ VALIDÉ ET FUSIONNÉ (R29–R32 : Service-Public F2958, Légifrance L241-1/L242-1/L243-1-1/L243-2/L243-3, L127-1 à L127-3, fiche Cerema/BDT n° 06 TRC) — PR #27, 18/12/2026 |
+| 08 | P046–P050 | ✅ FAIT (R33–R35 : Service-Public F23667, Légifrance L211-1 + L324-2 code de la route, code de commerce L133-1/L133-3/L133-6/L133-8) — en attente d’accord |
 | 09 | P051–P055 | Besoins, résiliation (L113-2, L113-3), renouvellement, multi-établissements |
 | 10 | P056–P062 | Conseils : guides, FAQ, glossaire — renvois aux sources déjà validées |
 | 11 | P063–P071 | Mentions légales (LCEN), confidentialité (RGPD), cookies (CNIL), accessibilité (RGAA/Déclaration) |
@@ -264,3 +264,26 @@ Date du jour : **17/12/2026**.
 - **Principe indemnitaire** : dès le sinistre, l'**indemnisation s'applique sans recherche préalable de responsabilité** ; l'assurance intervient **uniquement en cours de chantier**, du premier jour jusqu'à la **réception** de l'ouvrage.
 - **Prolongation** de la durée du chantier : le maître d'ouvrage **doit informer l'assureur** dès que possible.
 - **Étendue usuelle** : travaux à compter de l'ouverture du chantier, matériaux et équipements à compter de leur arrivée sur le chantier ; **exclusions à vérifier** (intempéries, explosion) ; coût à étudier au cas par cas.
+
+### R33. Assurances du micro-entrepreneur — Service Public Entreprendre (fiche F23667, vérifiée le 07/07/2026 ; consultée le 18/12/2026)
+- **Véhicules** : si l’entreprise détient ou loue un ou plusieurs véhicules, elle doit être assurée **pour chacun** ; l’assurance porte sur les véhicules **utilisés dans le cadre de l’activité professionnelle** et couvre **tous les déplacements professionnels** ; elle couvre la **responsabilité du conducteur** et peut garantir le **vol, l’incendie, le bris de glace** ; souscription auprès d’une entreprise agréée pour les accidents causés par l’emploi de véhicules automobiles.
+- **Locaux loués** : assurance obligatoire du locataire — incendie, explosion, dégâts des eaux, catastrophe naturelle ; vol et effraction en option ; peut couvrir le matériel, les aménagements et les stocks.
+- **Salariés** : protection sociale complémentaire (mutuelle) obligatoire, avec participation de l’employeur **au moins 50 %**.
+- **Activités réglementées** : obligation d’assurance possible — **RCP** (professions du droit, de la santé) ou **décennale** (certains métiers du bâtiment) ; l’**annuaire des activités et professions réglementées de l’INPI** permet de vérifier son cas.
+- **Facultatives** : complémentaire santé ; **micro-assurance** réservée aux TPE de **moins de 10 salariés** et dont le chiffre d’affaires annuel ou le bilan est **inférieur à 2 millions d’euros**, sous conditions (début d’activité, pas de stocks importants, suivi par un réseau d’accompagnement).
+- L’assureur demande en principe l’activité, le chiffre d’affaires, le nombre de salariés, les locaux ou équipements et les antécédents de sinistres.
+
+### R34. Code des assurances, titre Ier « L’assurance des véhicules terrestres à moteur » — Légifrance (consulté le 18/12/2026)
+- **L211-1** (en vigueur depuis le 08/12/2023, ordonnance n° 2023-1138 du 6 décembre 2023) : toute personne physique ou morale **autre que l’État** dont la responsabilité civile peut être engagée du fait d’un véhicule doit, **pour faire circuler celui-ci**, être couverte par une assurance de responsabilité.
+- **Définition du véhicule** : tout **véhicule terrestre à moteur** — véhicule automoteur destiné à circuler sur le sol, actionné par une force mécanique sans être lié à une voie ferrée — **ainsi que toute remorque, même non attelée**. Le **fauteuil roulant automoteur** utilisé exclusivement pour le déplacement d’une personne en situation de handicap **n’est pas un véhicule** au sens de l’article.
+- Le contrat doit **aussi couvrir la responsabilité civile de toute personne ayant la garde ou la conduite, même non autorisée**, à l’exception des **professionnels de la réparation, de la vente et du contrôle de l’automobile**, ainsi que la **responsabilité civile des passagers**.
+- **En cas de vol**, le contrat ne couvre pas les dommages subis par les auteurs, coauteurs ou complices ; l’assureur est **subrogé** dans les droits du créancier de l’indemnité lorsque la garde ou la conduite a été obtenue **contre le gré du propriétaire**.
+- Les **membres de la famille** du conducteur ou de l’assuré et les **élèves** d’un établissement agréé d’enseignement de la conduite sont considérés comme des **tiers**.
+- **Sanction** : l’article **L324-2 du code de la route** punit de **3 750 €** d’amende le fait de mettre ou maintenir en circulation un véhicule sans assurance de responsabilité civile.
+
+### R35. Code de commerce, chapitre III « Des transporteurs » — Légifrance (consulté le 18/12/2026)
+- **L133-1** (en vigueur depuis le 21/09/2000) : « Le voiturier est garant de la perte des objets à transporter, hors les cas de la force majeure. Il est garant des avaries autres que celles qui proviennent du vice propre de la chose ou de la force majeure. » Toute clause contraire insérée dans la lettre de voiture, le tarif ou toute autre pièce est **nulle**.
+- **L133-3** : la réception des objets transportés **éteint toute action** contre le voiturier pour avarie ou perte partielle si, dans les **trois jours** (jours fériés non compris) suivant la réception, le destinataire n’a pas notifié sa **protestation motivée** par **acte extrajudiciaire ou lettre recommandée**. Une **demande d’expertise** formée dans ce délai (art. L133-4) **vaut protestation**. Stipulations contraires nulles, sauf transports internationaux.
+- **L133-6** : les actions pour avaries, pertes ou retards contre le voiturier sont **prescrites par un an** (sauf fraude ou infidélité) ; délai compté, en cas de perte totale, du jour où la remise aurait dû être effectuée, sinon du jour de la remise ou de l’offre au destinataire.
+- **L133-8** (en vigueur depuis le 10/12/2009) : « Seule est équipollente au dol la **faute inexcusable** du voiturier ou du commissionnaire de transport » — faute délibérée impliquant la conscience de la probabilité du dommage et son acceptation téméraire sans raison valable ; toute clause contraire réputée non écrite.
+- À défaut de convention écrite, un **contrat type général** approuvé par décret fixe les limites d’indemnisation, calculées sur le **poids brut** de la marchandise (montants non repris faute de vérification à la source primaire).
