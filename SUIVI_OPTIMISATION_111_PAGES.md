@@ -32,7 +32,7 @@
 | 13 | 8 | Métiers — Artisans & BTP | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 14 | 6 | Métiers — Commerce & distribution | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 15 | 5 | Métiers — Hôtellerie, formation & associations | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
-| 16 | 5 | Métiers — Services conseil & digital | EN ATTENTE | — |
+| 16 | 5 | Métiers — Services conseil & digital | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 17 | 5 | Métiers — Santé libéral & immobilier | EN ATTENTE | — |
 | 18 | 6 | Métiers — Industrie, transport & services | EN ATTENTE | — |
 
@@ -137,11 +137,11 @@
 | P093 | `/metiers/hotellerie-restauration/restaurant/` | Assurances par métier | 15 | secondaire | VALIDÉ | — |
 | P094 | `/metiers/formation/` | Assurances par métier | 15 | secondaire | VALIDÉ | — |
 | P095 | `/metiers/associations/` | Assurances par métier | 15 | secondaire | VALIDÉ | — |
-| P096 | `/metiers/services-conseil/` | Assurances par métier | 16 | PRINCIPALE | EN ATTENTE | — |
-| P097 | `/metiers/services-conseil/consultant/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
-| P098 | `/metiers/services-conseil/agence-communication/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
-| P099 | `/metiers/services-conseil/freelance-informatique/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
-| P100 | `/metiers/e-commerce/` | Assurances par métier | 16 | secondaire | EN ATTENTE | — |
+| P096 | `/metiers/services-conseil/` | Assurances par métier | 16 | PRINCIPALE | VALIDÉ | — |
+| P097 | `/metiers/services-conseil/consultant/` | Assurances par métier | 16 | secondaire | VALIDÉ | — |
+| P098 | `/metiers/services-conseil/agence-communication/` | Assurances par métier | 16 | secondaire | VALIDÉ | — |
+| P099 | `/metiers/services-conseil/freelance-informatique/` | Assurances par métier | 16 | secondaire | VALIDÉ | — |
+| P100 | `/metiers/e-commerce/` | Assurances par métier | 16 | secondaire | VALIDÉ | — |
 | P101 | `/metiers/sante-professions-liberales/` | Assurances par métier | 17 | PRINCIPALE | EN ATTENTE | — |
 | P102 | `/metiers/sante-professions-liberales/professionnels-sante/` | Assurances par métier | 17 | secondaire | EN ATTENTE | — |
 | P103 | `/metiers/sante-professions-liberales/droit-chiffre/` | Assurances par métier | 17 | secondaire | EN ATTENTE | — |
@@ -181,6 +181,8 @@
 | 2026-12-17 | 14 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +19 FAQ, 18 CTA, 4 titles, 6 FAQPage ; 0 anomalie image ; PR + fusion |
 | 2026-12-17 | 15 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +16 FAQ, 15 CTA, 3 titles, 5 FAQPage ; doublon hotel corrigé (check-in) |
 | 2026-12-17 | 15 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +16 FAQ, 15 CTA, 3 titles, 5 FAQPage ; 0 anomalie image restante ; PR + fusion |
+| 2026-12-17 | 16 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +14 FAQ, 15 CTA, 3 titles, 5 FAQPage ; href ADW intact |
+| 2026-12-17 | 16 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +14 FAQ, 15 CTA, 3 titles, 5 FAQPage ; href ADW intact ; PR + fusion |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -201,6 +203,6 @@
 | 13 | 8/8 | 4 H1 enrichis (43–56 c., 4 déjà conformes conservés), 4 titles resserrés (88→67, 83→69, 79→64, 82→66), 8 meta ≤ 165, 8 FAQPage JSON-LD ajoutés | +26 questions FAQ (6/page :26 ajoutées, pages BTP sourcées L241-1/L242-1), rappels « pas un assureur », aucune obligation inventée | 24 CTA (3/page, libellés uniques par page), 6 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 901 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 8 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 14 | 6/6 | 3 H1 enrichis (54–63 c., 3 déjà conformes conservés), 4 titles resserrés (85→73, 82→62, 77→62, 84→64), 6 meta ≤ 165, 6 FAQPage JSON-LD ajoutés | +19 questions FAQ (6/page), franchise ≠ assurance distinguée, conformité sanitaire ≠ assurance, L241-1 cité (garage) | 18 CTA (3/page, libellés uniques par page), 5 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 915 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 6 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 15 | 5/5 | 5 H1 enrichis (46–57 c.), 3 titles resserrés (76→64, 85→67, 76→63), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +16 questions FAQ (6/page), sécurité publique ≠ assurance, subventions ≠ assurance, bénévole ≠ salarié | 15 CTA (3/page, libellés uniques par page), 4 libellés hero dupliqués diversifiés | **Dernière anomalie prompt traitée** : P092 doublon remplacé par `hotel-guest-checkin-service.jpg` (orphelin réutilisé, ALT réécrite) — 10/10 + doublon hotel = 0 anomalie restante | Contrôles OK : 111 pages, 13 926 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200  VALIDÉ + PR + FUSION |
-| 16 | 0/5 | — | — | — | — | — | — |
+| 16 | 5/5 | 5 H1 enrichis (46–58 c.), 3 titles resserrés (79→66, 84→73, 83→70), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +14 questions FAQ (6/page), Cybermalveillance + notification CNIL 72 h citées (sources lot 05), données ≠ couverture automatique | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés, **href ADW P097 intact** | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 936 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200  VALIDÉ + PR + FUSION |
 | 17 | 0/5 | — | — | — | — | — | — |
 | 18 | 0/6 | — | — | — | — | — | — |
