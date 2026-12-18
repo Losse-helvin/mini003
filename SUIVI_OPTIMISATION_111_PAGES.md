@@ -28,7 +28,7 @@
 | 09 | 5 | Besoins professionnels | **VALIDÉ** | 2026-12-17 — PR #9 |
 | 10 | 7 | Conseils & guides | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 11 | 9 | Informations & conformité | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
-| 12 | 5 | Assistance & accompagnement | EN ATTENTE | — |
+| 12 | 5 | Assistance & accompagnement | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 13 | 8 | Métiers — Artisans & BTP | EN ATTENTE | — |
 | 14 | 6 | Métiers — Commerce & distribution | EN ATTENTE | — |
 | 15 | 5 | Métiers — Hôtellerie, formation & associations | EN ATTENTE | — |
@@ -113,11 +113,11 @@
 | P069 | `/informations/confidentialite/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
 | P070 | `/informations/cookies/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
 | P071 | `/informations/accessibilite/` | Conseils & informations | 11 | secondaire | VALIDÉ | — |
-| P072 | `/assistance/` | Assistance & accompagnement | 12 | PRINCIPALE | EN ATTENTE | — |
-| P073 | `/assistance/qui-contacter-sinistre/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | ALT artisan à corriger |
-| P074 | `/assistance/suivi-demande/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | ALT personne à corriger |
-| P075 | `/assistance/attestations-contrats/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | — |
-| P076 | `/assistance/nous-contacter/` | Assistance & accompagnement | 12 | secondaire | EN ATTENTE | — |
+| P072 | `/assistance/` | Assistance & accompagnement | 12 | PRINCIPALE | VALIDÉ | — |
+| P073 | `/assistance/qui-contacter-sinistre/` | Assistance & accompagnement | 12 | secondaire | VALIDÉ | ALT artisan à corriger |
+| P074 | `/assistance/suivi-demande/` | Assistance & accompagnement | 12 | secondaire | VALIDÉ | ALT personne à corriger |
+| P075 | `/assistance/attestations-contrats/` | Assistance & accompagnement | 12 | secondaire | VALIDÉ | — |
+| P076 | `/assistance/nous-contacter/` | Assistance & accompagnement | 12 | secondaire | VALIDÉ | — |
 | P077 | `/metiers/` | Assurances par métier | 13 | PRINCIPALE | EN ATTENTE | — |
 | P078 | `/metiers/artisanat/` | Assurances par métier | 13 | PRINCIPALE | EN ATTENTE | — |
 | P079 | `/metiers/artisanat/coiffure-esthetique/` | Assurances par métier | 13 | secondaire | EN ATTENTE | — |
@@ -173,6 +173,8 @@
 | 2026-12-17 | 10 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +18 FAQ, 21 CTA, 7 titles resserrés, 7 FAQPage ; 0 anomalie image |
 | 2026-12-17 | 10 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +18 FAQ, 21 CTA, 7 titles resserrés, 7 FAQPage ; 0 anomalie image ; PR + fusion |
 | 2026-12-17 | 11 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +51 FAQ, 27 CTA, 2 titles, 9 FAQPage ; 0 anomalie image ; rejoué sur nouvelle branche après perte au changement |
+| 2026-12-17 | 12 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +15 FAQ, 15 CTA, 3 titles, 5 FAQPage ; 2 dernières ALT du prompt corrigées |
+| 2026-12-17 | 12 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +15 FAQ, 15 CTA, 3 titles, 5 FAQPage ; 10/10 anomalies image du prompt traitées ; PR + fusion |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -189,7 +191,7 @@
 | 09 | 5/5 | 2 H1 enrichis (hub 12→49 c., multi-établissements), 5 titles resserrés (76–86 → 56–66), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +16 questions FAQ (6/page, 30 au total sur le lot), rappel « Comparateur Pro n’est pas un assureur » | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 815 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ 6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200 |
 | 10 | 7/7 | 6 H1 enrichis (1 conservé, 41–51 c.), 7 titles resserrés (78–88 → 58–69), 7 meta ≤ 165, 7 FAQPage JSON-LD ajoutés | +18 questions FAQ (6/page, page FAQ dédiée conservée à 8 ; 36 au total sur le lot), sources INPI citées | 21 CTA (3/page, libellés uniques par page), 6 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 829 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 7 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 11 | 9/9 | 9 H1 enrichis (39–54 c.), 1 title réécrit (81 → 54 c.) + 1 (84 → 60), 9 meta ≤ 165, 9 FAQPage JSON-LD ajoutés | +51 questions FAQ (6/page dont3 ajoutées à la FAQ d'accessibilité existante), aucune mention légale altérée, aucune déclaration de conformité inventée | 27 CTA (3/page, libellés uniques par page), 5 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 865 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 9 pages en HTTP 200 | VALIDÉ + PR + FUSION |
-| 12 | 0/5 | — | — | — | — | — | — |
+| 12 | 5/5 | 5 H1 enrichis (42–60 c.), 3 titles resserrés (87→64, 83→58, 82→61), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +15 questions FAQ (6/page), aucune promesse de délai, renvoi assureur/intermédiaire systématique | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | **2 ALT corrigées (dernières du prompt)** : P073 artisan (MOYEN), P074 personne (FAIBLE) — 0 anomalie restante | Contrôles OK : 111 pages, 13 879 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 13 | 0/8 | — | — | — | — | — | — |
 | 14 | 0/6 | — | — | — | — | — | — |
 | 15 | 0/5 | — | — | — | — | — | — |
