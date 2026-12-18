@@ -485,7 +485,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 10 — Conseils & informations (P056–P062) : présenté le 18/12/2026
+## Lot 10 — Conseils & informations (P056–P062) : VALIDÉ LE 18/12/2026 (PR #30)
 
 **Périmètre** : 7 pages (P056 hub conseils, P057 assurances obligatoires, P058 prix, P059 RC pro ou multirisque, P060 prévention, P061 FAQ, P062 glossaire), plan §L, sources R38–R43.
 
