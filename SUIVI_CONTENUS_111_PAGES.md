@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — **LOT 09 VALIDÉ ET FUSIONNÉ** (P051–P055, besoins, 3 355 → 6 690 mots, +99 %, PR #29) — **LOT 10 VALIDÉ ET FUSIONNÉ** (P056–P062, conseils, 5 067 → 10 951 mots, +116 %, PR #30).
+Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — **LOT 09 VALIDÉ ET FUSIONNÉ** (P051–P055, besoins, 3 355 → 6 690 mots, +99 %, PR #29) — **LOT 10 VALIDÉ ET FUSIONNÉ** (P056–P062, conseils, 5 067 → 10 951 mots, +116 %, PR #30) — **LOT 11 VALIDÉ ET FUSIONNÉ** (P063–P071, informations, 5 441 → 11 798 mots, +117 %, PR #31).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
@@ -73,15 +73,15 @@ Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 a
 | P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | 788 | 13 | 5 | 02 | VALIDÉ |
 | P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | 758 | 13 | 5 | 02 | VALIDÉ |
 | P001 | `/` | Accueil | 01 | 751 | 11 | 6 | 01 | VALIDÉ |
-| P071 | `/informations/accessibilite/` | Conseils & informations | 11 | 637 | 10 | 6 | 11 | EN ATTENTE |
-| P069 | `/informations/confidentialite/` | Conseils & informations | 11 | 639 | 10 | 6 | 11 | EN ATTENTE |
-| P070 | `/informations/cookies/` | Conseils & informations | 11 | 616 | 10 | 6 | 11 | EN ATTENTE |
-| P065 | `/informations/fonctionnement/` | Conseils & informations | 11 | 567 | 9 | 6 | 11 | EN ATTENTE |
-| P063 | `/informations/` | Conseils & informations | 11 | 512 | 9 | 6 | 11 | EN ATTENTE |
-| P068 | `/informations/mentions-legales/` | Conseils & informations | 11 | 621 | 10 | 6 | 11 | EN ATTENTE |
-| P066 | `/informations/partenaires-transparence/` | Conseils & informations | 11 | 642 | 10 | 6 | 11 | EN ATTENTE |
-| P064 | `/informations/qui-sommes-nous/` | Conseils & informations | 11 | 684 | 10 | 6 | 11 | EN ATTENTE |
-| P067 | `/informations/reclamations/` | Conseils & informations | 11 | 656 | 10 | 6 | 11 | EN ATTENTE |
+| P071 | `/informations/accessibilite/` | Conseils & informations | 11 | 637 | 10 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P069 | `/informations/confidentialite/` | Conseils & informations | 11 | 639 | 10 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P070 | `/informations/cookies/` | Conseils & informations | 11 | 616 | 10 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P065 | `/informations/fonctionnement/` | Conseils & informations | 11 | 567 | 9 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P063 | `/informations/` | Conseils & informations | 11 | 512 | 9 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P068 | `/informations/mentions-legales/` | Conseils & informations | 11 | 621 | 10 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P066 | `/informations/partenaires-transparence/` | Conseils & informations | 11 | 642 | 10 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P064 | `/informations/qui-sommes-nous/` | Conseils & informations | 11 | 684 | 10 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
+| P067 | `/informations/reclamations/` | Conseils & informations | 11 | 656 | 10 | 6 | 11 | VALIDÉ — lot 11 (PR #31, 18/12) |
 | P107 | `/metiers/agriculture/` | Assurances par métier | 18 | 993 | 13 | 6 | 18 | EN ATTENTE |
 | P079 | `/metiers/artisanat/coiffure-esthetique/` | Assurances par métier | 13 | 535 | 10 | 6 | 13 | EN ATTENTE |
 | P078 | `/metiers/artisanat/` | Assurances par métier | 13 | 889 | 10 | 6 | 13 | EN ATTENTE |

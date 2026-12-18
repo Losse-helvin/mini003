@@ -526,3 +526,50 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 7/7 dans la cible (1 386 à 1 740 mots) ; H1, title et meta **0 régression** (comparaison avec HEAD page par page) ; **111 pages / 13 967 liens internes — 0 mort** ; 0 doublon de question de FAQ introduit ; bigrammes de douze mots : **aucun groupe du lot 10** en double (seuls subsistent les groupes de la clause de marque).
 
 **Capture** : section « Neuf principes, et ce qu'ils changent dans un dossier d'assurance » de P060 (liste numérotée 01 à 09, encadré sources), rendue correctement.
+
+---
+
+## Lot 11 — Informations légales, confiance et transparence (P063–P071) : VALIDÉ LE 18/12/2026 (PR #31)
+
+**Périmètre** : 9 pages de la rubrique `informations/` (hub, qui sommes-nous, fonctionnement, partenaires et transparence, réclamations, mentions légales, confidentialité, cookies, accessibilité), plan §M, sources R44–R48.
+
+**Mots : 5 441 → 11 798 (+117 %)**, 9/9 dans la cible (1 230 à 1 381 mots).
+
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P063 `/informations/` | 496 | **1 230** | 6 → 7 |
+| P064 qui sommes-nous | 671 | **1 354** | 6 → 7 |
+| P065 fonctionnement | 554 | **1 275** | 6 → 7 |
+| P066 partenaires et transparence | 625 | **1 308** | 6 → 7 |
+| P067 réclamations | 641 | **1 286** | 6 → 7 |
+| P068 mentions légales | 607 | **1 336** | 6 → 7 |
+| P069 confidentialité | 621 | **1 381** | 6 → 7 |
+| P070 cookies | 603 | **1 267** | 6 → 7 |
+| P071 accessibilité | 623 | **1 361** | 6 → 7 |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P063** : « La carte des obligations d'information du site » (tableau des six obligations — LCEN 1-1, RGPD 13-14, art. 82 loi Informatique et Libertés, art. 47 loi 2005-102, L112-2, réclamation — et la page qui les traite) + « Ce que ces pages ne peuvent pas encore affirmer » (trois catégories de pièces manquantes, ordre de complétion, sanctions).
+- **P064** : « Le rôle exact d'un service d'orientation » (ni assureur, ni gestionnaire de contrat, ni arbitre ; L521-1 et L521-4 ; trois vérifications à la portée du visiteur) + « Ce que nous ne faisons pas » (prime, acceptation du risque, litige, conseil juridique) .
+- **P065** : « Les cinq étapes d'une demande, et ce que chacune engage » (description d'activité, besoin, transmission, proposition L112-2, souscription) + « Qui fait quoi : éditeur, distributeur, assureur » (tableau des rôles, règle de preuve, cas du refus avec le BCT).
+- **P066** : « Impartialité, rémunération et liens financiers : ce qui doit être dit » (L521-1, informations dues par l'intermédiaire, distinction rémunération / liens financiers / impartialité) + « Ce que la transparence ne change pas » (les offres restent celles des assureurs, comparateur ≠ courtier, gratuité ≠ absence de rémunération).
+- **P067** : « Quatre voies de recours, quatre délais » (tableau réclamation / médiation / BCT / justice, plus la réclamation CNIL) + « Ce qu'une réclamation utile doit contenir » (cinq éléments, deux erreurs fréquentes, prescription de deux ans).
+- **P068** : « Ce que la loi exige de publier » (tableau des mentions de l'article 1-1 de la LCEN, exception de l'éditeur non professionnel, sanction de l'article 1-2) + « Ce qui reste à renseigner, et pourquoi nous ne l'inventons pas » (cinq séries de pièces, traçabilité, refus de publier une version incomplète).
+- **P069** : « Sept droits, un délai d'un mois » (tableau des articles 15 à 21 et 77, délai de l'article 12, prolongation motivée, gratuité, forme de la demande) + « Ce que la CNIL attend d'une information lisible » (les quatre adjectifs de l'article 12, contenu des articles 13 et 14, ce que cela interdit).
+- **P070** : « Deux régimes : exemption et consentement » (exemptions de l'article 82, mesure d'audience sous quatre conditions, qualités du consentement, durées de bonne pratique) + « Ce qu'un bandeau doit permettre » (tableau des six exigences, question de la liberté du consentement, exemption attachée à l'usage).
+- **P071** : « Qui est obligé, et à partir de quel seuil » (les quatre catégories de l'article 47, seuil de 250 M€, décret 2019-768, sanctions Arcom, régime européen de 2025) + « Ce que contient une déclaration d'accessibilité » (six rubriques, calcul du taux, cycle de mise à jour, dérogation documentée).
+
+**Garde-fous §M tenus**
+- **Aucune donnée d'entreprise inventée** : ni raison sociale, ni siège, ni immatriculation, ni capital, ni hébergeur, ni DPO, ni durée de conservation, ni nom de partenaire. Les pages conservent leur marquage « à valider » et expliquent ce qui manque.
+- **Aucune revendication de conformité** : pas de « conforme RGAA », pas de niveau de conformité annoncé ; P071 indique que la mention honnête, sans audit, est « non conforme » et ne la revendique pas.
+- **LCEN article 1-1 et 1-2** (numérotation issue de la loi SREN du 21 mai 2024), et non l'ancien 6-III.
+- **RGPD** : délai d'un mois et prolongation de deux mois avec information motivée ; réclamation (77) distincte du recours juridictionnel (78) ; aucune finalité ni durée inventée.
+- **Cookies** : six mois de conservation du choix présentés comme **bonne pratique** CNIL ; treize et vingt-cinq mois rattachés à la mesure d'audience exemptée ; exemption attachée à l'usage et non à l'outil.
+- **Accessibilité** : seuil de 250 M€ rattaché aux entreprises privées ; régime européen signalé avec réserve de périmètre ; dérogation pour charge disproportionnée présentée comme à documenter.
+- **Voies de recours** : quatre voies distinctes, aucun délai propre au service promis, médiation présentée comme non contraignante et non automatique.
+- **Clause de marque** : aucune reprise littérale de la phrase de pied de page ; variantes utilisées.
+
+**FAQ** : 6 → 7 sur les neuf pages, HTML et JSON-LD vérifiés question par question ; `details` = 7 partout.
+
+**Contrôles** : 9/9 dans la cible ; H1, title et meta **0 régression** (comparaison avec HEAD page par page) ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** (section, div, table, ul, ol, details) ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 11** en double.
+
+**Capture** : section « Ce que la loi exige de publier » de P068 (tableau des mentions LCEN et encadré sources), rendue correctement.
