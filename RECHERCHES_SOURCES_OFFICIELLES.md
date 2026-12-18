@@ -152,7 +152,7 @@ Date du jour : **17/12/2026**.
 | 09 | P051–P055 | ✅ VALIDÉ ET FUSIONNÉ (R36–R37 : Légifrance L113-12 loi 2026-403 art. 30, L113-15-1, L113-15-2 / R113-11, L212-1 L243-4 L252-1 R250-2 BCT loi 2026-403 art. 34) — PR #29, 18/12/2026 |
 | 10 | P056–P062 | ✅ FAIT (R38–R43 : Légifrance code du travail L4121-1/L4121-2/R4121-1/R4121-2/L4121-3-1/R4512-2, CGI 991 et 1001, code des assurances L521-1/L521-4/L521-5, L114-1/L114-2/L114-3/L121-12, L121-1 + code civil 1103/1231-1/1240/2224) — en attente d’accord |
 | 11 | P063–P071 | ✅ FAIT (R44–R48 : LCEN art. 1-1/1-2 (loi SREN 2024-449), RGPD art. 12/15-22/77, CNIL cookies (recommandation 2026), art. 47 loi 2005-102 + décret 2019-768 + RGAA, synthèse des voies de recours) — en attente d’accord |
-| 12 | P072–P076 | ✅ FAIT (R49–R52 : Légifrance L113-2 4° (délais de déclaration), L241-1/L243-2/A243-2 à A243-5 + arrêté du 5 janvier 2016 (attestations), synthèse des délais légaux, L112-2 réclamation et médiation) — en attente d’accord |
+| 12 | P072–P076 | ✅ VALIDÉ ET FUSIONNÉ (R49–R52 : Légifrance L113-2 4° (délais de déclaration), L241-1/L243-2/A243-2 à A243-5 + arrêté du 5 janvier 2016 (attestations), synthèse des délais légaux, L112-2 réclamation et médiation) — PR #32 |
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
 
 ---

@@ -576,7 +576,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 12 — Assistance : sinistre, suivi, attestations, contact (P072–P076) : présenté le 18/12/2026
+## Lot 12 — Assistance : sinistre, suivi, attestations, contact (P072–P076) : VALIDÉ LE 18/12/2026 (PR #32)
 
 **Périmètre** : 5 pages de la rubrique `assistance/` (hub, qui contacter en cas de sinistre, suivi d'une demande, attestations, nous contacter), plan §N, sources R49–R52.
 
