@@ -149,8 +149,8 @@ Date du jour : **17/12/2026**.
 | 06 | P032–P040 *(corrigé d’après le SUIVI : multirisque-pro, locaux professionnels, matériel/storages, perte d’exploitation)* | ✅ VALIDÉ ET FUSIONNÉ (R26–R28 : Service-Public F37365/F38603, Légifrance L113-8/9, L121-1, L121-18 loi 2026-403) — PR #26, 18/12/2026 |
 | 07 | P041–P045 *(corrigé : P041 = hub construction, P045 = protection juridique)* | ✅ VALIDÉ ET FUSIONNÉ (R29–R32 : Service-Public F2958, Légifrance L241-1/L242-1/L243-1-1/L243-2/L243-3, L127-1 à L127-3, fiche Cerema/BDT n° 06 TRC) — PR #27, 18/12/2026 |
 | 08 | P046–P050 | ✅ VALIDÉ ET FUSIONNÉ (R33–R35 : Service-Public F23667, Légifrance L211-1 + L324-2 code de la route, code de commerce L133-1/L133-3/L133-6/L133-8) — PR #28, 18/12/2026 |
-| 09 | P051–P055 | ✅ FAIT (R36–R37 : Légifrance L113-12 loi 2026-403 art. 30, L113-15-1, L113-15-2 / R113-11, L212-1 L243-4 L252-1 R250-2 BCT loi 2026-403 art. 34) — en attente d’accord |
-| 10 | P056–P062 | Conseils : guides, FAQ, glossaire — renvois aux sources déjà validées |
+| 09 | P051–P055 | ✅ VALIDÉ ET FUSIONNÉ (R36–R37 : Légifrance L113-12 loi 2026-403 art. 30, L113-15-1, L113-15-2 / R113-11, L212-1 L243-4 L252-1 R250-2 BCT loi 2026-403 art. 34) — PR #29, 18/12/2026 |
+| 10 | P056–P062 | ✅ FAIT (R38–R43 : Légifrance code du travail L4121-1/L4121-2/R4121-1/R4121-2/L4121-3-1/R4512-2, CGI 991 et 1001, code des assurances L521-1/L521-4/L521-5, L114-1/L114-2/L114-3/L121-12, L121-1 + code civil 1103/1231-1/1240/2224) — en attente d’accord |
 | 11 | P063–P071 | Mentions légales (LCEN), confidentialité (RGPD), cookies (CNIL), accessibilité (RGAA/Déclaration) |
 | 12 | P072–P076 | Réclamations (L113-2, L113-5), attestations, médiation (R2) |
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
@@ -301,3 +301,67 @@ Date du jour : **17/12/2026**.
 - Textes parallèles modifiés par le même article 34 : **L243-4** (assurance construction), **L252-1** (responsabilité civile médicale — **deux refus** exigés), **L125-6** (catastrophes naturelles), L215-1, L215-2, L220-5.
 - **R250-2** : saisine dans les **quinze jours** du refus, sous peine d’irrecevabilité ; la demande d’assurance doit être adressée par **lettre recommandée avec avis de réception** au siège de l’assureur ; le **silence de l’assureur vaut refus** au-delà de **quinze jours** (ou **quarante-cinq jours** en construction et en responsabilité civile médicale).
 - **L212-3** : l’assureur qui maintient son refus après fixation de la prime par le BCT est considéré comme ne fonctionnant plus conformément à la réglementation (retrait d’agrément ou sanctions).
+
+---
+
+## Lot 10 — P056–P062 (Conseils & informations) — recherches du 18/12/2026
+
+### R38. Prévention des risques professionnels — Code du travail (Légifrance, versions en vigueur au 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P060 `/conseils/prevention-risques/` |
+| **Information collectée** | **L4121-1** : l'employeur prend les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des travailleurs — 1° actions de prévention des risques professionnels, 2° actions d'information et de formation, 3° organisation et moyens adaptés ; il veille à l'adaptation de ces mesures au changement des circonstances. **L4121-2** (en vigueur depuis le 10/08/2016, loi n° 2016-1088 art. 5) : neuf principes généraux — éviter les risques ; évaluer ceux qui ne peuvent être évités ; combattre à la source ; adapter le travail à l'homme ; tenir compte de l'évolution de la technique ; remplacer le dangereux par le moins dangereux ; planifier la prévention dans un ensemble cohérent ; priorité aux protections collectives sur les individuelles ; donner les instructions appropriées. **R4121-1** : transcription et mise à jour des résultats de l'évaluation dans un **document unique**, avec inventaire des risques par **unité de travail**, y compris les ambiances thermiques. **R4121-2** (décret n° 2022-395 du 18/03/2022, en vigueur depuis le 31/03/2022) : mise à jour **au moins chaque année dans les entreprises d'au moins onze salariés**, lors de toute décision d'aménagement important, et lorsqu'une information supplémentaire intéressant l'évaluation est portée à la connaissance de l'employeur. **L4121-3-1 (V)** : les versions successives du document unique sont conservées **au moins quarante ans** et mises à disposition des travailleurs et anciens travailleurs ; **dépôt dématérialisé** sur un portail numérique, à compter du 01/07/2023 pour les entreprises d'au moins 150 salariés, puis à des dates fixées par décret selon les effectifs. |
+| **Source** | Légifrance — code du travail, articles L4121-1, L4121-2, L4121-3-1, R4121-1 et R4121-2 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019913 (L4121-2) ; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000023794014 (R4121-1 à R4121-4) ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043893919 (L4121-3-1) |
+| **Usage prévu** | P060 : section « Neuf principes, et ce qu'ils changent dans un dossier d'assurance » (L4121-1, L4121-2) + section « Le document unique : un document daté, pas une case cochée » (R4121-1, R4121-2, L4121-3-1). |
+
+### R39. Coactivité — inspection commune et plan de prévention (Code du travail, Légifrance, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P060 `/conseils/prevention-risques/` |
+| **Information collectée** | **R4512-2** (en vigueur depuis le 01/05/2008) : avant l'exécution d'une opération par une entreprise extérieure, **inspection commune** des lieux, installations et matériels ; le chef de l'entreprise utilisatrice délimite le secteur, matérialise les zones dangereuses, indique les voies de circulation et d'accès ; les chefs d'entreprise **analysent en commun les risques d'interférence** et arrêtent, si ces risques existent, un **plan de prévention**. Le plan est **établi par écrit** avant le début des travaux : 1° dès que l'opération atteint **400 heures** de travail prévisible sur une période ≤ 12 mois (toutes entreprises extérieures et sous-traitants confondus) ; 2° quelle que soit la durée, pour les **travaux dangereux** figurant sur une liste fixée par arrêté (arrêté du 19/03/1993 ; 10/05/1994 en agriculture). Contenu minimal (R4512-7) : phases d'activité dangereuses et moyens de prévention, adaptation des matériels et conditions d'entretien, instructions aux travailleurs, organisation des premiers secours, conditions de participation des travailleurs d'une entreprise aux travaux d'une autre. Le plan écrit est tenu à disposition de l'inspection du travail et des agents de prévention pendant toute la durée des travaux. |
+| **Source** | Légifrance — code du travail, articles R4512-2 et R4512-7 (consultation du 18/12/2026) ; complément de lecture : INRS, « Format et contenu des plans de prévention » |
+| **URL** | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000018491552/ ; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000018529787/ |
+| **Usage prévu** | P060 : section « Quand un intervenant extérieur entre dans les locaux » — inspection commune, seuil de 400 heures, travaux dangereux, contenu minimal, et lien avec la déclaration de sinistre. |
+
+### R40. Fiscalité de la cotisation — taxe sur les conventions d'assurance (CGI, Légifrance, versions en vigueur au 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P058 `/conseils/prix-assurance-pro/` |
+| **Information collectée** | **Article 991 CGI** : toute convention d'assurance conclue avec une société d'assurance est soumise à une **taxe annuelle et obligatoire** (taxe sur les conventions d'assurance), due par l'assureur et liquidée par lui ; la base est constituée des sommes stipulées au profit de l'assureur et de leurs accessoires. **Article 1001 CGI** (modifié par le décret n° 2026-562 du 29/06/2026, en vigueur depuis le 01/07/2026) : le tarif est fixé **par catégorie de risque** — **9 %** pour « toutes autres assurances » ; **12 %** pour l'incendie de biens affectés de façon permanente et exclusive à un usage professionnel autre qu'agricole ; **12 %** pour les pertes d'exploitation consécutives à l'incendie dans le cadre d'autres activités professionnelles ; **18 %** pour les véhicules terrestres à moteur hors assurance obligatoire ; **15 %** pour l'assurance obligatoire des utilitaires visés au 5° quater ; **33 %** pour l'obligation d'assurance de l'article L211-1 du code des assurances, autres véhicules ; **13,4 %** (primes échues depuis le 01/01/2017) pour la protection juridique. |
+| **Source** | Légifrance — code général des impôts, articles 991 et 1001 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069577/LEGISCTA000006162646/ ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373350 |
+| **Usage prévu** | P058 : section « Ce que contient une cotisation, au-delà du risque » — la part fiscale, les taux par catégorie, et pourquoi deux devis ne se comparent pas hors taxes. **Aucun montant de prime** n'est cité ; les taux sont présentés comme des taux de taxe, jamais comme un prix. |
+
+### R41. Devoir de conseil et information du distributeur (Code des assurances, Légifrance, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P057 `/conseils/assurances-obligatoires/`, P058 `/conseils/prix-assurance-pro/` |
+| **Information collectée** | Ordonnance n° 2018-361 du 16/05/2018, articles en vigueur depuis le 01/10/2018. **L521-1** : les distributeurs agissent de manière **honnête, impartiale et professionnelle**, au mieux des intérêts du souscripteur ou de l'adhérent. **L521-4** : avant la conclusion, le distributeur **précise par écrit**, sur la base des informations obtenues, les **exigences et besoins** du souscripteur, fournit des informations objectives sous une forme compréhensible, exacte et non trompeuse, **conseille un contrat cohérent** et **précise les raisons** de ce conseil ; la recommandation personnalisée consiste à expliquer pourquoi une option correspond le mieux aux exigences et besoins. **L521-5** : ces obligations ne s'appliquent pas aux contrats couvrant les risques de l'article **L111-6** (grands risques) ni aux traités de réassurance. |
+| **Source** | Légifrance — code des assurances, articles L521-1, L521-4 et L521-5 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/id/LEGISCTA000036920587/ ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036920558 |
+| **Usage prévu** | P058 : section « Comparer à garanties égales : ce que le conseil écrit permet de vérifier ». P057 : paragraphe sur la preuve du besoin exprimé, sans transformer le conseil en garantie de couverture. |
+
+### R42. Prescription, interruption et subrogation (Code des assurances, Légifrance, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P061 `/conseils/faq/`, P062 `/conseils/glossaire/` |
+| **Information collectée** | **L114-1** (modifié par la loi n° 2021-1837 du 28/12/2021, en vigueur depuis le 30/12/2021) : toutes actions dérivant d'un contrat d'assurance sont **prescrites par deux ans** à compter de l'événement qui y donne naissance ; **exception de cinq ans** pour les dommages résultant de mouvements de terrain consécutifs à la sécheresse-réhydratation des sols reconnus catastrophe naturelle (L125-1) ; le délai ne court, en cas de réticence ou déclaration inexacte, que du jour où l'assureur en a eu connaissance, et en cas de sinistre que du jour où les intéressés en ont eu connaissance ; quand l'action de l'assuré a pour cause le recours d'un tiers, le délai ne court que du jour de l'action en justice du tiers ou de l'indemnisation par l'assuré. **L114-2** : la prescription est interrompue par les causes ordinaires et par la **désignation d'experts** à la suite d'un sinistre ; l'envoi d'une **lettre recommandée avec accusé de réception** par l'assureur (paiement de la prime) ou par l'assuré (règlement de l'indemnité) l'interrompt également. **L114-3** : les parties ne peuvent, même d'un commun accord, **modifier la durée de la prescription** ni ajouter aux causes de suspension ou d'interruption. **L121-12** (version en vigueur depuis le 25/06/2025, loi n° 2025-568 du 23/06/2025 art. 3) : l'assureur qui a payé l'indemnité est **subrogé**, à concurrence de cette indemnité, dans les droits et actions de l'assuré contre les tiers ; il peut être déchargé en tout ou partie si la subrogation ne peut plus s'opérer du fait de l'assuré ; **aucun recours** contre les proches, préposés et personnes vivant habituellement au foyer, sauf **malveillance**. |
+| **Source** | Légifrance — code des assurances, articles L114-1, L114-2, L114-3 et L121-12 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044607740 ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051786012 |
+| **Usage prévu** | P061 : section « Ce que la prescription change à une réponse ». P062 : entrées **prescription**, **subrogation** et **recours de l'assureur**. |
+
+### R43. Contrat d'indemnité et responsabilités (Code des assurances et code civil, Légifrance, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P059 `/conseils/rc-pro-ou-multirisque/`, P057 `/conseils/assurances-obligatoires/` |
+| **Information collectée** | **L121-1 du code des assurances** : « L'assurance relative aux biens est un **contrat d'indemnité** ; l'indemnité due par l'assureur à l'assuré ne peut pas dépasser le montant de la valeur de la chose assurée au moment du sinistre » ; il peut être stipulé que l'assuré reste son propre assureur pour une somme ou une quotité déterminée, ou qu'il supporte une **déduction fixée d'avance** sur l'indemnité. **Code civil** : **1103** — « Les contrats légalement formés tiennent lieu de loi à ceux qui les ont faits » ; **1231-1** — le débiteur est condamné à des dommages et intérêts pour inexécution ou retard, sauf force majeure ; **1240** — « Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer » ; **2224** — les actions personnelles ou mobilières se prescrivent par **cinq ans** à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits. |
+| **Source** | Légifrance — code des assurances art. L121-1 ; code civil art. 1103, 1231-1, 1240 et 2224 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006792236 (L121-1) ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010123/ (1231-1) ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041571 (1240) |
+| **Usage prévu** | P059 : section « Deux responsabilités, deux régimes » (contractuelle / extracontractuelle, prescription de cinq ans) + section « Pourquoi un contrat d'indemnité ne dit pas la même chose qu'une garantie de responsabilité ». P057 : paragraphe sur l'exigence contractuelle (1103) et la responsabilité de l'inexécution (1231-1). |
