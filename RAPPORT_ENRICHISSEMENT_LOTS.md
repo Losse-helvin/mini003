@@ -4,7 +4,7 @@ Un rapport détaillé par lot, présenté après vérification complète, **avan
 
 ---
 
-## LOT 1 — P001–P006 : ACCUEIL, HUB ASSURANCES & CONTACT — RÉALISÉ, EN ATTENTE DE VALIDATION
+## LOT 1 — P001–P006 : ACCUEIL, HUB ASSURANCES & CONTACT — ✅ VALIDÉ LE 17/12/2026 (PR #19, `f283f8e`)
 
 Plan : `PLAN_ENRICHISSEMENT_EDITORIAL.md` §B (accord utilisateur reçu le 17/12/2026).
 Réalisé le 17/12/2026 — 23 enrichissements + 2 questions FAQ de seuil (P005).
@@ -103,6 +103,23 @@ Réalisé le 17/12/2026 — 23 enrichissements + 2 questions FAQ de seuil (P005)
 
 ---
 
+### Passerelle d'approfondissement — 17/12/2026 (demande utilisateur)
+
+Constat utilisateur : les textes restent trop courts. Densité éditoriale relevée sur les6 pages
+(sources inchangées, aucun nouveau chiffre — tout est issu des recherches R1–R4 déjà tracées) :
+
+| Page | Avant | Après | Apports |
+|------|-------|-------|---------|
+| P001 | 1 110 mots | **1 686** (+576) | Section marché +2 paragraphes (lecture honnête des chiffres,3 conditions d'une comparaison sérieuse) ; **+ section « Cinq erreurs qui coûtent cher avant de souscrire »** (avant la FAQ) ; FAQ2 réponses étoffées (obligatoires : activité/biens/organisation ; RC vs multirisque : périmètres) |
+| P002 | 1 833 | **2 212** (+379) | Exemple de lecture A/B (valeurs fictives explicitées) dans les critères ; **« vérification en trois minutes »** ORIAS ;2 réponses FAQ étoffées (exhaustivité, préparation de demande en4 familles) |
+| P003 | 879 | **1 168** (+289) | **Modèle de message en4 lignes** (objet/contexte/demande/pièces) ; « une réclamation efficace :4 éléments » ;2 FAQ étoffées (engagement, sinistre) |
+| P004 | 942 | **1 226** (+284) | « Et si un document manque ? » (droit à la demande écrite) ; **tableau Critère / Question à poser / Signal d'alerte** (5 lignes) ; FAQ prix étoffée |
+| P005 | 862 | **1 089** (+227) | **« Après le diagnostic : trois issues possibles »** (compléter/ajuster/confirmer) ; dl +2 questions (inquiétude, priorités) ; FAQ diagnostic étoffée |
+| P006 | 894 | **1 168** (+31 %) | **« Avant l'appel : reconstituez la chronologie »** ; **« Préparer une saisine efficace :4 pièces »** (médiation) ;2 FAQ étoffées (délai, sinistre) |
+
+**Total lot 1 : 5 580 → 8 549 mots (+2 969, +53 %)** — moyenne page : 930 → **1 425 mots**.
+Densité applicable désormais **à chaque lot** (y compris le lot 2).
+
 ### Synthèse des contrôles lot 1
 
 | Contrôle | Résultat |
@@ -121,7 +138,7 @@ Réalisé le 17/12/2026 — 23 enrichissements + 2 questions FAQ de seuil (P005)
 
 ---
 
-## LOT 2 — P007–P011 : PROFILS ENTREPRISES — NON COMMENCÉ
+## LOT 2 — P007–P011 : PROFILS ENTREPRISES — EN COURS (recherches + plan à soumettre)
 _(recherches prévues : INPI, guichet-entreprises, URSSAF micro-entrepreneur, obligations TPE/PME)_
 
 ## LOTS 3 À 18 — NON COMMENCÉS
@@ -133,4 +150,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 
 | Lot | Plan présenté | Réalisation présentée | Validation utilisateur |
 |-----|---------------|----------------------|------------------------|
-| 01 | 17/12/2026 (accord reçu) | 17/12/2026 | ⏳ EN ATTENTE |
+| 01 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
