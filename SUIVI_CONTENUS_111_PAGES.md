@@ -16,13 +16,13 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | 773 | 14 | 6 | 07 | EN ATTENTE |
 | P041 | `/assurances/construction/` | Assurances professionnelles | 07 | 990 | 14 | 6 | 07 | EN ATTENTE |
 | P044 | `/assurances/construction/tous-risques-chantier/` | Assurances professionnelles | 07 | 763 | 14 | 6 | 07 | EN ATTENTE |
-| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | 859 | 14 | 6 | 05 | EN ATTENTE |
-| P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | 861 | 16 | 6 | 04 | VALIDÉ |
-| P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | 712 | 14 | 6 | 04 | VALIDÉ |
-| P021 | `/assurances/epargne-retraite/` | Épargne & retraite | 04 | 544 | 11 | 6 | 04 | VALIDÉ |
-| P023 | `/assurances/epargne-retraite/per-individuel/` | Épargne & retraite | 04 | 842 | 15 | 6 | 04 | VALIDÉ |
-| P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | 963 | 16 | 6 | 04 | VALIDÉ |
-| P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | 772 | 14 | 6 | 04 | VALIDÉ |
+| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | 859 | 14 | 6 | 05 | PRÉSENTÉ |
+| P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | 861 | 16 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | 712 | 14 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P021 | `/assurances/epargne-retraite/` | Épargne & retraite | 04 | 544 | 11 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P023 | `/assurances/epargne-retraite/per-individuel/` | Épargne & retraite | 04 | 842 | 15 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | 963 | 16 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | 772 | 14 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P002 | `/assurances/` | Assurances professionnelles | 01 | 1026 | 11 | 5 | 01 | VALIDÉ |
 | P032 | `/assurances/multirisque-pro/` | Assurances professionnelles | 06 | 890 | 13 | 6 | 06 | EN ATTENTE |
 | P034 | `/assurances/multirisque-pro/locaux-professionnels/bureaux/` | Assurances professionnelles | 06 | 807 | 13 | 6 | 06 | EN ATTENTE |
@@ -34,19 +34,19 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P039 | `/assurances/multirisque-pro/materiel-marchandises/` | Assurances professionnelles | 06 | 635 | 12 | 6 | 06 | EN ATTENTE |
 | P040 | `/assurances/multirisque-pro/perte-exploitation/` | Assurances professionnelles | 06 | 719 | 13 | 6 | 06 | EN ATTENTE |
 | P045 | `/assurances/protection-juridique/` | Assurances professionnelles | 07 | 819 | 14 | 6 | 07 | EN ATTENTE |
-| P020 | `/assurances/protection-sociale/` | Santé & protection sociale | 03 | 496 | 10 | 6 | 03 | VALIDÉ |
-| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | 1001 | 13 | 6 | 05 | EN ATTENTE |
-| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | 761 | 13 | 6 | 05 | EN ATTENTE |
-| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | 826 | 12 | 6 | 05 | EN ATTENTE |
-| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | 794 | 13 | 6 | 05 | EN ATTENTE |
-| P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | 808 | 14 | 6 | 03 | VALIDÉ |
-| P019 | `/assurances/sante-prevoyance/loi-madelin/` | Santé & protection sociale | 03 | 958 | 14 | 6 | 03 | VALIDÉ |
-| P017 | `/assurances/sante-prevoyance/mutuelle-collective/` | Santé & protection sociale | 03 | 698 | 14 | 6 | 03 | VALIDÉ |
-| P016 | `/assurances/sante-prevoyance/prevoyance-collective/` | Santé & protection sociale | 03 | 674 | 14 | 6 | 03 | VALIDÉ |
-| P015 | `/assurances/sante-prevoyance/prevoyance-dirigeant/` | Santé & protection sociale | 03 | 775 | 14 | 6 | 03 | VALIDÉ |
-| P014 | `/assurances/sante-prevoyance/prevoyance-independants/` | Santé & protection sociale | 03 | 826 | 14 | 6 | 03 | VALIDÉ |
-| P018 | `/assurances/sante-prevoyance/protection-sociale-collective/` | Santé & protection sociale | 03 | 714 | 13 | 6 | 03 | VALIDÉ |
-| P013 | `/assurances/sante-prevoyance/sante-independants/` | Santé & protection sociale | 03 | 762 | 14 | 6 | 03 | VALIDÉ |
+| P020 | `/assurances/protection-sociale/` | Santé & protection sociale | 03 | 496 | 10 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | 1001 | 13 | 6 | 05 | PRÉSENTÉ |
+| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | 761 | 13 | 6 | 05 | PRÉSENTÉ |
+| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | 826 | 12 | 6 | 05 | PRÉSENTÉ |
+| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | 794 | 13 | 6 | 05 | PRÉSENTÉ |
+| P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | 808 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P019 | `/assurances/sante-prevoyance/loi-madelin/` | Santé & protection sociale | 03 | 958 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P017 | `/assurances/sante-prevoyance/mutuelle-collective/` | Santé & protection sociale | 03 | 698 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P016 | `/assurances/sante-prevoyance/prevoyance-collective/` | Santé & protection sociale | 03 | 674 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P015 | `/assurances/sante-prevoyance/prevoyance-dirigeant/` | Santé & protection sociale | 03 | 775 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P014 | `/assurances/sante-prevoyance/prevoyance-independants/` | Santé & protection sociale | 03 | 826 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P018 | `/assurances/sante-prevoyance/protection-sociale-collective/` | Santé & protection sociale | 03 | 714 | 13 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
+| P013 | `/assurances/sante-prevoyance/sante-independants/` | Santé & protection sociale | 03 | 762 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P047 | `/assurances/vehicules-pro/auto-utilitaire/` | Assurances professionnelles | 08 | 685 | 14 | 6 | 08 | EN ATTENTE |
 | P048 | `/assurances/vehicules-pro/flotte-automobile/` | Assurances professionnelles | 08 | 722 | 14 | 6 | 08 | EN ATTENTE |
 | P046 | `/assurances/vehicules-pro/` | Assurances professionnelles | 08 | 907 | 14 | 6 | 08 | EN ATTENTE |

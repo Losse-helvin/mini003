@@ -264,6 +264,61 @@ Cohérence éditoriale · fiabilité des sources (trace dans `RECHERCHES_SOURCES
 absence de répétition inter-pages · titres · liens (test 0 mort) · rendu (curl 200 + vérification visuelle) ·
 CTA intacts · **aucun chiffre/délai/tarif inventé**.
 
+
+## G. Lot 5 — Plan éditorial : RC & cyber (P027–P031)
+
+**Statut : PLAN PRÉSENTÉ — en attente de validation.** (Aucune modification HTML avant accord.)
+
+**Périmètre : 5 pages** (4 241 mots, cible 1 200–1 800 → ~7 000 mots, +65 %).
+*Correction de périmètre : le tableau indiquait « P028–P032 », mais le `SUIVI` classe P032 `/assurances/multirisque-pro/` au **lot 06** — SUIVI fait foi, tableau corrigé.*
+
+**P027** `/assurances/rc-pro/` — 1 001 mots, 6 FAQ (page hub).
+**P028** `/assurances/rc-pro/rc-exploitation/` — 826 mots, 6 FAQ.
+**P029** `/assurances/rc-pro/rc-dirigeants/` — 761 mots, 6 FAQ.
+**P030** `/assurances/rc-pro/rc-medicale/` — 794 mots, 6 FAQ.
+**P031** `/assurances/cyber/` — 859 mots, 6 FAQ.
+
+### R19–R22 (nouvelles sources, consultées 17/12/2026)
+
+**R19 — Cybermalveillance.gouv.fr** (fiches rançongiciel du 23/11/2026 et piratage du 05/11/2026) :
+- Conduite à tenir : alerte du service/prestataire, parcours d’assistance 17cyber.gouv.fr, **registre des événements et actions**, conservation des preuves, **plainte avant la réinstallation** des appareils.
+- **Loi n° 2023-22 du 24 janvier 2023, article 5** : dans le cadre d’une assurance cyber, **déposer plainte dans les 72 heures** à compter de la connaissance de l’attaque est une condition pour être indemnisé.
+- **CNIL** : notification dans les **72 heures** (article 33 RGPD) si des données personnelles ont été consultées, modifiées ou détruites ; information individuelle des personnes si le risque est élevé (article 34).
+- **Ne pas payer la rançon** ; déclaration du sinistre à l’assureur ; 3018 / Info Escroqueries pour l’accompagnement.
+
+**R20 — Légifrance : article L113-2 du code des assurances** (LEGIARTI000035731302, version en vigueur depuis le 01/04/2018) :
+- Obligations de l’assuré : payer la prime ; répondre exactement aux questions de déclaration du risque ; déclarer les **circonstances nouvelles** qui aggravent ou créent des risques — par lettre recommandée, dans les **15 jours** de la connaissance ; **avis du sinistre dès connaissance et au plus tard selon le contrat, sans pouvoir être inférieur à cinq jours ouvrés** (2 jours ouvrés en cas de vol).
+- **Déchéance pour déclaration tardive** : seulement si une clause le prévoit, si elle est en caractères très apparents, si l’assureur **prouve le préjudice** causé par le retard, et si le retard n’est pas dû au cas fortuit ou à la force majeure.
+- L114-1 : les actions se prescrivent par **deux ans** à compter de l’événement (L114-2 : la réclamation écrite interrompt — déjà tracé en R2 du lot 1).
+
+**R21 — Service-Public : « Déclarer le sinistre à son assureur »** (fiche + modèle de lettre, R33756) : la déclaration se fait de préférence par écrit, avec descriptif précis, photographies, factures et coordonnées du tiers le cas échéant.
+
+**R22 — Légifrance : article L1142-2 du code de la santé publique** (section LEGISCTA000006185260) :
+- **Obligation d’assurance** : professionnels de santé libéraux, établissements, services et organismes de soins, producteurs de produits de santé → assurance de leur responsabilité civile ou administrative pour les dommages subis par des tiers (atteintes à la personne) dans le cadre de l’activité.
+- Les contrats peuvent prévoir des **plafonds de garantie, dont les minima sont fixés par décret en Conseil d’État** (ne pas citer de montant : le décret fait foi).
+- **Base réclamation** (art. L251-2 du code des assurances) : l’assureur en cours au moment de la **première réclamation** prend le sinistre, quelle que soit la date des faits ; la garantie subséquente de l’ancien contrat court pendant au moins cinq ans après résiliation ; un fait est « connu » quand l’assureur est informé du dommage et d’un fait engageant sa responsabilité.
+- **Sanctions** : manquement à l’obligation d’assurance → sanctions disciplinaires par l’instance compétente (L1142-25).
+
+### Apports par page
+
+| Page | Sections ajoutées (cible 1 200–1 800) | Source |
+|---|---|---|
+| **P027** hub RC pro | *« Déclarer un sinistre : le calendrier légal »* (R20 : avis ≥ 5 j ouvrés, 2 j vol, circonstances nouvelles 15 j LR, 3 conditions de déchéance, prescription 2 ans) ; *« RC pro : distinguer les garanties avant de comparer »* (RC exploitation / dirigeants / médicale, obligation selon métier via annuaire INPI R8) | R20, R21 |
+| **P028** rc-exploitation | *« L’activité change : déclarer les circonstances nouvelles »* (R20 : 15 jours, LR, aggravation/création de risque) ; *« Après le sinistre : le dossier à constituer »* (R21 : descriptif, photos, factures, tiers, écrit) — angle terrain, distinct de P027 | R20, R21 |
+| **P029** rc-dirigeants | *« RC exploitation ≠ RC dirigeants : séparer les rôles »* (faute de gestion vs dommages d’exploitation, personnes couvertes selon le contrat) ; *« Ce que l’entreprise couvre, ce que le dirigeant doit vérifier »* (préposés, mandat, garantie personnelle) | cadre R4 (lot 1) + lecture contrat |
+| **P030** rc-medicale | *« L’obligation d’assurance du professionnel de santé »* (R22 : L1142-2, libéraux et établissements, sanctions disciplinaires) ; *« Base réclamation et garantie subséquente »* (R22 : L251-2, 1er assureur au moment de la réclamation, 5 ans, fait connu) ; plafonds = « minima fixés par décret », **aucun montant cité** | R22 |
+| **P031** cyber | *« Trois horloges après une attaque »* (R19 : plainte 72 h loi 2023-22 art. 5 pour l’indemnisation, CNIL 72 h art. 33 RGPD, déclaration assureur ≥ 5 j L113-2 — formulations distinctes de la FAQ CNIL existante) ; *« Après l’attaque : la conduite à tenir »* (R19 : ne pas payer, 17cyber, registre, preuves avant réinstallation, déclaration sinistre) | R19, R20 |
+
+Chaque page : **+1 FAQ** (6 → 7), JSON-LD synchronisé.
+
+### Gardes-fous lot 5
+
+- **Délais** uniquement ceux des textes cités avec leur référence : 5 jours ouvrés / 2 jours (vol) / 15 jours (circonstances) / 72 heures (CNIL, plainte cyber) / 2 ans (prescription) — jamais de délai inventé ni de « délai d’alan ».
+- **Aucun montant de plafond RC médicale** (le décret fait foi) ; minima RC pro intermédiaires = R4 du lot 1 déjà présent — ne pas dupliuer le texte du lot 1.
+- **Cyber** : ne pas recopier la FAQ existante « notification CNIL 72 heures » ; la section traite les **trois** obligations distinctement et autrement.
+- Distinction obligatoire (RC santé, déclaration) / contractuel (délais du contrat ≥ minima légaux) / facultatif (garanties optionnelles) ; Comparateur Pro jamais assureur ; pas de faux promesse d’indemnisation.
+- H1 ≤ 65 c. ; title ≤ 75 ; meta ≤ 165 ; FAQ ≤ 7 ; anres uniques ; style/composants conservés ; lots 1–4 intacts.
+
 ## F. Lot 4 — Plan éditorial : Épargne & retraite (P022–P026)
 
 **Statut : PLAN ACCORDÉ, RÉALISÉ ET VALIDÉ LE 17/12/2026 (PR #23).**

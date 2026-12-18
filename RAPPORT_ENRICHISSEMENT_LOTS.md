@@ -297,3 +297,32 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
 | 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #22) |
 | 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #23) |
+
+## Refaire les lots 3 et 4 — plus de texte, plus de sources officielles (15 pages)
+
+Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moins de texte, et de source, refaire les 2 dernier avec plus de texte et de source officiel » → refonte éditoriale des lots 3 (P012–P021) et 4 (P022–P026).
+
+**Recherches (R23–R25, tracées dans `RECHERCHES_SOURCES_OFFICIELLES.md`)**
+- **R23 URSSAF** — cotisations TNS : maladie 1 taux progressif (0 % <20 % PASS → 8,5 % >300 % PASS hors Cipav) ; maladie 2-IJ 0,30 % ≤ 3 PASS (144 180 € 2026) ; CSG-CRDS 9,70 % ; ACRE 12 mois ; allocations 3,10 % ; LFSS 2024 art. 18 + décret 2024-688 (05/07/2024), applicables à partir d’avril 2026 ; barèmes au 27/02/2026.
+- **R24 BOFiP** (BOI-IR-BASE-20-50-20 et -10 du 17/02/2026) — limite de déduction PER = max(10 % PASS ; 10 % revenus ≤ 8 PASS) − épargne retraite professionnelle ; **report 3→5 ans** (loi 2026-103 du 19/02/2026 art. 10, revenus 2026) ; **≥70 ans non déductibles** (art. 9) ; option non-déduction irrévocable (CoMoFi L224-20) ; garanties déductibles L142-3 décès/invalidité/perte d’autonomie ; non déductibles prévoyance/perte d’emploi/valeur de rachat (163 quinvicies).
+- **R25 Agirc-Arrco** (04/03/2026) — points = (assiette × taux) ÷ valeur d’achat, arrondi au centième ; compte unique depuis 01/01/2019 (1 pt Arrco = 1 pt Agirc-Arrco) ; valeur d’achat fixée annuellement par le CA, effective au 1er janvier suivant (art. 28 ANI) ; points crédités pendant arrêts ; espace perso + relevé de compte.
+
+**Mots par page (avant → après)**
+| Page | Avant | Après | Page | Avant | Après |
+|---|---|---|---|---|---|
+| P012 sante-prevoyance | 1 040 | **1 823** | P019 loi-madelin | 1 527 | **1 896** |
+| P013 sante-independants | 998 | **1 952** | P020 protection-sociale | 832 | **1 924** |
+| P014 prevoyance-independants | 993 | **1 830** | P021 epargne-retraite | 850 | **1 865** |
+| P015 prevoyance-dirigeant | 1 355 | **1 831** | P022 retraite-dirigeant | 1 381 | **1 819** |
+| P016 prevoyance-collective | 1 295 | **1 881** | P023 per-individuel | 1 341 | **1 833** |
+| P017 mutuelle-collective | 1 330 | **1 936** | P024 retraite-collective | 1 617 | **1 943** |
+| P018 protection-sociale-collective | 1 369 | **1 819** | P025 epargne-salariale | 1 554 | **1 819** |
+| | | | P026 gestion-patrimoine-dirigeants | 1 376 | **1 863** |
+
+**Total : 27 956 mots** (11 405 avant refonte → **+145 %**, toutes pages ≥ 1 800).
+
+**Contenu ajouté (sections `rich-section--{7d…8d}`)** : chaque page gagne une section sourcée de 500 à 800 mots — citation visible nom de la source + URL/fiche + date (URSSAF 05/10/2026 et 27/02/2026, BOFiP 17/02/2026, Agirc-Arrco 04/03/2026, Service-Public F35063/F33754/F38214, loi 2026-103, décret 2024-688…). Angles : financer la protection TNS, maladie 2 détaillée, santé payante 22,27 € (2026), points Agirc-Arrco, limite de déduction PER calculée, comptes officiels à ouvrir, pièces du dossier cession, carte « qui paie quoi ».
+
+**Contrôles** : 15/15 ≥ 1 800 mots ; H1/title/meta/FAQ JSON-LD/CTA/hrefs — 0 régression ; 14 779 liens — 0 mort ; bigrammes 12 mots : **0 répétition hors garde-fous** (clause Comparateur Pro conservée, FAQ PERP P023 variante, formules chiffrées réécrites en variantes distinctes par page). Capture : section « limite de déduction » de P023.
+
+**Garde-fous respectés** : aucun tarif/chiffre/obligation inventé — toutes les valeurs portent une source datée ; P019 garde ses 3 liens officiels et aucun montant ; P026 décrit les dispositifs du texte (pièces à réunir), sans stratégie « optimisée » ; Comparateur Pro jamais assureur.
