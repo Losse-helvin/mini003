@@ -30,7 +30,7 @@
 | 11 | 9 | Informations & conformité | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 12 | 5 | Assistance & accompagnement | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 13 | 8 | Métiers — Artisans & BTP | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
-| 14 | 6 | Métiers — Commerce & distribution | EN ATTENTE | — |
+| 14 | 6 | Métiers — Commerce & distribution | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 15 | 5 | Métiers — Hôtellerie, formation & associations | EN ATTENTE | — |
 | 16 | 5 | Métiers — Services conseil & digital | EN ATTENTE | — |
 | 17 | 5 | Métiers — Santé libéral & immobilier | EN ATTENTE | — |
@@ -126,12 +126,12 @@
 | P082 | `/metiers/btp/electricien/` | Assurances par métier | 13 | secondaire | VALIDÉ | — |
 | P083 | `/metiers/btp/macon/` | Assurances par métier | 13 | secondaire | VALIDÉ | — |
 | P084 | `/metiers/btp/peintre/` | Assurances par métier | 13 | secondaire | VALIDÉ | — |
-| P085 | `/metiers/commerces/` | Assurances par métier | 14 | PRINCIPALE | EN ATTENTE | — |
-| P086 | `/metiers/commerces/boulangerie/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
-| P087 | `/metiers/commerces/commerce-alimentaire/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
-| P088 | `/metiers/commerce-de-gros/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
-| P089 | `/metiers/franchises/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
-| P090 | `/metiers/garages-automobile/` | Assurances par métier | 14 | secondaire | EN ATTENTE | — |
+| P085 | `/metiers/commerces/` | Assurances par métier | 14 | PRINCIPALE | VALIDÉ | — |
+| P086 | `/metiers/commerces/boulangerie/` | Assurances par métier | 14 | secondaire | VALIDÉ | — |
+| P087 | `/metiers/commerces/commerce-alimentaire/` | Assurances par métier | 14 | secondaire | VALIDÉ | — |
+| P088 | `/metiers/commerce-de-gros/` | Assurances par métier | 14 | secondaire | VALIDÉ | — |
+| P089 | `/metiers/franchises/` | Assurances par métier | 14 | secondaire | VALIDÉ | — |
+| P090 | `/metiers/garages-automobile/` | Assurances par métier | 14 | secondaire | VALIDÉ | — |
 | P091 | `/metiers/hotellerie-restauration/` | Assurances par métier | 15 | PRINCIPALE | EN ATTENTE | — |
 | P092 | `/metiers/hotellerie-restauration/hotel/` | Assurances par métier | 15 | secondaire | EN ATTENTE | 2 images lit d'hôtel → préférer check-in |
 | P093 | `/metiers/hotellerie-restauration/restaurant/` | Assurances par métier | 15 | secondaire | EN ATTENTE | — |
@@ -177,6 +177,8 @@
 | 2026-12-17 | 12 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +15 FAQ, 15 CTA, 3 titles, 5 FAQPage ; 10/10 anomalies image du prompt traitées ; PR + fusion |
 | 2026-12-17 | 13 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +26 FAQ, 24 CTA, 4 titles, 8 FAQPage ; 0 anomalie image |
 | 2026-12-17 | 13 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +26 FAQ, 24 CTA, 4 titles, 8 FAQPage ; 0 anomalie image ; PR + fusion |
+| 2026-12-17 | 14 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +19 FAQ, 18 CTA, 4 titles, 6 FAQPage ; 0 anomalie image |
+| 2026-12-17 | 14 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +19 FAQ, 18 CTA, 4 titles, 6 FAQPage ; 0 anomalie image ; PR + fusion |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -195,7 +197,7 @@
 | 11 | 9/9 | 9 H1 enrichis (39–54 c.), 1 title réécrit (81 → 54 c.) + 1 (84 → 60), 9 meta ≤ 165, 9 FAQPage JSON-LD ajoutés | +51 questions FAQ (6/page dont3 ajoutées à la FAQ d'accessibilité existante), aucune mention légale altérée, aucune déclaration de conformité inventée | 27 CTA (3/page, libellés uniques par page), 5 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 865 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 9 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 12 | 5/5 | 5 H1 enrichis (42–60 c.), 3 titles resserrés (87→64, 83→58, 82→61), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +15 questions FAQ (6/page), aucune promesse de délai, renvoi assureur/intermédiaire systématique | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés | **2 ALT corrigées (dernières du prompt)** : P073 artisan (MOYEN), P074 personne (FAIBLE) — 0 anomalie restante | Contrôles OK : 111 pages, 13 879 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 13 | 8/8 | 4 H1 enrichis (43–56 c., 4 déjà conformes conservés), 4 titles resserrés (88→67, 83→69, 79→64, 82→66), 8 meta ≤ 165, 8 FAQPage JSON-LD ajoutés | +26 questions FAQ (6/page :26 ajoutées, pages BTP sourcées L241-1/L242-1), rappels « pas un assureur », aucune obligation inventée | 24 CTA (3/page, libellés uniques par page), 6 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 901 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 8 pages en HTTP 200 | VALIDÉ + PR + FUSION |
-| 14 | 0/6 | — | — | — | — | — | — |
+| 14 | 6/6 | 3 H1 enrichis (54–63 c., 3 déjà conformes conservés), 4 titles resserrés (85→73, 82→62, 77→62, 84→64), 6 meta ≤ 165, 6 FAQPage JSON-LD ajoutés | +19 questions FAQ (6/page), franchise ≠ assurance distinguée, conformité sanitaire ≠ assurance, L241-1 cité (garage) | 18 CTA (3/page, libellés uniques par page), 5 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 915 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 6 pages en HTTP 200 | VALIDÉ + PR + FUSION |
 | 15 | 0/5 | — | — | — | — | — | — |
 | 16 | 0/5 | — | — | — | — | — | — |
 | 17 | 0/5 | — | — | — | — | — | — |
