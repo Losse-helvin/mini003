@@ -111,12 +111,39 @@ Date du jour : **17/12/2026**.
 | **Date de consultation** | 17/12/2026 |
 | **Usage prévu** | P011 : section « Situer le profil ». P007 : seuils de la FAQ profil (avec la définition PME/ETI du même site). |
 
+
+## Lot 3 — P012–P021 (Santé & protection sociale)
+
+### R10. Complémentaire santé solidaire — Ameli
+- URL : https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/complementaire-sante/complementaire-sante-solidaire (consulté 17/12/2026, page mise à jour 31/03/2026 ; page « Qui peut bénéficier » 13/03/2026)
+- Gratuit ou participation ≤ 1 €/jour (8–30 €/mois max) selon ressources ; valable 1 an ; conditions de ressources selon le foyer → simulateur mesdroitssociaux.gouv.fr (plafonds non figés en texte) ; attribution automatique RSA ; **dispense du contrat collectif obligatoire de l'employeur** pour bénéficiaires CSS ; résiliation mutuelle individuelle possible.
+
+### R11. PUMA — Service-Public F739
+- URL : https://www.service-public.fr/particuliers/vosdroits/F739 (vérifié 26/02/2024)
+- Aucune condition d'activité minimum pour être remboursé de ses frais de santé (code sécu. L160-1 à L160-7).
+
+### R12. Mutuelle obligatoire de l'employeur — Service-Public Entreprendre F33754
+- URL : https://entreprendre.service-public.gouv.fr/vosdroits/F33754 (vérifié 20/01/2026)
+- Obligation tous employeurs privé (hors employeur à domicile) → tous les salariés ; part employeur ≥ 50 % ; panier de soins (tiers payant, assistance, prévention) ; contrat responsable ; dispenses : CDD/intérim < 3 mois (santé payante), temps partiel ≤ 15 h, contrat individuel antérieur, CSS, **depuis avril 2024 ayant-droit d'un autre collectif → renonciation**.
+
+### R13. Indemnités journalières des indépendants — Ameli
+- URLs : https://assurance-maladie.ameli.fr/.../arret-maladie-artisans-commercants (22/02/2023) ; https://www.ameli.fr/assure/remboursements/.../arret-maladie-profession-liberale (01/06/2026) ; guide « Indépendant : à vos côtés pour votre santé » (04/12/2025)
+- 12 mois d'affiliation continue ; carence 3 jours (IJ du 4e jour) ; calcul 1/730e du Raam (moyenne 3 ans, plafond 3 × PASS) ; IJ pro libérale max 197,51 € brut au 01/01/2026 ; CSG 6,2 % + CRDS 0,5 % ; versements ~tous les 14 jours ; **AT/MP non couverts automatiquement** → assurance volontaire ; relevés IJ valident les droits retraite.
+
+### R14. IJ salarié, maintien de salaire et fiscalité — Service-Public
+- URLs : https://www.service-public.fr/particuliers/vosdroits/F3053 (IJ salarié) ; https://www.service-public.fr/particuliers/vosdroits/F3152 (régime fiscal, vérifié 06/06/2024)
+- IJ salarié : carence 3 jours ; maintien de salaire : ancienneté ≥ 1 an, certificat sous 48 h, dès le 8e jour (1er jour AT/MP) ; durées 60 jours (1-5 ans) → 180 jours (31 ans et +), 90 %/66,66 % ; fiscalité : IJ maladie et complément imposables, IJ AT/MP exonérées 50 %, assurance facultative exonérée, prévoyance obligatoire imposable.
+
+### R15. PER et épargne salariale — Service-Public
+- URLs : https://www.service-public.fr/particuliers/vosdroits/F36526 (PER individuel) ; https://www.service-public.fr/particuliers/actualites/A12510 (épargne salariale)
+- PER (loi Pacte) : ouvert à tous ; déduction des versements dans un plafond annuel (principe 10 % des bénéfices, montants non figés → fiche) ; sortie capital et/ou rente ; déblocage anticipé cas limités ; succession abattement 152 500 € ; PEE : indisponibilité 5 ans sauf cas ; Perco : bloqué jusqu'à retraite ; liste des contrats sur info-retraite (« Mes contrats épargne retraite »).
+
 ## À venir (recherches par lot)
 
 | Lot | Pages | Thèmes de recherche prévus |
 |-----|-------|----------------------------|
 | 02 | P007–P011 | ✅ FAIT (R5–R9 : Service-Public F23667/F37365, INSEE, INPI, economie.gouv.fr) — en attente d'accord |
-| 03 | P012–P021 | URSSAF indépendants, Ameli IJ/maternité, complémentaire santé obligatoire employeur (F33754), loi Madelin (BOFiP/Légifrance), prévoyance collective (BOSS) |
+| 03 | P012–P021 | ✅ FAIT (R10–R15 : Ameli CSS/IJ, Service-Public F739/F33754/F3053/F3152/F36526) — en attente d’accord |
 | 04 | P022–P027 | Épargne salariale (économie.gouv.fr), PER/Agirc-Arrco (service-public), rémunération dirigeant |
 | 05 | P028–P032 | Cybermalveillance.gouv.fr, RGPD/CNIL 72 h, sinistre déclaration (Code des assurances L113-2) |
 | 06 | P033–P041 | Multirisque, locaux (bail commercial), flotte (Code des assurances assurance obligatoire véhicules) |

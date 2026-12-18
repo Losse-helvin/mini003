@@ -213,8 +213,45 @@ Réalisé le 17/12/2026 — 14 enrichissements + approfondissement de densité (
 
 _(recherches prévues : INPI, guichet-entreprises, URSSAF micro-entrepreneur, obligations TPE/PME)_
 
-## LOT 3 — P012–P021 : SANTÉ & PROTECTION SOCIALE — NON COMMENCÉ
-_(recherches prévues : URSSAF, Ameli, Service-Public, BOSS, Légifrance F33754)_
+## LOT 3 — P012–P021 : SANTÉ & PROTECTION SOCIALE — ✅ VALIDÉ LE 17/12/2026 (PR #22)
+
+**Périmètre** : 10 pages, 7 255 → **13 999 mots** (+6 744, **+93 %**), toutes dans la cible **1 200–1 800 mots** (10/10). 23 sections ajoutées, **+1 FAQ par page** (6 → 7), JSON-LD synchronisé sur les 10 pages.
+
+### Sources (R10–R15, tracées dans `RECHERCHES_SOURCES_OFFICIELLES.md`, consultées 17/12/2026)
+
+- **R10 Ameli — Complémentaire santé solidaire** (pages 31/03/2026 et 13/03/2026) : gratuit ou ≤ 1 €/jour selon ressources (plafonds → simulateur mesdroitssociaux, non figés en texte), valable 1 an, attribution automatique RSA, **dispense du contrat collectif obligatoire**.
+- **R11 Service-Public F739 — PUMA** (vérifié 26/02/2024) : aucune condition d’activité minimum pour le remboursement (L160-1 à L160-7).
+- **R12 Service-Public Entreprendre F33754 — mutuelle employeur** (vérifié 20/01/2026) : tous les salariés du privé, **part employeur ≥ 50 %**, panier de soins (tiers payant, assistance, prévention), contrat responsable ; 5 dispenses, dont **depuis avril 2024** ayant-droit d’un autre collectif.
+- **R13 Ameli — IJ des indépendants** (22/02/2023 ; 01/06/2026) : 12 mois d’affiliation continue, carence 3 jours, **1/730e du Raam** (3 ans, plafond 3 × PASS), max **197,51 € brut au 01/01/2026** pour les professions libérales, CSG 6,2 % + CRDS 0,5 %, versements ~14 jours, **AT/MP non couverts automatiquement** (assurance volontaire, guide Ameli 12/2025).
+- **R14 Service-Public F3053 / F3152 — IJ salarié et fiscalité** (vérifié 06/06/2024) : maintien de salaire (≥ 1 an, certificat 48 h, 8e jour, 1er jour AT/MP ; durées 60 → 180 jours selon ancienneté, 90 %/66,66 %) ; fiscalité : IJ maladie et complément imposables, **AT/MP exonérées 50 %**, assurance facultative exonérée, prévoyance obligatoire imposable.
+- **R15 Service-Public F36526 / A12510 — PER et épargne salariale** : PER loi Pacte ouvert à tous, déduction plafondée (montants non figés → fiche), sortie capital/rente, déblocages limités, abattement succession 152 500 € ; PEE indisponible 5 ans (cas de déblocage), Perco bloqué jusqu’à la retraite ; « Mes contrats épargne retraite » sur info-retraite.
+
+### Apports par page
+
+| Page | Avant → **Après** | Sections ajoutées | FAQ |
+|---|---|---|---|
+| **P012** `/assurances/sante-prevoyance/` | 808 → **1 520** (+88 %) | « Ce que l’assurance maladie couvre — et ce qui reste à charge » (R11+R10) ; « Complémentaire, mutuelle, prévoyance : de qui dépend-on ? » | 6 → 7 (CSS/dispense) |
+| **P013** `sante-independants/` | 762 → **1 573** (+106 %) | « Être remboursé comme un salarié » (R11) ; « Arrêt maladie : conditions et carence » (R13) ; « AT/MP : le risque non couvert » (R13) | 6 → 7 (AT/MP) |
+| **P014** `prevoyance-independants/` | 826 → **1 453** (+76 %) | « Calculer ses IJ avant d’en avoir besoin » (R13 complet) ; « Indépendant et salarié : deux protections » (R13 vs R14) | 6 → 7 (imposition IJ) |
+| **P015** `prevoyance-dirigeant/` | 775 → **1 355** (+75 %) | « TNS ou assimilé-salarié : deux protections » (R13/R14) ; « Fiscalité des indemnités » (R14) | 6 → 7 (maintien TNS) |
+| **P016** `prevoyance-collective/` | 674 → **1 295** (+92 %) | « Ce que la loi impose : le maintien de salaire » (R14 complet) ; « Obligatoire, conventionnel, facultatif » | 6 → 7 (maintien vs prévoyance) |
+| **P017** `mutuelle-collective/` | 698 → **1 330** (+91 %) | « Le cadre légal de la mutuelle d’entreprise » (R12 complet) ; « Dispenses d’adhésion : qui, quand, comment » (R12+R10) | 6 → 7 (refus mutuelle) |
+| **P018** `protection-sociale-collective/` | 714 → **1 375** (+93 %) | « Trois volets, trois logiques : santé, prévoyance, retraite » (R12+R14+Agirc-Arrco) ; « Droits des salariés : dispenses, cumuls, fiscalité » | 6 → 7 (cumul IJ) |
+| **P019** `loi-madelin/` | 958 → **1 530** (+60 %) | « Comment lire les textes fiscaux sans se tromper » (**0 chiffre, renvoi aux 3 liens existants**) ; « Madelin retraite et PER : deux cadres » | 6 → 7 (où lire les plafonds) |
+| **P020** `/assurances/protection-sociale/` | 496 → **1 315** (+165 %) | « Les quatre piliers : maladie, prévoyance, retraite, famille » (R11/R13/R14) ; « Salarié, indépendant, dirigeant : qui couvre quoi » ; « Le calendrier d’un arrêt : les délais qui comptent » | 6 → 7 (couverture indépendant) |
+| **P021** `/assurances/epargne-retraite/` | 544 → **1 253** (+130 %) | « PER individuel : principe, fiscalité, sortie » (R15) ; « PEE et Perco : l’épargne d’entreprise » (R15) ; « Retrouver ses contrats : info-retraite » | 6 → 7 (déblocage PER) |
+
+### Contrôles lot 3
+
+- **Liens : 111 pages, 14 779 liens testés, 0 lien mort, 0 ancre morte.**
+- **0 href et 0 CTA perdus** sur les 10 pages (comparaison avec HEAD).
+- **H1** 53–64 c. (≤ 65) · **titles** 51–63 (≤ 75) · **meta** 112–138 (≤ 165) — 10/10 OK.
+- **FAQ** : 7 questions par page, **JSON-LD synchronisé 10/10**, aucune question dupliquée entre les 10 pages.
+- **Répétitions** : analyse en bigrammes 12 mots (hors nav/répertoire/mentions) — **0 répétition éditoriale issue de l’enrichissement** (3 répétitions restantes = composants préexistants vérifiés dans HEAD : disclaimer commun, descriptions de répertoire, mentions légales). Doublons détectés en cours de route (liste de dispenses P017/P012/P018, fiscalité P015/P016/P018, carence P013/P014, AT/MP P013/P015) **réécrits** avant rapport.
+- **Madelin (P019)** : **0 nouveau lien**, **0 plafond**, **0 amende**, **0 délai** en texte ; FAQ nouvelle = renvoi aux 3 sources officielles de la page. Aucun chiffre de remboursement/IJ/plafond inventé : 197,51 € (01/01/2026), 17,2 %, 152 500 €, barèmes = R13/R14/R15 datés.
+- **Rendu** : 20 captures (`/tmp/shots4`, p012→p021 top+section) — conformes, design existant respecté (aucun nouveau CSS).
+- **Lots 1–2 intacts** (aucune modification hors des 10 pages du lot 3).
+
 
 ## LOTS 4 À 18 — NON COMMENCÉS
 _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
@@ -227,3 +264,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 |-----|---------------|----------------------|------------------------|
 | 01 | 17/12/2026 (accord reçu) | 17/12/2026 + passe d'approfondissement 17/12/2026 | ✅ VALIDÉ (dont approfondissement +53 %) |
 | 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
+| 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #22) |

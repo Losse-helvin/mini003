@@ -185,6 +185,79 @@ Sources consultées (détail dans `RECHERCHES_SOURCES_OFFICIELLES.md`, section R
 - **H2 informatifs** (pas de « Fonctionnement » vague) ; titres ≤ naturels, pas de sur-optimisation.
 - CTA :3 par page maximum (structure actuelle respectée) ; libellés variés ; **jamais Comparateur Pro présenté comme assureur**.
 
+## D. Lot 3 — Plan éditorial : Santé & protection sociale (P012–P021)
+
+**Statut : PLAN ACCORDÉ, RÉALISÉ ET VALIDÉ LE 17/12/2026 (PR #22).** (Lots 1 et 2 accordés et fusionnés. Lot 3 = plan ci-dessous, aucune modification avant accord.)
+
+**Périmètre : 10 pages** (7 255 mots au total, cible 1 200–1 800 mots/page → ~13 000–15 000 mots, +80 %). Plus gros lot de la mission (10 = maximum autorisé).
+
+**P012** `/assurances/sante-prevoyance/` — 808 mots, 6 FAQ.
+**P013** `/assurances/sante-prevoyance/sante-independants/` — 762 mots, 6 FAQ.
+**P014** `/assurances/sante-prevoyance/prevoyance-independants/` — 826 mots, 6 FAQ.
+**P015** `/assurances/sante-prevoyance/prevoyance-dirigeant/` — 775 mots, 6 FAQ.
+**P016** `/assurances/sante-prevoyance/prevoyance-collective/` — 674 mots, 6 FAQ.
+**P017** `/assurances/sante-prevoyance/mutuelle-collective/` — 698 mots, 6 FAQ.
+**P018** `/assurances/sante-prevoyance/protection-sociale-collective/` — 714 mots, 6 FAQ.
+**P019** `/assurances/sante-prevoyance/loi-madelin/` — 958 mots, 6 FAQ (page de référence, garde-fous stricts).
+**P020** `/assurances/protection-sociale/` — 496 mots, 6 FAQ.
+**P021** `/assurances/epargne-retraite/` — 544 mots, 6 FAQ.
+
+### R10–R15 (nouvelles sources, consultées 17/12/2026)
+
+**R10 — Ameli : Complémentaire santé solidaire** (pages 31/03/2026 et 13/03/2026) :
+- Conditions de ressources selon la composition du foyer → simulateur officiel `mesdroitssociaux.gouv.fr` (**ne pas figer les plafonds en texte** : ils évoluent, renvoi au simulateur).
+- Gratuit ou participation ≤ 1 €/jour (8–30 €/mois max) selon ressources ; valable 1 an, renouvelable ; attribution automatique pour les allocataires RSA.
+- **Bénéficiaires CSS : dispense d'adhésion au contrat collectif obligatoire de l'employeur** ; résiliation possible d'une mutuelle individuelle.
+
+**R11 — Service-Public : PUMA (F739, vérifié 26/02/2024)** :
+- **Aucune condition d'activité minimum** pour être remboursé de ses frais de santé (code sécu. L160-1 à L160-7) ; l'activité professionnelle suffit.
+
+**R12 — Service-Public Entreprendre : F33754 mutuelle employeur (vérifié 20/01/2026)** :
+- Obligation pour tout employeur du privé (hors employeur à domicile) d'offrir une couverture santé collective **à tous les salariés**, quelle que soit l'ancienneté.
+- 3 conditions : **part employeur ≥ 50 %**, **panier de soins minimum** (tiers payant, service d'assistance, prévention), **contrat responsable**.
+- Dispenses : CDD/intérim < 3 mois → santé payante ; temps partiel ≤ 15 h/sem. ; contrat individuel déjà en cours à la mise en place ; bénéficiaire CSS ; **depuis avril 2024 : ayant-droit d'un autre contrat collectif (option ou obligation) → renonciation possible**.
+
+**R13 — Ameli : IJ des indépendants** (22/02/2023 artisans-commerçants ; 01/06/2026 profession libérale) :
+- **12 mois d'affiliation continue** dans l'activité ; carence de 3 jours (IJ dues à compter du 4e jour) ; arrêt prescrit et activité arrêtée.
+- Calcul : **1/730e du revenu d'activité annuel moyen (Raam)**, moyenne des 3 années civiles précédentes, plafonnée à 3 × PASS ; IJ pro libérale **max 197,51 € brut au 01/01/2026** ; CSG 6,2 % + CRDS 0,5 %.
+- **AT/MP non couverts automatiquement** pour les indépendants → assurance individuelle volontaire (guide Ameli 12/2025 : 5 étapes dont adhésion AT/MP).
+- IJ versées ~tous les 14 jours ; relevés IJ valident les droits retraite (les conserver).
+
+**R14 — Service-Public : IJ salarié et régime fiscal** (F3053 ; F3152 vérifié 06/06/2024) :
+- IJ salarié : carence 3 jours ; **maintien de salaire par l'employeur** = ancienneté ≥ 1 an, certificat sous 48 h, versement dès le 8e jour (1er jour si AT/MP) ; durées légales par ancienneté : 60 jours (1-5 ans) → 180 jours (31 ans et +), fractionnées 90 %/66,66 %.
+- Fiscalité : IJ maladie et complément employeur imposables ; **IJ AT/MP exonérées à 50 %** ; indemnités d'assurance facultative exonérées ; complément prévoyance obligatoire imposable.
+
+**R15 — Service-Public : PER et épargne salariale** (F36526 ; A12510) :
+- **PER individuel** (loi Pacte) : ouvert à tous sans condition ; versements déductibles du revenu imposable dans un plafond annuel (principe : 10 % des bénéfices BIC/BA/BNC dans la limite légale — renvoi à la fiche, **ne pas figer les montants**) ; sortie en capital et/ou rente ; déblocage anticipé uniquement dans des cas limités (accident de la vie…) ; succession : abattement 152 500 €.
+- **Épargne salariale** : PEE — indisponible 5 ans sauf cas de déblocage (mariage, naissance, résidence principale, surendettement…) ; Perco — bloqué jusqu'à la retraite, sortie en rente (ou capital si l'accord le prévoit).
+- **« Mes contrats épargne retraite »** sur le compte info-retraite : liste des contrats PER/Perco/Perp détenus.
+
+### Apports par page (cibles denses, sourcées)
+
+| Page | Sections ajoutées (1 200–1 800 mots visés) | Ancre |
+|---|---|---|
+| **P012** hub | *« Ce que l'assurance maladie couvre et ce qui reste à charge »* (R11 + R10 : PUMA, CSS gratuit ou ≤ 1 €/jour, simulateur) ; *« Santé, prévoyance, fiscalité : les trois plans de lecture »* (existant approfondi) | Après `criteria`, avant `list--2` |
+| **P013** santé indépendants | *« Être remboursé comme un salarié : ce que dit la loi »* (R11) ; *« Arrêt maladie : conditions et délai de carence »* (R13 : 12 mois, 4e jour, 1/730e Raam, CSG/CRDS) ; *« AT/MP : le risque non couvert »* (R13 volontaire) | Après `criteria`, avant `list--2` |
+| **P014** prévoyance indépendants | *« Calculer ses IJ avant d'en avoir besoin »* (R13 complet : Raam, plafond 3 × PASS, 197,51 € au 01/01/2026, simulateur) ; *« Indépendant vs salarié : deux protections »* (R13 vs R14) ; *« Au-delà de l'arrêt : invalidité et décès »* | Après `criteria`, avant `list--2` |
+| **P015** prévoyance dirigeant | *« TNS ou assimilé-salarié : deux protections différentes »* (R13 vs R14 : ancienneté, maintien, carence) ; *« Prévoyance personnelle du dirigeant et de l'entreprise »* ; *« Fiscalité des indemnités »* (R14) | Après `criteria`, avant `criteria2` |
+| **P016** prévoyance collective | *« Ce que la loi impose déjà : le maintien de salaire »* (R14 complet : ≥ 1 an, 48 h, 8e jour, barème 60→180 jours) ; *« Lire un régime collectif : IJ, invalidité, décès »* ; *« Obligatoire, conventionnel, facultatif »* | Après `criteria`, avant `list--2` |
+| **P017** mutuelle collective | *« Le cadre légal de la mutuelle d'entreprise »* (R12 complet : tous salariés, ≥ 50 %, panier de soins, contrat responsable) ; *« Dispenses d'adhésion : qui, quand, comment »* (R12, dont avril 2024) ; *« CSS : la dispense par les ressources »* (R10) | Après `criteria`, avant `list--2` |
+| **P018** protection sociale collective | *« Trois volets, trois logiques : santé, prévoyance, retraite »* (R12 + R14 + Agirc-Arrco) ; *« Droits des salariés : dispenses, cumuls, fiscalité »* (R10, R14) | Après `criteria`, avant `list--2` |
+| **P019** loi Madelin | *« Déduction, plafonds, restitution : lire le dispositif »* (**renvoi aux 3 liens déjà présents** — aucun nouveau lien, aucun plafond, aucune amende, aucun délai) ; *« Madelin retraite et PER : deux produits, deux régimes »* (R15 sans montants figés) ; obligatoire/facultatif | Après `criteria`, avant `list--2` |
+| **P020** protection sociale | *« Les quatre piliers : maladie, prévoyance, retraite, famille »* (R11 + R13 + R14) ; *« Salarié, indépendant, dirigeant : qui couvre quoi »* (comparatif sourcé) | Après `criteria`, avant `list--2` |
+| **P021** épargne retraite | *« PER individuel : principe, fiscalité, sortie »* (R15) ; *« PEE et Perco : l'épargne d'entreprise »* (R15 : 5 ans, déblocages, bloqué retraite) ; *« Retrouver ses contrats : info-retraite »* (R15) | Après `criteria`, avant `list--2` |
+
+Chaque page : **+1 FAQ** (6 → 7) avec réponse sourcée, **JSON-LD synchronisé**.
+
+### Gardes-fous lot 3
+
+- **Madelin (P019)** : liens officiels **uniquement les 3 déjà dans la page** (LEGIARTI000047288764, BOFiP pgp/4627-PGP, impots.gouv.fr) ; **L114-2 : aucun plafond, aucune amende, aucun délai** ; aucune simulation chiffrée ; aucune promesse fiscale.
+- **Aucun montant inventé** : chaque chiffre vient de R10–R15 avec sa date (197,51 € = 01/01/2026 ; barème maintien = Service-Public ; plafonds CSS/PER → renvoi aux fiches officielles, pas de chiffre figé).
+- Distinguer **obligatoire** (mutuelle ≥ 50 %, maintien de salaire légal) / **contractuel** (convention collective) / **facultatif** (prévoyance individuelle, AT/MP volontaire).
+- **Interdits** : Comparateur Pro jamais assureur ; pas de faux témoignage/partenaire ; pas de délai d'alan ; pas de tarif moyen sans source ; texte non répété entre les 10 pages.
+- H1 ≤ 65 c. ; title ≤ 75 ; meta ≤ 165 ; FAQ ≤ 7 ; ancres uniques (`rich-section--x data-reveal="true"`) ; style/composants conservés ; lots 1–2 intacts.
+- Contrôles avant rapport : liens (0 mort), rendu (200 + captures), JSON-LD, CTA intacts.
+
 ## E. Contrôles exigés avant rapport de lot
 
 Cohérence éditoriale · fiabilité des sources (trace dans `RECHERCHES_SOURCES_OFFICIELLES.md`) ·
