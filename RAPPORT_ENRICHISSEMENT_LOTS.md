@@ -253,7 +253,7 @@ _(recherches prévues : INPI, guichet-entreprises, URSSAF micro-entrepreneur, ob
 - **Lots 1–2 intacts** (aucune modification hors des 10 pages du lot 3).
 
 
-## LOT 4 — P022–P026 : ÉPARGNE & RETRAITE — ✅ RÉALISÉ LE 17/12/2026 (plan §F accordé)
+## LOT 4 — P022–P026 : ÉPARGNE & RETRAITE — ✅ VALIDÉ LE 17/12/2026 (PR #23)
 
 **Périmètre** : 5 pages, 4 150 → **7 269 mots** (+3 119, **+75 %**), toutes dans la cible **1 200–1 800** (1 341 à 1 617). 11 sections ajoutées, **+1 FAQ/page** (6 → 7), JSON-LD synchronisé 5/5. *Correction de périmètre : P027 `/assurances/rc-pro/` appartient au lot 05 (SUIVI fait foi).*
 
@@ -296,4 +296,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 01 | 17/12/2026 (accord reçu) | 17/12/2026 + passe d'approfondissement 17/12/2026 | ✅ VALIDÉ (dont approfondissement +53 %) |
 | 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
 | 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #22) |
-| 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ⏳ en attente de validation |
+| 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #23) |

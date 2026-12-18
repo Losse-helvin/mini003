@@ -17,12 +17,12 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P041 | `/assurances/construction/` | Assurances professionnelles | 07 | 990 | 14 | 6 | 07 | EN ATTENTE |
 | P044 | `/assurances/construction/tous-risques-chantier/` | Assurances professionnelles | 07 | 763 | 14 | 6 | 07 | EN ATTENTE |
 | P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | 859 | 14 | 6 | 05 | EN ATTENTE |
-| P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | 861 | 16 | 6 | 04 | PRÉSENTÉ |
-| P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | 712 | 14 | 6 | 04 | PRÉSENTÉ |
+| P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | 861 | 16 | 6 | 04 | VALIDÉ |
+| P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | 712 | 14 | 6 | 04 | VALIDÉ |
 | P021 | `/assurances/epargne-retraite/` | Épargne & retraite | 04 | 544 | 11 | 6 | 04 | VALIDÉ |
-| P023 | `/assurances/epargne-retraite/per-individuel/` | Épargne & retraite | 04 | 842 | 15 | 6 | 04 | PRÉSENTÉ |
-| P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | 963 | 16 | 6 | 04 | PRÉSENTÉ |
-| P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | 772 | 14 | 6 | 04 | PRÉSENTÉ |
+| P023 | `/assurances/epargne-retraite/per-individuel/` | Épargne & retraite | 04 | 842 | 15 | 6 | 04 | VALIDÉ |
+| P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | 963 | 16 | 6 | 04 | VALIDÉ |
+| P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | 772 | 14 | 6 | 04 | VALIDÉ |
 | P002 | `/assurances/` | Assurances professionnelles | 01 | 1026 | 11 | 5 | 01 | VALIDÉ |
 | P032 | `/assurances/multirisque-pro/` | Assurances professionnelles | 06 | 890 | 13 | 6 | 06 | EN ATTENTE |
 | P034 | `/assurances/multirisque-pro/locaux-professionnels/bureaux/` | Assurances professionnelles | 06 | 807 | 13 | 6 | 06 | EN ATTENTE |
