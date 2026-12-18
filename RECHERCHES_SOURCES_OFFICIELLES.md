@@ -190,6 +190,21 @@ Date du jour : **17/12/2026**.
 - URL : https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006185260 (consulté 17/12/2026)
 - L1142-2 : obligation d’assurance RC/administrative pour libéraux, établissements, organismes de soins, produits de santé (dommages aux tiers, atteintes à la personne) ; plafonds possibles avec minima fixés par décret (aucun montant cité) ; base réclamation L251-2 code des assurances : 1er assureur au moment de la réclamation, garantie subséquente ≥ 5 ans, « fait connu » = dommage + fait engageant responsabilité ; sanctions disciplinaires (L1142-25).
 
+
+## Enrichissement « plus de texte + sources » des lots 3 et 4 (demande du 17/12/2026)
+
+### R23. Cotisations des travailleurs indépendants — URSSAF
+- URLs : https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/vos-cotisations.html (mis à jour 05/10/2026) ; .../taux-baremes/taux-cotisations-plr-hors-cipav.html (mis à jour 27/02/2026) — consultés 17/12/2026
+- Deux cotisations maladie : **maladie 1** (frais de santé, taux progressif selon revenu : 0 % en dessous de 20 % du PASS, jusqu’à 8,5 % au-delà de 300 % du PASS pour les PLR hors Cipav au 27/02/2026) et **maladie 2 — indemnités journalières : 0,30 % dans la limite de 3 fois le PASS (144 180 € en 2026)**. CSG-CRDS 9,70 % (9,20 % + 0,50 %) sur le revenu d’activité majoré des cotisations obligatoires. ACRE : exonération de maladie pendant 12 mois selon revenus ; sinon base forfaitaire les 2 premières années. Allocations familiales : taux plafonné à 3,10 %. Réforme de l’assiette : loi n° 2023-1250 du 26/12/2023 (art. 18) + décret n° 2024-688 du 05/07/2024, nouveaux barèmes applicables à partir d’avril 2026. Simulateur Urssaf.
+
+### R24. Déduction de l’épargne retraite — BOFiP
+- URLs : https://bofip.impots.gouv.fr/bofip/1124-PGP.html (BOI-IR-BASE-20-50-20, 17/02/2026) ; https://bofip.impots.gouv.fr/bofip/1068-PGP.html (BOI-IR-BASE-20-50-10, 17/02/2026) ; https://bofip.impots.gouv.fr/bofip/15111-PGP.html (ACTU-2026-00106) — consultés 17/12/2026
+- Limite annuelle de déduction des versements PER : **le plus élevé entre 10 % du PASS et 10 % des revenus d’activité professionnelle (retenus dans la limite de 8 fois le PASS)**, appréciée par membre du foyer fiscal, **diminuée** de l’épargne retraite déjà constituée dans le cadre professionnel (art. 163 quatervicies CGI). Fraction non utilisée **reportable de 3 à 5 ans** depuis l’imposition des revenus 2026 (loi n° 2026-103 du 19/02/2026, art. 10). **Versements des titulaires de 70 ans ou plus non déductibles** depuis le 01/01/2026 (même loi, art. 9). Option de non-déduction irrévocable au moment du versement (CoMoFi L224-20). Garanties déductibles : décès, invalidité, perte d’autonomie (CoMoFi L142-3) ; non déductibles : prévoyance complémentaire, perte d’emploi, valeur de rachat (art. 163 quinvicies CGI).
+
+### R25. Retraite complémentaire Agirc-Arrco — Agirc-Arrco
+- URLs : https://www.agirc-arrco.fr/particuliers/ma-retraite/comprendre-ma-retraite/ (04/03/2026) ; https://reglementation.agirc-arrco.fr/.../alimentation-des-comptes-de-points.html — consultés 17/12/2026
+- Cotisations → **points** (base : trimestres) ; compte unique depuis le 01/01/2019 (1 point Arrco = 1 point Agirc-Arrco). Calcul : (assiette de cotisation × taux de calcul des points) ÷ valeur d’achat du point, arrondi au centième ; **valeur d’achat fixée chaque année par le conseil d’administration, effective au 1er janvier suivant** (art. 28 de l’ANI). Points crédités pendant certains arrêts (maladie, maternité, invalidité) sans cotisation. Espace personnel et relevé de compte ; consultation via Mon compte info-retraite.
+
 ## Règles de fiabilité appliquées
 
 - Sources **primaires** priorisées (Légifrance, ACPR, ORIAS, service-public, organismes publics).
