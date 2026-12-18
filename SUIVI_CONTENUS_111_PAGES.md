@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, construction & protection juridique, 4 101 → 7 177 mots, +75 %, PR #27) — prochain : lot 08 (P046–P050).
+Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — prochain : lot 09 (P051–P055).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
@@ -11,7 +11,7 @@ Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 a
 | P076 | `/assistance/nous-contacter/` | Assistance & accompagnement | 12 | 576 | 10 | 6 | 12 | EN ATTENTE |
 | P073 | `/assistance/qui-contacter-sinistre/` | Assistance & accompagnement | 12 | 539 | 9 | 6 | 12 | EN ATTENTE |
 | P074 | `/assistance/suivi-demande/` | Assistance & accompagnement | 12 | 538 | 9 | 6 | 12 | EN ATTENTE |
-| P050 | `/assurances/activite-professionnelle/` | Assurances professionnelles | 08 | 657 | 10 | 6 | 08 | EN ATTENTE |
+| P050 | `/assurances/activite-professionnelle/` | Assurances professionnelles | 08 | 657 | 10 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
 | P042 | `/assurances/construction/decennale/` | Assurances professionnelles | 07 | 756 | 14 | 6 | 07 | VALIDÉ — lot 7 (PR #27, 18/12) |
 | P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | 773 | 14 | 6 | 07 | VALIDÉ — lot 7 (PR #27, 18/12) |
 | P041 | `/assurances/construction/` | Assurances professionnelles | 07 | 990 | 14 | 6 | 07 | VALIDÉ — lot 7 (PR #27, 18/12) |
@@ -47,10 +47,10 @@ Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 a
 | P014 | `/assurances/sante-prevoyance/prevoyance-independants/` | Santé & protection sociale | 03 | 826 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P018 | `/assurances/sante-prevoyance/protection-sociale-collective/` | Santé & protection sociale | 03 | 714 | 13 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P013 | `/assurances/sante-prevoyance/sante-independants/` | Santé & protection sociale | 03 | 762 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
-| P047 | `/assurances/vehicules-pro/auto-utilitaire/` | Assurances professionnelles | 08 | 685 | 14 | 6 | 08 | EN ATTENTE |
-| P048 | `/assurances/vehicules-pro/flotte-automobile/` | Assurances professionnelles | 08 | 722 | 14 | 6 | 08 | EN ATTENTE |
-| P046 | `/assurances/vehicules-pro/` | Assurances professionnelles | 08 | 907 | 14 | 6 | 08 | EN ATTENTE |
-| P049 | `/assurances/vehicules-pro/marchandises-transportees/` | Assurances professionnelles | 08 | 709 | 14 | 6 | 08 | EN ATTENTE |
+| P047 | `/assurances/vehicules-pro/auto-utilitaire/` | Assurances professionnelles | 08 | 685 | 14 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
+| P048 | `/assurances/vehicules-pro/flotte-automobile/` | Assurances professionnelles | 08 | 722 | 14 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
+| P046 | `/assurances/vehicules-pro/` | Assurances professionnelles | 08 | 907 | 14 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
+| P049 | `/assurances/vehicules-pro/marchandises-transportees/` | Assurances professionnelles | 08 | 709 | 14 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
 | P053 | `/besoins/assurance-apres-resiliation/` | Besoins professionnels | 09 | 705 | 13 | 6 | 09 | EN ATTENTE |
 | P055 | `/besoins/assurance-multi-etablissements/` | Besoins professionnels | 09 | 672 | 13 | 6 | 09 | EN ATTENTE |
 | P052 | `/besoins/changer-assurance-professionnelle/` | Besoins professionnels | 09 | 748 | 13 | 6 | 09 | EN ATTENTE |

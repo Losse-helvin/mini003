@@ -424,3 +424,30 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Sous-traitants** : exclus du champ de la garantie décennale (F2958) — formulation prudente, sans affirmer qu'ils n'ont aucune responsabilité.
 - **Sanction L243-3** citée avec son exception (personne physique construisant pour elle-même ou sa famille).
 - Ne pas dupliquer le L113-2 du lot 5 ni le L121-1 du lot 6 ; H1 ≤ 65, title ≤ 75, meta ≤ 165, FAQ 7, ancres uniques, variantes de formulation dès qu'un même texte légal est cité sur deux pages.
+
+## J. Lot 8 — Plan éditorial : Véhicules professionnels & activité (P046–P050)
+
+**Périmètre : 5 pages** (3 680 mots, cible 1 200–1 800 → ~7 000 mots, +90 %). FAQ 6 → 7 par page (HTML + JSON-LD).
+
+| Page | Path | Mots | Sections ajoutées (2/page) | Source |
+|---|---|---|---|---|
+| **P046** | `/assurances/vehicules-pro/` | 907 | *« L'obligation porte sur le véhicule, pas sur le chauffeur »* + *« Usage privé, usage professionnel : ce que la déclaration change »* | R34, R33 |
+| **P047** | `.../vehicules-pro/auto-utilitaire/` | 685 | *« Le contenu du véhicule : une garantie à part »* + *« Garde, conduite, prêt de volant : qui le contrat couvre »* | R33, R34 |
+| **P048** | `.../vehicules-pro/flotte-automobile/` | 722 | *« Aucun régime légal de la flotte : véhicule par véhicule »* + *« Entrées et sorties de parc : la discipline des attestations »* | R34, R33 |
+| **P049** | `.../vehicules-pro/marchandises-transportees/` | 709 | *« Le voiturier est garant de la marchandise »* + *« Trois jours, un an : les délais qui décident d'un recours »* | R35 |
+| **P050** | `/assurances/activite-professionnelle/` | 657 | *« Trois familles d'obligations selon ce que vous utilisez »* + *« Ce qui reste facultatif, et comment le documenter »* | R33 |
+
+### Détail des apports
+- **P046** : obligation de couvrir la responsabilité civile de tout véhicule terrestre à moteur pour circuler, définition légale (remorque même non attelée, fauteuil roulant automoteur exclu), couverture de la responsabilité de toute personne ayant la garde ou la conduite même non autorisée, exceptions des professionnels de la réparation, de la vente et du contrôle, couverture des passagers, exclusion des auteurs de vol, subrogation, statut de tiers des proches et des élèves conducteurs, sanction de 3 750 € pour circulation sans assurance ; puis la déclaration d'usage : chaque véhicule utilisé dans le cadre professionnel doit être assuré, l'assurance couvre les déplacements professionnels, la formule de base peut être complétée par vol, incendie ou bris de glace.
+- **P047** : la responsabilité civile automobile couvre les tiers, pas les biens transportés ; le contenu du véhicule et le matériel embarqué relèvent d'une garantie distincte, à identifier dans les conditions ; puis la question des conducteurs : le contrat couvre la conduite même non autorisée dans les limites du texte, les professionnels de l'automobile exceptés, et les conducteurs déclarés doivent correspondre à l'usage réel.
+- **P048** : la flotte n'a pas de régime légal propre — l'obligation s'apprécie véhicule par véhicule ; un contrat de flotte est une organisation contractuelle (échéance commune, gestion centralisée, tarification sur l'expérience du parc), sans seuil fixé par la loi ; puis la tenue du parc : entrées et sorties à déclarer, attestations par véhicule, cohérence entre immatriculations, usages et conducteurs.
+- **P049** : le voiturier est garant de la perte hors force majeure et des avaries hors vice propre ou force majeure, toute clause contraire étant nulle ; puis les délais : protestation motivée dans les trois jours de la réception (acte extrajudiciaire ou lettre recommandée), demande d'expertise valant protestation, prescription d'un an des actions pour avaries, pertes ou retards, et faute inexcusable seule équipollente au dol.
+- **P050** : les trois familles d'obligations — véhicules utilisés professionnellement, locaux loués (incendie, explosion, dégâts d'eau, cat nat ; vol et effraction en option), salariés (mutuelle avec participation d'au moins 50 %) — et le cas des activités réglementées (RCP, décennale), avec l'annuaire INPI comme point de départ ; puis ce qui reste facultatif (santé, micro-assurance pour les TPE de moins de 10 salariés sous conditions de chiffre d'affaires) et l'intérêt de documenter ses choix.
+
+### Gardes-fous lot 8
+- **Aucun montant de prime, de franchise ni de plafond de transport** : les plafonds du contrat type (33 €/kg, 1 000 €/colis, 20 €/kg, 3 200 €/t) relevés sur des sources secondaires ne sont **pas** reprise — seule la logique de calcul au poids brut et le renvoi au contrat type sont mentionnés.
+- **Flotte jamais présentée comme obligatoire** : aucun seuil légal, l'obligation reste véhicule par véhicule.
+- **Assurance au tiers ≠ garantie du véhicule** : la RC obligatoire ne couvre ni les dommages du véhicule assuré, ni son contenu — distinction martelée sur P046, P047 et P048 avec des formulations différentes.
+- **Conduite non autorisée** : reprise du texte avec ses deux limites (professionnels de la réparation, vente, contrôle ; exclusion des auteurs de vol) — pas de généralisation.
+- **Transport** : ne pas confondre responsabilité du voiturier (L133-1) et assurance des marchandises ; ne pas affirmer qu'un contrat d'assurance est obligatoire pour le transporteur.
+- Ne pas dupliquer le L121-1 du lot 6, le L113-2 du lot 5 ni le L211-1 déjà cité ailleurs ; H1 ≤ 65, title ≤ 75, meta ≤ 165, FAQ 7, ancres uniques, variantes de formulation dès qu'un texte est cité sur deux pages.

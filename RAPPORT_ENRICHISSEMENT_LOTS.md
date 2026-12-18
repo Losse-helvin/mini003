@@ -300,6 +300,7 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 05 | 18/12/2026 (accord reçu) | 18/12/2026 | ✅ VALIDÉ (PR #25) |
 | 06 | 18/12/2026 (accord « Go lot 6 ») | 18/12/2026 | ✅ VALIDÉ (PR #26) |
 | 07 | 18/12/2026 (accord « Go ») | 18/12/2026 | ✅ VALIDÉ (PR #27) |
+| 08 | 18/12/2026 (accord « Go lot 8 ») | 18/12/2026 | ✅ VALIDÉ (PR #28) |
 
 ## Refaire les lots 3 et 4 — plus de texte, plus de sources officielles (15 pages)
 
@@ -423,3 +424,31 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 5/5 dans la cible ; H1/title/meta/CTA — 0 régression ; **111 pages / 13 967 liens internes — 0 mort** ; FAQ doublons **0** ; bigrammes 12 mots hors nav/footer : **0 groupe hors garde-fous** (après variation de deux notes génériques et d'un crédit de source partagé entre P041 et P043).
 
 **Capture** : section « Les délais de l'assureur, texte en main » de P043 (six étapes numérotées, encadré source) et FAQ 7 questions de la même page (`details` ouverts, CTA présent).
+
+## Lot 8 — Véhicules professionnels & activité (P046–P050) : VALIDÉ LE 18/12/2026 (PR #28)
+
+**Périmètre** : 5 pages (P046 véhicules-pro hub, P047 auto-utilitaire, P048 flotte automobile, P049 marchandises transportées, P050 activité professionnelle), plan §J, sources R33–R35.
+
+**Mots : 3 680 → 6 860 (+86 %)** — 5/5 dans la cible, FAQ 6 → 7 partout :
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P046 véhicules professionnels (hub) | 907 | **1 581** | 6 → **7** |
+| P047 auto-utilitaire | 685 | **1 318** | 6 → **7** |
+| P048 flotte automobile | 722 | **1 321** | 6 → **7** |
+| P049 marchandises transportées | 709 | **1 361** | 6 → **7** |
+| P050 activité professionnelle | 657 | **1 279** | 6 → **7** |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P046** : « L'obligation porte sur le véhicule, pas sur le chauffeur » (R34 L211-1 : couverture pour faire circuler, définition incluant la remorque même non attelée, exclusion du fauteuil roulant automoteur, garde ou conduite même non autorisée, exceptions des professionnels de la réparation/vente/contrôle, passagers couverts, exclusion des auteurs de vol, subrogation, proches et élèves conducteurs considérés comme tiers, 3 750 € d'amende) + « Usage privé, usage professionnel : ce que la déclaration change » (R33 F23667).
+- **P047** : « Le contenu du véhicule : une garantie à part » (la RC auto couvre les tiers, pas l'outillage ni les biens transportés) + « Garde, conduite, prêt de volant : qui le contrat couvre » (L211-1 et distinction entre couverture des victimes et opposabilité au souscripteur).
+- **P048** : « Aucun régime légal de la flotte : véhicule par véhicule » (L211-1 s'applique véhicule par véhicule, la flotte est une organisation contractuelle sans seuil légal) + « Entrées et sorties de parc : la discipline des attestations ».
+- **P049** : « Le voiturier est garant de la marchandise » (R35 L133-1 : perte hors force majeure, avaries hors vice propre ou force majeure, clause contraire nulle ; distinction avec l'assurance des marchandises) + « Trois jours, un an : les délais qui décident d'un recours » (L133-3 protestation motivée sous 3 jours, expertise valant protestation, L133-6 prescription d'un an, L133-8 faute inexcusable seule équipollente au dol).
+- **P050** : « Trois familles d'obligations selon ce que vous utilisez » (R33 : véhicules, locaux loués, salariés avec participation de 50 % minimum, activités réglementées et annuaire INPI) + « Ce qui reste facultatif, et comment le documenter » (complémentaire santé, micro-assurance TPE < 10 salariés et < 2 M€, les cinq informations demandées par l'assureur).
+
+**Garde-fous §J tenus** : **aucun plafond de transport repris** (33 €/kg, 1 000 €/colis, 20 €/kg et 3 200 €/t relevés sur des sources secondaires restent hors site — seule la logique « limites calculées sur le poids brut, contrat type » est énoncée) ; **flotte jamais présentée comme obligatoire** ; RC obligatoire ≠ garantie du véhicule ni de son contenu, distinction répétée avec des formulations différentes ; conduite non autorisée reprise avec ses deux limites ; responsabilité du voiturier (L133-1) nettement séparée de l'assurance des marchandises.
+
+**FAQ : 6 → 7 par page**, HTML + JSON-LD synchronisés (7/7 vérifié question par question), `details` = 1.
+
+**Contrôles** : 5/5 dans la cible ; H1/title/meta/CTA — 0 régression ; **111 pages / 13 967 liens internes — 0 mort** ; FAQ doublons **0** ; bigrammes : seul reste la clause légale « Comparateur Pro n'est pas un assureur », volontairement identique sur toutes les pages (garde-fou éditorial).
+
+**Capture** : section « Trois jours, un an : les délais qui décident d'un recours » de P049 (cinq étapes numérotées, encadré source) et FAQ 7 questions de la même page.
