@@ -12,7 +12,7 @@ Lots de 5 à 10 pages, validation obligatoire entre chaque lot.
 | Lot | Pages | Thème | Pages | Statut plan |
 |-----|-------|-------|-------|-------------|
 | 01 | P001–P006 | Accueil, hub assurances & contact | 6 | **RÉALISÉ — EN ATTENTE DE VALIDATION** |
-| 02 | P007–P011 | Profils entreprises | 5 | à venir |
+| 02 | P007–P011 | Profils entreprises | 5 | **RÉALISÉ — EN ATTENTE DE VALIDATION** |
 | 03 | P012–P021 | Santé & protection sociale | 10 | à venir |
 | 04 | P022–P027 | Épargne & retraite | 6 | à venir |
 | 05 | P028–P032 | Cyber & sinistres | 5 | à venir |
@@ -109,7 +109,7 @@ pas de vérification de l'intermédiaire.
 
 ---
 
-## C. PLAN DÉTAILLÉ — LOT 2 (P007–P011) — SOUMIS, EN ATTENTE D'ACCORD
+## C. PLAN DÉTAILLÉ — LOT 2 (P007–P011) — ACCORD REÇU, RÉALISÉ LE 17/12/2026 (validation en attente)
 
 Sources consultées (détail dans `RECHERCHES_SOURCES_OFFICIELLES.md`, section R5–R9) :
 **Service-Public F23667 + F37365** (assurance micro / assurance de l'entreprise, vérifiés 07/07/2026) ·

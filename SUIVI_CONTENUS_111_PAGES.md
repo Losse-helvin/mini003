@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense validée : 5 580 → 8 549 mots, +53 %) — **LOT 2 : PLAN SOUMIS EN ATTENTE D'ACCORD** (5 recherches R5–R9, densité identique appliquée).
+Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense validée : 5 580 → 8 549 mots, +53 %) — **LOT 2 RÉALISÉ — EN ATTENTE DE VALIDATION** (5 recherches R5–R9, +2 245 mots, cible 1 200–1 800 atteinte).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
@@ -67,11 +67,11 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P005 | `/contact/diagnostic-assurances/` | Conversion & formulaires | 01 | 519 | 10 | 4 | 01 | VALIDÉ |
 | P003 | `/contact/` | Conversion & formulaires | 01 | 444 | 10 | 5 | 01 | VALIDÉ |
 | P006 | `/contact/rappel/` | Conversion & formulaires | 01 | 456 | 10 | 5 | 01 | VALIDÉ |
-| P008 | `/entreprises/creation-entreprise/` | Profils entreprises | 02 | 946 | 13 | 6 | 02 | PLAN PRÉSENTÉ |
-| P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | 730 | 13 | 5 | 02 | PLAN PRÉSENTÉ |
-| P007 | `/entreprises/` | Profils entreprises | 02 | 574 | 12 | 5 | 02 | PLAN PRÉSENTÉ |
-| P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | 788 | 13 | 5 | 02 | PLAN PRÉSENTÉ |
-| P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | 758 | 13 | 5 | 02 | PLAN PRÉSENTÉ |
+| P008 | `/entreprises/creation-entreprise/` | Profils entreprises | 02 | 946 | 13 | 6 | 02 | PRÉSENTÉ |
+| P011 | `/entreprises/eti-grandes-entreprises/` | Profils entreprises | 02 | 730 | 13 | 5 | 02 | PRÉSENTÉ |
+| P007 | `/entreprises/` | Profils entreprises | 02 | 574 | 12 | 5 | 02 | PRÉSENTÉ |
+| P009 | `/entreprises/micro-entrepreneurs/` | Profils entreprises | 02 | 788 | 13 | 5 | 02 | PRÉSENTÉ |
+| P010 | `/entreprises/tpe-pme/` | Profils entreprises | 02 | 758 | 13 | 5 | 02 | PRÉSENTÉ |
 | P001 | `/` | Accueil | 01 | 751 | 11 | 6 | 01 | VALIDÉ |
 | P071 | `/informations/accessibilite/` | Conseils & informations | 11 | 637 | 10 | 6 | 11 | EN ATTENTE |
 | P069 | `/informations/confidentialite/` | Conseils & informations | 11 | 639 | 10 | 6 | 11 | EN ATTENTE |

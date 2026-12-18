@@ -138,10 +138,85 @@ Densité applicable désormais **à chaque lot** (y compris le lot 2).
 
 ---
 
-## LOT 2 — P007–P011 : PROFILS ENTREPRISES — EN COURS (recherches + plan à soumettre)
+## LOT 2 — P007–P011 : PROFILS ENTREPRISES — RÉALISÉ, EN ATTENTE DE VALIDATION
+
+Plan : `PLAN_ENRICHISSEMENT_EDITORIAL.md` §C (accord utilisateur reçu le 17/12/2026).
+Réalisé le 17/12/2026 — 14 enrichissements + approfondissement de densité (cible 1 200–1 800 mots/page).
+
+---
+
+### P007 — `/entreprises/` (574 → **1 224 mots**)
+
+| Rubrique | Détail |
+|---|---|
+| **Infos importantes ajoutées** | Définitions officielles TPE/PME/ETI/grandes entreprises avec seuils ; ce que la taille change (dispersion des risques) et ne change pas (activité = référence) ; distinction dirigeant/protection collective/biens ; criteria enrichi (dates, attentes) |
+| **Sources** | economie.gouv.fr « Tour de France des ETI » (loi août 2008, consulté 17/12/2026) ; Service-Public F23668 |
+| **Sections ajoutées/approfondies** | **+1 section** « Bien situer son profil : TPE, PME, ETI, grande entreprise » (`--copy --1b`, après l'ouverture, avant « Choisir une entrée ») avec source ; **paragraphes ajoutés** dans `copy--1` (cause de dossier incomplet) et `criteria--6` (dates + attentes) |
+| **FAQ** | 5 → **6** : + « Quelle différence entre TPE, PME et ETI ? » (seuils sourcés) ;2 réponses étoffées (statut, offres) — JSON-LD synchronisé |
+| **CTA / H1 / title / meta** | 3 CTA inchangés · H1/title/meta non modifiés |
+
+### P008 — `/entreprises/creation-entreprise/` (946 → **1 738 mots**)
+
+| Rubrique | Détail |
+|---|---|
+| **Infos importantes ajoutées** | Guichet unique INPI depuis 01/01/2023 (formalités centralisées, récépissé « en attente d'immatriculation » utilisable pour les demandes d'assurance, calendrier dépôt micro : −1 mois / +15 jours) ; **1,7 M de créations INPI + 1 165 800 créations Insee en 2025** ; **ordre de souscription en4 temps** (avant intervention / avant utilisation / premiers biens / au fil de l'eau) avec renvois annuaire INPI et Service-Public ; approfondissement de l'exemple (méthode concret → garanties → propositions) |
+| **Sources** | INPI « Chiffres clés 2025 » (05/02/2026) ; Insee IP2092 (janvier 2026) ; Service-Public F23667/F37365 — consultés 17/12/2026 |
+| **Sections ajoutées/approfondies** | **+1 section** « Le guichet unique INPI : le point de départ de toutes les formalités » (`--copy --1b`, avant le parcours) ; **+1 section** « Dans quel ordre souscrire au démarrage ? » (`--steps --5b`, entre les familles et « Avant de choisir ») ; `copy--4` enrichi (paragraphe méthode) |
+| **FAQ** | 6 → **7** : + « Quand réviser mes assurances après le lancement ? » ; réponse local locataire réécrite (bail, propriétaire, F37365) — JSON-LD synchronisé |
+
+### P009 — `/entreprises/micro-entrepreneurs/` (788 → **1 464 mots**)
+
+| Rubrique | Détail |
+|---|---|
+| **Infos importantes ajoutées** | **Grille complète obligatoire/recommandé** : RCP réglementées, décennale BTP, véhicules, local loué, mutuelle salariés ≥50 %, multirisque professionnelle recommandée, protection sociale ≠ assurance ; **Bureau central de tarification** : mécanisme (2 refus écrits → prime imposée), les5 familles concernées (RC auto, construction, nat-cat, RC médicale, activités réglementées), procédure (conserver les refus datés, sans avocat) |
+| **Sources** | Service-Public F23667 (vérifié 07/07/2026) et F23668 — consultés 17/12/2026 |
+| **Sections ajoutées/approfondies** | **+1 section** « Ce que la loi impose (et ne impose pas) » (`--copy --2b`, entre les repères et le tableau pro/perso) ; **+1 section** « Un assureur refuse ? Le Bureau central de tarification existe pour cela » (`--copy --6b`, avant la FAQ) |
+| **FAQ** | 5 → **6** : + « Un assureur peut-il refuser de m'assurer ? » (recours BCT) ;2 réponses étoffées (RC Pro : annuaire INPI ; régime micro : obligations inchangées) — JSON-LD synchronisé |
+
+### P010 — `/entreprises/tpe-pme/` (758 → **1 254 mots**)
+
+| Rubrique | Détail |
+|---|---|
+| **Infos importantes ajoutées** | **Résiliation après1 an sans frais** (<10 salariés et CA/bilan ≤2 M€) — notification écrite, avant l'échéance sinon ; **réexamen à chaque changement structurel** (risque de déclaration obsolète) ; paragraphe « cohérence > nombre de garanties » (4 points d'audit annuel) |
+| **Sources** | Service-Public F37365 (vérifié 07/07/2026) — consulté 17/12/2026 ; FAQ mutuelle **50 % déjà présente, contrôlée** |
+| **Sections ajoutées/approfondies** | **+1 section** « Réviser ses contrats : deux droits concrets » (`--criteria --4b`, après la revue, avant l'exemple) avec source ; **paragraphe ajouté** dans `criteria--6` (cohérence, audit annuel) |
+| **FAQ** | 5 → **6** : + « Puis-je résilier mon assurance professionnelle en cours d'année ? » (seuils F37365) ;2 réponses étoffées (regroupement, recrutement/déménagement) — JSON-LD synchronisé |
+
+### P011 — `/entreprises/eti-grandes-entreprises/` (730 → **1 451 mots**)
+
+| Rubrique | Détail |
+|---|---|
+| **Infos importantes ajoutées** | Définition ETI complète (250–4 999 salariés, CA ≤1,5 Md€ ou bilan ≤2 Md€, seuil250/50 M€/43 M€, loi du 4 août 2008) ; **5 400 ETI, ~3 M salariés, 30 % investissements, 34 % export** ; **grille « imposé vs choisi »** : obligations transversales (RC pro réglementées, décennale, flotte, mutuelle ≥50 %) vs arbitrages (consolidation, plafonds, cyber, dirigeants, multi-sites) ; architecture d'assureurs unique/spécialisé/mixte |
+| **Sources** | economie.gouv.fr « Tour de France des ETI » (consulté 17/12/2026) ; renvois F37365 |
+| **Sections ajoutées/approfondies** | **+1 section** « Situer le profil : de l'ETI à la grande entreprise » (`--copy --1b`, après l'ouverture) avec source ; **+1 section** « Ce qui est déjà imposé, ce qui se choisit » (`--criteria --3b`, entre le tableau et l'étude de groupe) avec note « aucune garantie décrite comme incluse » |
+| **FAQ** | 5 → **6** : + « Faut-il un seul assureur pour tout le groupe ? » (logiques à arbitrer) ;2 réponses étoffées (filiales : listes d'assurés ; couverture : organigramme) — JSON-LD synchronisé |
+
+---
+
+### Synthèse des contrôles lot 2
+
+| Contrôle | Résultat |
+|---|---|
+| Pages traitées | **5/5** — total **+2 245 mots** (3 796 → 7 131, +54 %) |
+| Densité | **1 224 / 1 738 / 1 464 / 1 254 / 1 451 mots** — cible 1 200–1 800 atteinte sur les5 pages |
+| H1/title/meta | inchangés, dans les seuils ✓ |
+| FAQ | 6/7/6/6/6 ≥6 ✓ — JSON-LD FAQPage synchronisés et valides |
+| CTA | 3/page, uniques, intacts ✓ |
+| Liens | **14 557 liens testés sur 111 pages : 0 mort** ✓ |
+| Balises | équilibrées sur les5 pages lot 2 ✓ (voir observation ci-dessous) |
+| Rendu | 5× HTTP 200 + audit visuel (8 captures : profil ETI, BCT, droits TPE, guichet, familles) conforme ✓ |
+| Chiffres | tous sourcés et datés (INPI 05/02/2026, Insee 01/2026, economie.gouv.fr, Service-Public 07/07/2026) — aucun tarif ni délai inventé ✓ |
+| Répétitions lot 1 | aucun texte repris de P001–P006 (L112-2, ORIAS, médiation non dupliqués) ✓ |
+
+**Observation hors lot** :8 pages (`informations/*`, `metiers/`) présentent un `</div>` orphelin **préexistant** (héritage mission 1, intact par rapport à `HEAD`, rendu fonctionnel) — non corrigé faute de demande, signalé pour un lot ultérieur.
+
+
 _(recherches prévues : INPI, guichet-entreprises, URSSAF micro-entrepreneur, obligations TPE/PME)_
 
-## LOTS 3 À 18 — NON COMMENCÉS
+## LOT 3 — P012–P021 : SANTÉ & PROTECTION SOCIALE — NON COMMENCÉ
+_(recherches prévues : URSSAF, Ameli, Service-Public, BOSS, Légifrance F33754)_
+
+## LOTS 4 À 18 — NON COMMENCÉS
 _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 
 ---
@@ -151,3 +226,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | Lot | Plan présenté | Réalisation présentée | Validation utilisateur |
 |-----|---------------|----------------------|------------------------|
 | 01 | 17/12/2026 (accord reçu) | 17/12/2026 + passe d'approfondissement 17/12/2026 | ✅ VALIDÉ (dont approfondissement +53 %) |
+| 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ⏳ EN ATTENTE |
