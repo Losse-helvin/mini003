@@ -513,3 +513,43 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Subrogation** : elle appartient à l'assureur qui a payé, à concurrence de l'indemnité ; elle ne crée aucun droit nouveau pour la victime et ne se confond pas avec le recours du tiers.
 - **P061** : la nouvelle question ne reprend pas mot pour mot la clause de marque « Comparateur Pro n'est pas un assureur » déjà présente en FAQ ; H1, title et meta inchangés ; FAQ 8 → 9 avec JSON-LD synchronisé.
 - Liens internes : uniquement vers des pages existantes du site ; contrôle des 0 lien mort sur les 111 pages après insertion ; bigrammes de douze mots contrôlés hors navigation et pied de page.
+
+---
+
+## M. Lot 11 — Plan éditorial : informations légales, confiance et transparence (P063–P071)
+
+**Périmètre : 9 pages** (5 574 mots, cible 1 200–1 800 par page). FAQ : 6 → 7 sur les neuf pages. Un lot de pages juridiques, donc un lot où la règle est simple : **on cite le texte, on ne remplit pas les trous**.
+
+| Page | Path | Mots | Sections ajoutées | Sources |
+|---|---|---|---|---|
+| **P063** | `/informations/` | 512 | *« La carte des obligations d'information du site »* + *« Ce que ces pages ne peuvent pas encore affirmer »* | R44, R45, R46, R47 |
+| **P064** | `.../qui-sommes-nous/` | 684 | *« Le rôle exact d'un service d'orientation »* + *« Ce que nous ne faisons pas »* | R41, R1 |
+| **P065** | `.../fonctionnement/` | 567 | *« Les cinq étapes d'une demande, et ce que chacune engage »* + *« Qui fait quoi : éditeur, distributeur, assureur »* | R41, R1, R44 |
+| **P066** | `.../partenaires-transparence/` | 642 | *« Impartialité, rémunération et liens financiers : ce qui doit être dit »* + *« Ce que la transparence ne change pas »* | R41, R1 |
+| **P067** | `.../reclamations/` | 656 | *« Quatre voies de recours, quatre délais »* + *« Ce qu'une réclamation utile doit contenir »* | R48, R2, R37, R42 |
+| **P068** | `.../mentions-legales/` | 621 | *« Ce que la loi exige de publier »* + *« Ce qui reste à renseigner, et pourquoi nous ne l'inventons pas »* | R44 |
+| **P069** | `.../confidentialite/` | 639 | *« Sept droits, un délai d'un mois »* + *« Ce que la CNIL attend d'une information lisible »* | R45, R46 |
+| **P070** | `.../cookies/` | 616 | *« Deux régimes : exemption et consentement »* + *« Ce qu'un bandeau doit permettre »* | R46 |
+| **P071** | `.../accessibilite/` | 637 | *« Qui est obligé, et à partir de quel seuil »* + *« Ce que contient une déclaration d'accessibilité »* | R47 |
+
+### Détail des apports
+- **P063 (hub informations)** : la carte des obligations d'information — identification de l'éditeur (LCEN art. 1-1), information sur les données (RGPD art. 13 et 14, délai d'un mois de l'article 12), choix des traceurs (art. 82 de la loi Informatique et Libertés), accessibilité (art. 47 de la loi 2005-102), information précontractuelle en assurance (L112-2) — avec, pour chaque obligation, la page du site qui la traite ; puis ce que ces pages ne peuvent pas affirmer : identité, hébergeur, durées de conservation et auditeurs relèvent de l'éditeur et ne s'inventent pas.
+- **P064 (qui sommes-nous)** : la qualification exacte du service — éditeur d'un site d'information et de mise en relation, jamais assureur — appuyée sur les obligations des distributeurs (L521-1 : agir de manière honnête, impartiale et professionnelle, au mieux des intérêts du souscripteur ; L521-4 : conseil écrit et motivé) ; puis les trois choses que le service ne fait pas : il ne fixe pas la prime, n'accepte pas le risque, ne tranche pas un litige (renvois L112-2, R2).
+- **P065 (fonctionnement)** : les cinq étapes d'une demande (description de l'activité, identification du besoin, mise en relation, proposition de l'assureur, souscription) avec, pour chacune, ce qu'elle engage et ce qu'elle n'engage pas — la proposition n'engage ni l'assuré ni l'assureur, seule la police ou la note de couverture constate l'engagement (L112-2) ; puis la répartition des rôles entre l'éditeur, le distributeur et l'assureur, avec les obligations propres à chacun.
+- **P066 (partenaires et transparence)** : ce que la réglementation impose de dire — identité, immatriculation, procédures de réclamation et de médiation, existence de liens financiers, impartialité de l'article L521-1 — et comment le lecteur peut le vérifier ; puis ce que la transparence ne change pas : les offres, conditions et décisions d'acceptation relèvent des assureurs.
+- **P067 (réclamations)** : tableau des quatre voies — réclamation à l'assureur ou à l'intermédiaire (réponse, puis silence de deux mois), médiation (saisine dans l'année, gratuite, avis non contraignant), bureau central de tarification (quinze jours, silence valant refus), action en justice (deux ans en assurance, cinq ans en responsabilité de droit commun), avec la réclamation CNIL pour les données ; puis la composition d'une réclamation utile : faits datés, pièces, demande précise, coordonnées, preuve d'envoi.
+- **P068 (mentions légales)** : le tableau des mentions exigées par l'article 1-1 de la LCEN (éditeur personne physique ou morale, directeur de publication, hébergeur) avec la sanction de l'article 1-2 ; puis la procédure de renseignement — quelles pièces l'éditeur doit fournir, dans quel ordre, et pourquoi la page reste marquée « à valider » tant que ces pièces ne sont pas confirmées.
+- **P069 (confidentialité)** : les droits et leurs articles (15 à 21), le délai d'un mois de l'article 12 prolongeable de deux mois avec information motivée, la gratuité, la réclamation CNIL de l'article 77 et le recours juridictionnel de l'article 78 ; puis les critères de lisibilité de la CNIL — information concise, transparente, compréhensible, aisément accessible — et ce que cela interdit (renvoyer vers des conditions générales sans indiquer finalité, base légale et durée).
+- **P070 (cookies)** : les deux régimes — exemption pour les traceurs strictement nécessaires et pour la mesure d'audience sous quatre conditions cumulatives, consentement pour le reste — et la mécanique du consentement (acte positif, refus aussi simple, retrait à tout moment, preuve conservée, choix mémorisé six mois en bonne pratique, treize et vingt-cinq mois pour la mesure d'audience) ; puis le tableau de ce qu'un bandeau doit permettre, et ce qu'il ne peut pas faire (case précochée, refus relégué au second niveau, poursuite de navigation valant accord).
+- **P071 (accessibilité)** : le champ de l'article 47 de la loi 2005-102 (personnes publiques, mission d'intérêt général, entreprises au-delà de 250 M€ de chiffre d'affaires), les trois états d'une déclaration et son cycle de mise à jour (modification substantielle, trois ans, dix-huit mois), les sanctions de l'Arcom ; puis ce que contient une déclaration d'accessibilité et ce que le site peut honnêtement déclarer aujourd'hui — sans revendiquer une conformité RGAA qui n'a pas été auditée.
+
+### Garde-fous lot 11
+- **Aucune donnée d'entreprise inventée** : ni raison sociale, ni siège, ni numéro d'immatriculation, ni hébergeur, ni DPO, ni durée de conservation, ni nom de partenaire. Les pages concernées conservent leur marquage « à valider » et expliquent ce qui manque.
+- **Aucune revendication de conformité** : pas de « RGAA conforme », pas de « site accessible à 100 % », pas de label supposé. La page accessibilité décrit la procédure de signalement et l'état réel.
+- **LCEN article 1-1, pas 6-III** : la numérotation issue de la loi SREN du 21 mai 2024 est utilisée, avec la sanction de l'article 1-2.
+- **RGPD** : le délai d'un mois et sa prolongation de deux mois sont cités avec leur condition d'information motivée ; le droit de réclamation est rattaché à l'article 77, distinct du recours juridictionnel de l'article 78.
+- **Cookies** : la conservation du choix six mois est présentée comme une **bonne pratique** de la CNIL, pas comme une obligation ; les treize et vingt-cinq mois concernent la mesure d'audience exemptée.
+- **Accessibilité** : le seuil de 250 M€ vise les entreprises privées ; le régime de l'acte européen d'accessibilité est signalé séparément, avec réserve sur son périmètre.
+- **Voies de recours** : quatre voies distinctes, jamais confondues, et aucun délai propre au service promis ; la médiation est présentée comme non contraignante.
+- **Clause de marque** : ne pas recopier mot pour mot la phrase « Comparateur Pro n'est pas un assureur » déjà présente en pied de page et en FAQ ; variantes obligatoires.
+- H1, title et meta inchangés ; FAQ 6 → 7 par page avec JSON-LD synchronisé ; liens internes contrôlés (0 mort sur les 111 pages) ; bigrammes de douze mots contrôlés hors navigation et pied de page.

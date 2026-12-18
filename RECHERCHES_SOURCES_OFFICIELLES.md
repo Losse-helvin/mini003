@@ -151,7 +151,7 @@ Date du jour : **17/12/2026**.
 | 08 | P046–P050 | ✅ VALIDÉ ET FUSIONNÉ (R33–R35 : Service-Public F23667, Légifrance L211-1 + L324-2 code de la route, code de commerce L133-1/L133-3/L133-6/L133-8) — PR #28, 18/12/2026 |
 | 09 | P051–P055 | ✅ VALIDÉ ET FUSIONNÉ (R36–R37 : Légifrance L113-12 loi 2026-403 art. 30, L113-15-1, L113-15-2 / R113-11, L212-1 L243-4 L252-1 R250-2 BCT loi 2026-403 art. 34) — PR #29, 18/12/2026 |
 | 10 | P056–P062 | ✅ FAIT (R38–R43 : Légifrance code du travail L4121-1/L4121-2/R4121-1/R4121-2/L4121-3-1/R4512-2, CGI 991 et 1001, code des assurances L521-1/L521-4/L521-5, L114-1/L114-2/L114-3/L121-12, L121-1 + code civil 1103/1231-1/1240/2224) — en attente d’accord |
-| 11 | P063–P071 | Mentions légales (LCEN), confidentialité (RGPD), cookies (CNIL), accessibilité (RGAA/Déclaration) |
+| 11 | P063–P071 | ✅ FAIT (R44–R48 : LCEN art. 1-1/1-2 (loi SREN 2024-449), RGPD art. 12/15-22/77, CNIL cookies (recommandation 2026), art. 47 loi 2005-102 + décret 2019-768 + RGAA, synthèse des voies de recours) — en attente d’accord |
 | 12 | P072–P076 | Réclamations (L113-2, L113-5), attestations, médiation (R2) |
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
 
@@ -365,3 +365,57 @@ Date du jour : **17/12/2026**.
 | **Source** | Légifrance — code des assurances art. L121-1 ; code civil art. 1103, 1231-1, 1240 et 2224 (consultation du 18/12/2026) |
 | **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006792236 (L121-1) ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010123/ (1231-1) ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041571 (1240) |
 | **Usage prévu** | P059 : section « Deux responsabilités, deux régimes » (contractuelle / extracontractuelle, prescription de cinq ans) + section « Pourquoi un contrat d'indemnité ne dit pas la même chose qu'une garantie de responsabilité ». P057 : paragraphe sur l'exigence contractuelle (1103) et la responsabilité de l'inexécution (1231-1). |
+
+---
+
+## Lot 11 — P063–P071 (Informations légales, confiance et transparence) — recherches du 18/12/2026
+
+### R44. Mentions légales d'un site — LCEN, article 1-1 (Légifrance, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P063 `/informations/`, P068 `/informations/mentions-legales/` |
+| **Information collectée** | Depuis la **loi n° 2024-449 du 21 mai 2024** (dite SREN), les obligations d'identification des éditeurs figurent à l'**article 1-1 de la loi n° 2004-575 du 21 juin 2004** (auparavant article 6-III) ; les sanctions sont fixées à l'**article 1-2**. Doivent être mis à disposition du public, dans un standard ouvert : pour une **personne physique**, nom, prénoms, domicile et numéro de téléphone, ainsi que le numéro d'inscription au registre du commerce et des sociétés ou au registre national des entreprises lorsqu'elle y est assujettie ; pour une **personne morale**, dénomination ou raison sociale, siège social, numéro de téléphone, numéro d'inscription au registre, **capital social** et adresse du siège ; dans tous les cas, le **nom du directeur ou codirecteur de la publication** et, le cas échéant, du responsable de la rédaction, ainsi que le **nom, la dénomination ou la raison sociale, l'adresse et le numéro de téléphone de l'hébergeur**. Sanction (art. 1-2) : **un an d'emprisonnement et 75 000 € d'amende** pour une personne physique, amende pouvant atteindre le quintuple pour une personne morale. Les éditeurs **non professionnels** peuvent ne publier que les coordonnées de leur hébergeur, après lui avoir communiqué leur identité. |
+| **Source** | Légifrance — loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, articles 1-1 et 1-2 (version en vigueur au 18/12/2026) ; recoupement : Service-Public / guides professionnels concordants |
+| **URL** | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000801164 |
+| **Usage prévu** | P068 : section « Ce que la loi exige de publier » (tableau des mentions, éditeur / hébergeur / directeur de publication) + section « Ce qui reste à renseigner » (procédure de validation, sanction de l'article 1-2, refus d'inventer une identité). P063 : carte des obligations d'information du site. |
+
+### R45. Droits des personnes et délais de réponse — RGPD (CNIL, Légifrance, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P069 `/informations/confidentialite/`, P063 `/informations/` |
+| **Information collectée** | **Article 12 du règlement (UE) 2016/679** : information **concise, transparente, compréhensible et aisément accessible**, en termes clairs et simples, par écrit ou par voie électronique ; le responsable **facilite l'exercice des droits** des articles 15 à 22 ; il répond **dans un délai d'un mois** à compter de la réception, **prolongeable de deux mois** en cas de complexité ou de demandes nombreuses, avec information motivée dans le premier mois ; en cas de refus, il motive **dans le mois** et indique la possibilité de saisir une autorité de contrôle et d'exercer un recours juridictionnel ; la fourniture des informations est **gratuite**, sauf demandes manifestement infondées ou excessives. Droits visés : accès (15), rectification (16), effacement (17), limitation (18), portabilité (20), opposition (21), et **réclamation auprès de la CNIL (article 77)**, sans préjudice d'un recours juridictionnel (article 78). |
+| **Source** | CNIL — chapitre III du RGPD (texte officiel) et fiche « Professionnels : comment répondre à une demande de droit d'accès ? » (consultées le 18/12/2026) |
+| **URL** | https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3 ; https://www.cnil.fr/fr/repondre-une-demande-de-droit-dacces |
+| **Usage prévu** | P069 : section « Sept droits, un délai d'un mois » (tableau droits / articles / délais) + section « Ce que la CNIL attend d'une information lisible ». Aucune donnée réelle d'entreprise, aucun DPO, aucune durée de conservation inventée. |
+
+### R46. Cookies et traceurs — CNIL (recommandation consolidée du 16/01/2026, consultée le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P070 `/informations/cookies/`, P069 `/informations/confidentialite/` |
+| **Information collectée** | Le régime repose sur l'**article 82 de la loi Informatique et Libertés**. **Exemption de consentement** pour les traceurs **strictement nécessaires** à la fourniture d'un service expressément demandé (session, authentification, panier, préférences d'affichage, équilibrage de charge) et pour la **mesure d'audience** lorsque quatre conditions cumulatives sont réunies : finalité limitée à la mesure d'audience **pour le compte exclusif de l'éditeur**, données **statistiques anonymes**, **aucun recoupement** avec d'autres traitements, **aucune transmission à des tiers**, **aucun suivi global** de la navigation. Pour les autres traceurs : **consentement par acte positif clair** (le défilement ou la poursuite de la navigation ne vaut pas accord), **refus aussi simple que l'acceptation**, **retrait possible à tout moment** aussi facilement que le consentement, **preuve** du consentement conservée. La CNIL retient la **conservation du choix pendant six mois** comme bonne pratique, une durée de vie des traceurs de mesure d'audience de l'ordre de **treize mois** et une conservation des données **vingt-cinq mois** au maximum, avec réexamen périodique. |
+| **Source** | CNIL — recommandation « cookies et autres traceurs » (version consolidée de janvier 2026), FAQ associée et fiche « Cookies : solutions pour les outils de mesure d'audience » (consultées le 18/12/2026) |
+| **URL** | https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ ; https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience |
+| **Usage prévu** | P070 : section « Deux régimes : exemption et consentement » + section « Ce qu'un bandeau doit permettre » (tableau acceptation / refus / retrait / preuve). Aucune liste de cookies du site n'est inventée : la page renvoie au module de gestion. |
+
+### R47. Accessibilité numérique — article 47 de la loi n° 2005-102 et RGAA (consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P071 `/informations/accessibilite/` |
+| **Information collectée** | L'**article 47 de la loi n° 2005-102 du 11 février 2005** soumet à l'obligation d'accessibilité les services en ligne des personnes publiques, des organismes délégataires ou chargés d'une mission d'intérêt général, et des **entreprises dont le chiffre d'affaires annuel dépasse 250 millions d'euros** (moyenne des trois derniers exercices clos, calculée sur le chiffre d'affaires réalisé en France). Le **décret n° 2019-768 du 24 juillet 2019** fixe les modalités : référentiel (**RGAA**), **déclaration d'accessibilité** comportant les coordonnées du responsable de publication, l'état du service, les éléments d'évaluation, la liste des contenus non accessibles et leurs motifs, les moyens de signaler une difficulté et les voies de recours ; **schéma pluriannuel** de trois ans au plus ; **mention d'accessibilité** en page d'accueil (« totalement conforme », « partiellement conforme » ou « non conforme »). La déclaration se met à jour lors d'une modification substantielle, **trois ans** après publication, ou **dix-huit mois** après une nouvelle version du référentiel. Sanctions prononcées par l'**Arcom** : jusqu'à **25 000 €** pour les obligations d'affichage et d'information, **50 000 €** pour les obligations techniques (article 47-1). Un régime distinct s'y ajoute depuis le **28 juin 2025** avec l'**acte européen d'accessibilité** (directive (UE) 2019/882), pour certains services, notamment le commerce en ligne, au-delà de dix salariés et de deux millions d'euros de chiffre d'affaires. |
+| **Source** | Direction interministérielle du numérique — RGAA 4.1.2, rubrique « Champ d'application » ; décret n° 2019-768 du 24 juillet 2019 ; Arcom, page « Accessibilité des sites et des services numériques » (consultées le 18/12/2026) |
+| **URL** | https://accessibilite.numerique.gouv.fr/obligations/champ-application/ ; https://www.arcom.fr/nous-connaitre/nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/les-droits-des-personnes-handicapees/accessibilite-des-sites-et-des-services-numeriques |
+| **Usage prévu** | P071 : section « Qui est obligé, et à partir de quel seuil » + section « Ce que contient une déclaration d'accessibilité ». **La page ne revendique aucune conformité RGAA** : elle décrit l'état réel du site et la procédure de signalement. |
+
+### R48. Quatre voies de recours, quatre délais (synthèse sourcée, consultée le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P067 `/informations/reclamations/`, P063 `/informations/` |
+| **Information collectée** | **Réclamation** auprès de l'assureur ou de l'intermédiaire : réclamation écrite préalable, réponse attendue, puis **silence de deux mois** ou réponse insatisfaisante ouvrant la médiation (R2, INC / charte de La Médiation de l'Assurance). **Médiation** : saisine **dans l'année** suivant la réclamation, procédure gratuite et écrite, avis qui ne lie pas les parties, prescription suspendue pendant la médiation. **Bureau central de tarification** : réservé aux risques soumis à une obligation d'assurance, saisine **dans les quinze jours** du refus, silence de l'assureur pendant quinze jours valant refus, décision dans les trois mois (R37). **Action en justice** : prescription de **deux ans** pour les actions dérivant du contrat d'assurance (L114-1), **cinq ans** pour la responsabilité de droit commun (art. 2224 du code civil). **Données personnelles** : réclamation possible auprès de la **CNIL** (article 77 du RGPD) après démarche préalable auprès du responsable de traitement (R45). |
+| **Source** | Articles du code des assurances (L114-1, L212-1, R250-2), article 2224 du code civil, RGPD article 77, fiche INC sur la médiation de l'assurance (sources déjà vérifiées dans R2, R37, R42 et R45) |
+| **URL** | https://www.inc-conso.fr/content/assurance/vous-saisissez-le-mediateur-en-assurances-pour-resoudre-un-litige ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044607740 |
+| **Usage prévu** | P067 : section « Quatre voies, quatre délais » (tableau) + section « Ce qu'une réclamation doit contenir pour être utile ». Aucun délai propre au service n'est promis. |
