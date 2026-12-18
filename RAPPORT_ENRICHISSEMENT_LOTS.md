@@ -297,6 +297,8 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
 | 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #22) |
 | 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #23) |
+| 05 | 18/12/2026 (accord reçu) | 18/12/2026 | ✅ VALIDÉ (PR #25) |
+| 06 | 18/12/2026 (accord « Go lot 6 ») | 18/12/2026 | ✅ VALIDÉ (PR #26) |
 
 ## Refaire les lots 3 et 4 — plus de texte, plus de sources officielles (15 pages)
 
@@ -353,7 +355,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 **Garde-fous** : délais uniquement avec référence textuelle (5 j ouvrés / 2 j / 15 j / 72 h ×2 / 2 ans) ; **aucun plafond RC médicale** (décret en vigueur = source) ; FAQ CNIL existante non recopiée ; Comparateur Pro jamais assureur (« service d'étude ») ; P032 multirisque-pro non touchée (lot 06).
 
-## Lot 6 — Multirisque professionnelle & locaux (P032–P040) : présenté le 18/12/2026
+## Lot 6 — Multirisque professionnelle & locaux (P032–P040) : VALIDÉ LE 18/12/2026 (PR #26)
 
 **Périmètre** : 9 pages (P032 hub multirisque-pro, P033 hub locaux professionnels, P034 bureaux, P035 entrepôt, P036 local commercial, P037 usine, P038 PNO, P039 matériel/marchandises, P040 perte d'exploitation), plan §H du `PLAN_ENRICHISSEMENT_EDITORIAL.md`, sources R26–R28.
 
