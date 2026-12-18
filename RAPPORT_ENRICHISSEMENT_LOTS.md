@@ -453,7 +453,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 **Capture** : section « Trois jours, un an : les délais qui décident d'un recours » de P049 (cinq étapes numérotées, encadré source) et FAQ 7 questions de la même page.
 
-## Lot 9 — Besoins : changer, résilier, renouveler (P051–P055) : présenté le 18/12/2026
+## Lot 9 — Besoins : changer, résilier, renouveler (P051–P055) : VALIDÉ LE 18/12/2026 (PR #29)
 
 **Périmètre** : 5 pages (P051 hub besoins, P052 changer d'assurance, P053 après résiliation, P054 renouvellement, P055 multi-établissements), plan §K, sources R36–R37.
 
