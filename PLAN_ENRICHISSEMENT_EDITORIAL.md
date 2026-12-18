@@ -266,7 +266,7 @@ CTA intacts · **aucun chiffre/délai/tarif inventé**.
 
 ## F. Lot 4 — Plan éditorial : Épargne & retraite (P022–P026)
 
-**Statut : PLAN PRÉSENTÉ — en attente de validation.** (Aucune modification HTML avant accord.)
+**Statut : PLAN ACCORDÉ, RÉALISÉ LE 17/12/2026 — en attente de validation utilisateur.**
 
 **Périmètre : 5 pages** (4 150 mots, cible 1 200–1 800 mots/page → ~7 000 mots, +70 %).
 *Correction de périmètre : le tableau des recherches indiquait « P022–P027 », mais le `SUIVI` classe P027 `/assurances/rc-pro/` au **lot 05** — le SUIVI fait foi, le tableau est corrigé.*

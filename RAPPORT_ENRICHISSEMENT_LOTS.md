@@ -253,7 +253,38 @@ _(recherches prévues : INPI, guichet-entreprises, URSSAF micro-entrepreneur, ob
 - **Lots 1–2 intacts** (aucune modification hors des 10 pages du lot 3).
 
 
-## LOTS 4 À 18 — NON COMMENCÉS
+## LOT 4 — P022–P026 : ÉPARGNE & RETRAITE — ✅ RÉALISÉ LE 17/12/2026 (plan §F accordé)
+
+**Périmètre** : 5 pages, 4 150 → **7 269 mots** (+3 119, **+75 %**), toutes dans la cible **1 200–1 800** (1 341 à 1 617). 11 sections ajoutées, **+1 FAQ/page** (6 → 7), JSON-LD synchronisé 5/5. *Correction de périmètre : P027 `/assurances/rc-pro/` appartient au lot 05 (SUIVI fait foi).*
+
+### Sources (R16–R18, tracées dans `RECHERCHES_SOURCES_OFFICIELLES.md`, consultées 17/12/2026)
+
+- **R16 Service-Public Entreprendre — épargne salariale** (A18150 du 25/03/2025 ; F2141/F2140 au 01/01/2026 ; F31532 au 01/01/2026 ; A16971 du 16/06/2024) : participation obligatoire ≥ 50 salariés/5 ans, formule légale, **plafond individuel 36 045 € en 2026**, exonération IR si placement sous 15 jours ; intéressement 20 % masse salariale, 36 045 €/salarié, demande sous 15 jours, versement ≤ 5ᵉ mois ; prime de partage 3 000/6 000 €, seuil 1 % CA (11–49 salariés, 01/01/2025) ; forfait social 20 % (8/10/16 %), seuils 11/50/250 sur 5 ans.
+- **R17 Service-Public F35063 (vérifié 01/09/2023) + info-retraite** : taux plein = durée d’assurance **tous régimes confondus** ; trimestres selon date de naissance ; relevé de carrière et simulations sur le compte retraite ; professions libérales → CNAVPL.
+- **R18 impots.gouv.fr (26/10/2026, 03/09/2026) + BOFiP BOI-BIC-PVMV-40-20-20-30 (11/05/2022)** : abattement fixe **500 000 €** (art. 150-0 D ter) au départ à la retraite — 7 conditions cumulatives, form. **2074 DIR**, prolongé au **31/12/2031** (LF 2025), **600 000 €** cessions échelonnées ≥ 01/01/2025, PS dus avant abattement ; PFU **12,8 % + 18,6 % PS** (≥ 01/01/2025, 17,2 % avant), sauf option barème ; **151 septies A** (exonération plus-values EI, 5 ans, 2 ans, < 50 % cessionnaire) ; exonération totale ≤ 500 000 € / partielle 500 k–1 M€.
+
+### Apports par page
+
+| Page | Avant → **Après** | Sections ajoutées | FAQ |
+|---|---|---|---|
+| **P022** `retraite-dirigeant/` | 772 → **1 381** (+79 %) | « Lire sa carrière tous régimes confondus » (R17 : Cnav/SSI/CNAVPL, info-retraite) ; « Céder au départ à la retraite : ce que le texte prévoit » (R18) | 6 → 7 (consulter la carrière) |
+| **P023** `per-individuel/` | 842 → **1 341** (+59 %) | « Transférer plutôt que cumuler » (frais, droits acquis, déductions passées) ; « Déduction : la procédure, pas une valeur recopiée » (renvoi fiche datée) | 6 → 7 (transfert PER/assurance-vie) |
+| **P024** `retraite-collective/` | 963 → **1 617** (+68 %) | « Trois régimes, trois obligations » (Agirc-Arrco obligatoire, PEREC, PER collectif facultatif) ; « Alimenter le plan : d’où viennent les versements » (R16 : participation/intéressement/abondement/CET, forfait social) | 6 → 7 (PEREC vs collectif) |
+| **P025** `epargne-salariale/` | 861 → **1 554** (+81 %) | « Participation : pour qui, comment, jusqu’à quel plafond » (R16 : 50 salariés, formule, 36 045 €) ; « Intéressement et prime de partage de la valeur » (R16) ; « Le forfait social en clair » (F31532) | 6 → 7 (silence = placement auto) |
+| **P026** `gestion-patrimoine-dirigeants/` | 712 → **1 376** (+93 %) | « Céder pour partir : la checklist des conditions » (R18 en 4 points) ; « Cessation d’activité : les autres portes du texte » (151 septies A, seuils, PFU daté) | 6 → 7 (cumul des abattements) |
+
+### Contrôles lot 4
+
+- **Liens : 111 pages, 14 779 liens, 0 mort, 0 ancre morte.**
+- **0 href et 0 CTA perdus** sur les 5 pages (vs HEAD).
+- **H1** 50–62 · **titles** 52–74 · **meta** 122–149 — 5/5 dans les limites.
+- **FAQ** : 7/page, JSON-LD synchronisé 5/5, **0 question dupliquée** entre les 5 pages.
+- **Répétitions** : bigrammes 12 mots sur les 111 pages — **0 répétition issue du lot 4** ; les seuls recoupements détectés = disclaimer commun préexistant (19 pages, présent dans HEAD) et une FAQ « PER succède au PERP » **préexistante** sur P019+P023 (depuis f283f8e). Distinction P022/P026 sur l’abattement : formulations distinctes (récit vs checklist).
+- **Chiffres datés et attribués** : 36 045 € = 2026 ; 18,6 % = cessions ≥ 01/01/2025 ; 500 000/600 000 € = art. 150-0 D ter ; 3 000/6 000 € = prime de partage. Aucun tarif/promesse/rendement inventé ; P026 décrit les dispositifs du texte sans conseil personnalisé.
+- **Rendu** : 10 captures (`/tmp/shots4`, p022→p026 top+section) — conformes, design existant respecté.
+- **Lots 1–3 intacts** (aucune modification hors des 5 pages du lot 4).
+
+## LOTS 5 À 18 — NON COMMENCÉS
 _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 
 ---
@@ -265,3 +296,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 01 | 17/12/2026 (accord reçu) | 17/12/2026 + passe d'approfondissement 17/12/2026 | ✅ VALIDÉ (dont approfondissement +53 %) |
 | 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
 | 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #22) |
+| 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ⏳ en attente de validation |
