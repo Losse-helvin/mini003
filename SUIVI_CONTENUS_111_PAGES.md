@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense validée : 5 580 → 8 549 mots, +53 %) — **LOT 2 VALIDÉ** (17/12/2026, +2 245 mots, cible 1 200–1 800 atteinte) — prochain : lot 3 (P012–P021, santé & protection sociale).
+Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — prochain : lot 07 (P041–P045, construction).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
@@ -16,7 +16,7 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | 773 | 14 | 6 | 07 | EN ATTENTE |
 | P041 | `/assurances/construction/` | Assurances professionnelles | 07 | 990 | 14 | 6 | 07 | EN ATTENTE |
 | P044 | `/assurances/construction/tous-risques-chantier/` | Assurances professionnelles | 07 | 763 | 14 | 6 | 07 | EN ATTENTE |
-| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | 859 | 14 | 6 | 05 | PRÉSENTÉ (18/12 — lot 5 exécuté) |
+| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | 859 | 14 | 6 | 05 | VALIDÉ — lot 5 (PR #25, 18/12) |
 | P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | 861 | 16 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | 712 | 14 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P021 | `/assurances/epargne-retraite/` | Épargne & retraite | 04 | 544 | 11 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
@@ -24,21 +24,21 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P024 | `/assurances/epargne-retraite/retraite-collective/` | Épargne & retraite | 04 | 963 | 16 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P022 | `/assurances/epargne-retraite/retraite-dirigeant/` | Épargne & retraite | 04 | 772 | 14 | 6 | 04 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P002 | `/assurances/` | Assurances professionnelles | 01 | 1026 | 11 | 5 | 01 | VALIDÉ |
-| P032 | `/assurances/multirisque-pro/` | Assurances professionnelles | 06 | 890 | 13 | 6 | 06 | EN ATTENTE |
-| P034 | `/assurances/multirisque-pro/locaux-professionnels/bureaux/` | Assurances professionnelles | 06 | 807 | 13 | 6 | 06 | EN ATTENTE |
-| P035 | `/assurances/multirisque-pro/locaux-professionnels/entrepot/` | Assurances professionnelles | 06 | 804 | 13 | 6 | 06 | EN ATTENTE |
-| P033 | `/assurances/multirisque-pro/locaux-professionnels/` | Assurances professionnelles | 06 | 1067 | 15 | 6 | 06 | EN ATTENTE |
-| P036 | `/assurances/multirisque-pro/locaux-professionnels/local-commercial/` | Assurances professionnelles | 06 | 830 | 13 | 6 | 06 | EN ATTENTE |
-| P038 | `/assurances/multirisque-pro/locaux-professionnels/pno-professionnel/` | Assurances professionnelles | 06 | 839 | 14 | 6 | 06 | EN ATTENTE |
-| P037 | `/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels/` | Assurances professionnelles | 06 | 786 | 14 | 6 | 06 | EN ATTENTE |
-| P039 | `/assurances/multirisque-pro/materiel-marchandises/` | Assurances professionnelles | 06 | 635 | 12 | 6 | 06 | EN ATTENTE |
-| P040 | `/assurances/multirisque-pro/perte-exploitation/` | Assurances professionnelles | 06 | 719 | 13 | 6 | 06 | EN ATTENTE |
+| P032 | `/assurances/multirisque-pro/` | Assurances professionnelles | 06 | 890 | 13 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P034 | `/assurances/multirisque-pro/locaux-professionnels/bureaux/` | Assurances professionnelles | 06 | 807 | 13 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P035 | `/assurances/multirisque-pro/locaux-professionnels/entrepot/` | Assurances professionnelles | 06 | 804 | 13 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P033 | `/assurances/multirisque-pro/locaux-professionnels/` | Assurances professionnelles | 06 | 1067 | 15 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P036 | `/assurances/multirisque-pro/locaux-professionnels/local-commercial/` | Assurances professionnelles | 06 | 830 | 13 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P038 | `/assurances/multirisque-pro/locaux-professionnels/pno-professionnel/` | Assurances professionnelles | 06 | 839 | 14 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P037 | `/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels/` | Assurances professionnelles | 06 | 786 | 14 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P039 | `/assurances/multirisque-pro/materiel-marchandises/` | Assurances professionnelles | 06 | 635 | 12 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
+| P040 | `/assurances/multirisque-pro/perte-exploitation/` | Assurances professionnelles | 06 | 719 | 13 | 6 | 06 | VALIDÉ — lot 6 (PR #26, 18/12) |
 | P045 | `/assurances/protection-juridique/` | Assurances professionnelles | 07 | 819 | 14 | 6 | 07 | EN ATTENTE |
 | P020 | `/assurances/protection-sociale/` | Santé & protection sociale | 03 | 496 | 10 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
-| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | 1001 | 13 | 6 | 05 | PRÉSENTÉ (18/12 — lot 5 exécuté) |
-| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | 761 | 13 | 6 | 05 | PRÉSENTÉ (18/12 — lot 5 exécuté) |
-| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | 826 | 12 | 6 | 05 | PRÉSENTÉ (18/12 — lot 5 exécuté) |
-| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | 794 | 13 | 6 | 05 | PRÉSENTÉ (18/12 — lot 5 exécuté) |
+| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | 1001 | 13 | 6 | 05 | VALIDÉ — lot 5 (PR #25, 18/12) |
+| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | 761 | 13 | 6 | 05 | VALIDÉ — lot 5 (PR #25, 18/12) |
+| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | 826 | 12 | 6 | 05 | VALIDÉ — lot 5 (PR #25, 18/12) |
+| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | 794 | 13 | 6 | 05 | VALIDÉ — lot 5 (PR #25, 18/12) |
 | P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | 808 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P019 | `/assurances/sante-prevoyance/loi-madelin/` | Santé & protection sociale | 03 | 958 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |
 | P017 | `/assurances/sante-prevoyance/mutuelle-collective/` | Santé & protection sociale | 03 | 698 | 14 | 6 | 03 | VALIDÉ — refait ≥ 1 800 mots + sources officielles (17/12) |

@@ -267,7 +267,7 @@ CTA intacts · **aucun chiffre/délai/tarif inventé**.
 
 ## G. Lot 5 — Plan éditorial : RC & cyber (P027–P031)
 
-**Statut : PLAN ACCORDÉ ET RÉALISÉ LE 18/12/2026.** (Accord user « Go lot 5 » ; exécution : 4 241 → 8 046 mots, FAQ 6→7 par page.)
+**Statut : PLAN ACCORDÉ, RÉALISÉ ET VALIDÉ LE 18/12/2026 (PR #25).**
 
 **Périmètre : 5 pages** (4 241 mots, cible 1 200–1 800 → ~7 000 mots, +65 %).
 *Correction de périmètre : le tableau indiquait « P028–P032 », mais le `SUIVI` classe P032 `/assurances/multirisque-pro/` au **lot 06** — SUIVI fait foi, tableau corrigé.*
@@ -370,3 +370,29 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - Aucun tarif, prime moyenne ou promesse de rendement sans source ; Comparateur Pro jamais assureur ; pas de délai d’alan.
 - Répétitions à éviter **avec P021/P019 (lot 3)** : sortie/déblocage du PER et lecture fiscale déjà traités — P023 s’axe sur le **transfert** et la **procédure de déduction**.
 - H1 ≤ 65 c. ; title ≤ 75 ; meta ≤ 165 ; FAQ ≤ 7 ; ancres uniques ; style/composants conservés ; lots 1–3 intacts.
+
+## H. Lot 6 — Plan éditorial : Multirisque pro & locaux (P032–P040)
+
+**Statut : PLAN RÉDIGÉ — en attente d'accord.** (Aucune modification HTML avant accord.)
+
+**Périmètre : 9 pages** (8 659 mots, cible 1 200–1 800 → ~13 000 mots, +50 %). FAQ 6 → 7 par page (HTML + JSON-LD).
+
+| Page | Path | Mots | Sections ajoutées (2/page) | Source |
+|---|---|---|---|---|
+| **P032** | `/assurances/multirisque-pro/` | 914 | *« Locataire, propriétaire : qui doit assurer »* + *« Ce qu'une multirisque regroupe — et ne remplace pas »* | R26, R28 |
+| **P033** | `.../locaux-professionnels/` | 1 096 | *« Le bail écrit la répartition »* + *« Garanties de plein droit : ce qu'on ne peut pas retirer »* | R26, R28 |
+| **P034** | `.../locaux-professionnels/bureaux/` | 840 | *« Vol en bureaux : ce que le contrat exige »* + *« Vétusté et indemnité : le plafond de la valeur »* | R27 (L121-1) |
+| **P035** | `.../locaux-professionnels/entrepot/` | 835 | *« Le stock : capital déclaré et sous-assurance »* (L121-1) + *« Protections exigées : le contrat conditionne la couverture »* | R27 |
+| **P036** | `.../locaux-professionnels/local-commercial/` | 868 | *« Le risque locatif : la présomption de l'article 1733 »* + *« Après le sinistre : les nouveaux délais d'indemnisation »* | R26, R27 (L121-18) |
+| **P037** | `.../locaux-professionnels/pno-professionnel/` | 874 | *« PNO ≠ multirisque : deux cibles »* + *« Locataire, copropriétaire, occupant : qui répond quoi »* | R26, R27 |
+| **P038** | `.../locaux-professionnels/usine-locaux-industriels/` | 819 | *« Déclarer l'activité exactement : L113-8 vs L113-9 »* + *« Cat nat & techno : ce qui entre, ce qui sort »* | R27, R28 |
+| **P039** | `/assurances/multirisque-pro/materiel-marchandises/` | 664 | *« Vol : la garantie tient à ses conditions »* + *« Valeur assurée et moment du sinistre »* | R27 (L121-1, L113-9) |
+| **P040** | `/assurances/multirisque-pro/perte-exploitation/` | 749 | *« La PE suit toujours un dommage matériel »* + *« Délais de l'indemnisation : ce que dit la loi »* | R28, R27 (L121-18) |
+
+### Gardes-fous lot 6
+- **Aucun montant de franchise/chiffre sans source primaire** : pas de « 1 140 € » ni seuil IRSI issus de sites secondaires — renvoyer aux conditions particulières et au code.
+- **L121-18** toujours cité avec sa réserve : loi 2026-403 du 26/05/2026, application après publication du décret d'application (contrats conclus/reconduits postérieurs).
+- **L113-8 vs L113-9** strictement distingués : intention → nullité + primes acquises ; bonne foi → maintien/surprime ou résiliation 10 j LR, ou réduction proportionnelle après sinistre.
+- **1733 CC** : présomption de responsabilité du locataire pour l'incendie, sauf preuve de cas fortuit, force majeure, vice de construction ou feu venu d'une maison voisine.
+- **F38603** : cat nat/techno de plein droit, arrêté interministériel requis, exclusions constructions annexes, > 500 logements pour la cat techno.
+- Ne pas dupliquer le L113-2 du lot 5 (renvoi bref) ; ne pas réécrire les clauses générales existantes ; Comparateur Pro jamais assureur ; distingué obligatoire (local locataire, véhicules) / contractuel (bail, protections) / facultatif (PE, bris de glace) ; H1 ≤ 65, title ≤ 75, meta ≤ 165, FAQ 7, ancres uniques.

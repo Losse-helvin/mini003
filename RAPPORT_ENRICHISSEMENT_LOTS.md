@@ -297,6 +297,8 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
 | 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #22) |
 | 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #23) |
+| 05 | 18/12/2026 (accord reçu) | 18/12/2026 | ✅ VALIDÉ (PR #25) |
+| 06 | 18/12/2026 (accord « Go lot 6 ») | 18/12/2026 | ✅ VALIDÉ (PR #26) |
 
 ## Refaire les lots 3 et 4 — plus de texte, plus de sources officielles (15 pages)
 
@@ -327,7 +329,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 **Garde-fous respectés** : aucun tarif/chiffre/obligation inventé — toutes les valeurs portent une source datée ; P019 garde ses 3 liens officiels et aucun montant ; P026 décrit les dispositifs du texte (pièces à réunir), sans stratégie « optimisée » ; Comparateur Pro jamais assureur.
 
-## Lot 5 — RC & cyber (P027–P031) : PLAN ACCORDÉ ET RÉALISÉ (18/12/2026)
+## Lot 5 — RC & cyber (P027–P031) : VALIDÉ LE 18/12/2026 (PR #25)
 
 **Périmètre** : 5 pages (P027 rc-pro hub, P028 rc-exploitation, P029 rc-dirigeants, P030 rc-medicale, P031 cyber), plan §G du `PLAN_ENRICHISSEMENT_EDITORIAL.md`, sources R19–R22.
 
@@ -352,3 +354,41 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 5/5 dans la cible 1 200–1 800 ; H1/title/meta/CTA/hrefs 0 régression ; **14 779 liens — 0 mort** ; FAQ dup 0 (variante « Quels éléments réunir avant de demander une étude cyber ? » sur P031) ; bigrammes : **0 répétition issue des nouvelles sections** (restants : crédits `rich-source` identiques préexistants dans HEAD + clauses générales héritées des lots antérieurs). Capture : section « Trois horloges » de P031.
 
 **Garde-fous** : délais uniquement avec référence textuelle (5 j ouvrés / 2 j / 15 j / 72 h ×2 / 2 ans) ; **aucun plafond RC médicale** (décret en vigueur = source) ; FAQ CNIL existante non recopiée ; Comparateur Pro jamais assureur (« service d'étude ») ; P032 multirisque-pro non touchée (lot 06).
+
+## Lot 6 — Multirisque professionnelle & locaux (P032–P040) : VALIDÉ LE 18/12/2026 (PR #26)
+
+**Périmètre** : 9 pages (P032 hub multirisque-pro, P033 hub locaux professionnels, P034 bureaux, P035 entrepôt, P036 local commercial, P037 usine, P038 PNO, P039 matériel/marchandises, P040 perte d'exploitation), plan §H du `PLAN_ENRICHISSEMENT_EDITORIAL.md`, sources R26–R28.
+
+**Mots : 7 377 → 12 889 (+75 %)** — 9/9 dans la cible 1 200–1 800, FAQ 6 → 7 partout :
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P032 multirisque-pro (hub) | 890 | **1 447** | 6 → **7** |
+| P033 locaux professionnels (hub) | 1 067 | **1 631** | 6 → **7** |
+| P034 bureaux | 807 | **1 399** | 6 → **7** |
+| P035 entrepôt | 804 | **1 447** | 6 → **7** |
+| P036 local commercial | 830 | **1 457** | 6 → **7** |
+| P037 usine / locaux industriels | 786 | **1 437** | 6 → **7** |
+| P038 PNO professionnel | 839 | **1 450** | 6 → **7** |
+| P039 matériel & marchandises | 635 | **1 226** | 6 → **7** |
+| P040 perte d'exploitation | 719 | **1 395** | 6 → **7** |
+
+**Sections ajoutées (2 par page, sourcées, nom + fiche/URL + date affichés)**
+- **P032** : « Locataire, propriétaire : qui doit assurer » (R26 F37365 : le locataire **doit** assurer le local — incendie, explosion, dégâts d'eau, cat nat ; vol/effraction en option ; propriétaire non tenu mais « fortement conseillé » ; BCT après 2 refus) + « Ce qu'une multirisque regroupe — et ne remplace pas ».
+- **P033** : « Le bail écrit la répartition » + « Garanties de plein droit : ce qu'on ne peut pas retirer » (R27 F38603 : inclusion automatique cat nat/techno « même en cas de disposition contraire », arrêté interministériel requis, exclusions constructions annexes).
+- **P034 bureaux** : « Vol en bureaux : ce que le contrat exige » + « Vétusté et indemnité : le plafond de la valeur » (R27 L121-1 : contrat d'indemnité, valeur au jour du sinistre, clause de quote-part ; L121-5 sous-assurance).
+- **P035 entrepôt** : « Le stock : capital déclaré et sous-assurance » (L121-1 : valeur au moment du sinistre, pic saisonnier) + « Protections exigées : le contrat conditionne la couverture ».
+- **P036 local commercial** : « Le risque locatif : la présomption de l'article 1733 » (1733 CC + ses 4 exceptions : cas fortuit, force majeure, vice de construction, feu du voisin) + « Après le sinistre : les délais d'indemnisation » (R28 L121-18).
+- **P037 usine** : « Déclarer l'activité exactement : L113-8 vs L113-9 » (nullité si fausse déclaration **intentionnelle** vs réduction proportionnelle si simple bonne foi, avec les deux régimes distincts) + « Cat nat & techno : ce qui entre, ce qui sort » (F38603 : > 500 logements inhabitables pour la techno, exclusions mines/nucléaire/annexes).
+- **P038 PNO** : « PNO ≠ multirisque : deux cibles » + « Locataire, copropriétaire, occupant : qui répond quoi » (9-1 loi 10/07/1965 : RC du copropriétaire).
+- **P039 matériel & marchandises** : « Vol : la garantie tient à ses conditions » + « Valeur assurée et moment du sinistre » (L121-1, valeur d'usage vs valeur à neuf, quote-part).
+- **P040 perte d'exploitation** : « La PE suit toujours un dommage matériel » + « Délais de l'indemnisation : ce que dit la loi » (R28 L121-18 : 6 mois avec expert sinon acompte motivé, 2 mois sans expert, 1 mois après accord ou 21 jours pour le versement, intérêts au taux légal ; L122-2 : > 3 mois intérêts, > 6 mois action possible).
+
+**Garde-fous §H tenus** : **aucun montant de franchise** cité (la piste « 10 % / 1 140 € » restait une source secondaire non confirmée — écartée) ; L121-18 toujours accompagné de la **réserve du décret d'application** (contrats conclus ou tacitement reconduits après publication) ; L113-8 (intention → nullité) strictement distingué de L113-9 (bonne foi → réduction proportionnelle) ; 1733 CC avec ses 4 exceptions ; F38603 avec arrêté, exclusions annexes et seuil des 500 logements ; pas de reprise du L113-2 du lot 5 (déclaration des circonstances nouvelles reformulée côté P037).
+
+**FAQ : 6 → 7 par page**, HTML + JSON-LD synchronisés (7/7), profondeur `details` = 1.
+
+**Contrôles** : 9/9 dans la cible ; H1/title/meta/CTA/hrefs — 0 régression ; **111 pages / 13 967 liens internes — 0 mort** ; FAQ doublons **0** ; bigrammes 12 mots hors nav/footer : **0 groupe hors garde-fous** (après réécriture des citations L121-1, L121-18, F38603, L113-9, des asides « garanties, limites, exclusions » en 4 variantes et de la réponse FAQ « remplacement à neuf »).
+
+**Deux anomalies détectées puis corrigées en cours de lot** : (1) une FAQ « Quels documents préparer ? » apparaissait à l'identique sur P038 et P040 → variabilisée en « Que réunir avant de demander une étude perte d'exploitation ? » (HTML + JSON-LD) ; (2) 11 groupes de bigrammes correspondaient à des citations légales recopiées verbatim d'une page à l'autre → reformulées sans perdre la référence textuelle, jusqu'à 0 groupe restant.
+
+**Capture** : section « Un local, plusieurs intérêts à distinguer » et FAQ 7 questions de P033 (rendu desktop 900 px, `details` ouverts — 7/7 visibles, CTA présent).

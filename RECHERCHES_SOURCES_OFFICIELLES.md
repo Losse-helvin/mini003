@@ -146,7 +146,7 @@ Date du jour : **17/12/2026**.
 | 03 | P012–P021 | ✅ FAIT (R10–R15 : Ameli CSS/IJ, Service-Public F739/F33754/F3053/F3152/F36526) — en attente d’accord |
 | 04 | P022–P026 *(corrigé : P027 = lot 05)* | ✅ FAIT (R16–R18 : Service-Public épargne salariale/participation/intéressement, impots.gouv cession dirigeant, BOFiP) — en attente d’accord |
 | 05 | P027–P031 *(corrigé : P032 = lot 06)* | ✅ FAIT (R19–R22 : Cybermalveillance, Légifrance L113-2, Service-Public R33756, Légifrance L1142-2) — en attente d’accord |
-| 06 | P033–P041 | Multirisque, locaux (bail commercial), flotte (Code des assurances assurance obligatoire véhicules) |
+| 06 | P032–P040 *(corrigé d’après le SUIVI : multirisque-pro, locaux professionnels, matériel/storages, perte d’exploitation)* | ✅ FAIT (R26–R28 : Service-Public F37365/F38603, Légifrance L113-8/9, L121-1, L121-18 loi 2026-403) — en attente d’accord |
 | 07 | P042–P045 | Décennale L241-1/L242-1, dommages-ouvrage, marchés privés |
 | 08 | P046–P050 | Activité professionnelle, INPI annuaire, véhicules pro |
 | 09 | P051–P055 | Besoins, résiliation (L113-2, L113-3), renouvellement, multi-établissements |
@@ -212,3 +212,23 @@ Date du jour : **17/12/2026**.
 - Chaque chiffre est **daté et attribué** ; aucun tarif, prime, délai ou économie inventé.
 - Benchmark (Allianz, Alan, Matmut, Independant.io) : analyse des sujets abordés uniquement, **jamais de copie de texte**.
 - Obligations légales ≠ pratiques commerciales ≠ options contractuelles : toujours distinguées.
+
+## Lot 6 — Multirisque pro & locaux (P032–P040) — recherches du 18/12/2026
+
+### R26. Assurances de la société — Service-Public Entreprendre (F37365, vérifiée le 07/07/2026)
+- La multirisque professionnelle est « un contrat adaptable qui permet de choisir l'étendue des garanties » ; toutes les assurances obligatoires d'une société peuvent y être réunies. Aucune loi n'impose une multirisque en tant que telle.
+- **Locataire** : doit assurer son local — généralement incendie, explosion, dégâts des eaux, catastrophe naturelle ; peut étendre à vol/effraction, matériels, aménagements, stocks. **Propriétaire** : pas d'obligation « même si c'est fortement conseillé ».
+- Activité réglementée → obligations propres (RCP, décennale…) que la multirisque ne remplace pas. BCT après refus pour certaines garanties (RC locataire/copropriétaire, cat nat).
+
+### R27. Code des assurances — Légifrance (consulté le 18/12/2026)
+- **L113-8** (LEGIARTI000006792058, en vigueur depuis le 08/01/1981) : nullité du contrat en cas de **réticence ou fausse déclaration intentionnelle** changeant l'objet du risque ou diminuant l'opinion de l'assureur — **même sans lien avec le sinistre** ; primes payées acquises + primes échues à titre de dommages-intérêts. Mauvaise foi doit être établie.
+- **L113-9** : mauvaise foi non établie → **pas de nullité** ; avant sinistre : maintien avec augmentation de prime acceptée ou résiliation **10 jours** après notification LR ; après sinistre : indemnité **réduite au prorata** du rapport prime payée / prime due.
+- **L121-1** : assurance de biens = contrat d'indemnité ; indemnité **ne peut dépasser la valeur de la chose au moment du sinistre** ; possible clause de franchise ou de quote-part restant à la charge de l'assuré.
+- **L121-18** (créé par la **loi n° 2026-403 du 26/05/2026, art. 30**, en vigueur le 28/05/2026) : délais d'indemnisation — avec expertise : proposition ou refus motivé dans les **6 mois** à compter de la déclaration (sinon proposition d'acompte motivée) ; sans expertise : **2 mois** ; après accord de l'assuré : **1 mois** pour missionner la réparation ou **21 jours** pour verser, intérêts au taux légal au-delà. *Application aux contrats conclus ou tacitement reconduits à compter de la publication du décret en Conseil d'État prévu au IV (décret attendu — à citer avec cette réserve).*
+- **L122-2** (incendie) : expertise non terminée dans les **3 mois** de la remise de l'état des pertes → intérêts par sommation ; **6 mois** → action judiciaire possible.
+
+### R28. Risques naturels et technologiques — Service-Public Entreprendre (F38603, vérifiée le 19/12/2024)
+- Les contrats garantissant l'incendie, les véhicules terrestres, les autres dommages aux biens (habitation) et les pertes d'exploitation (nat) **incluent de plein droit** les garanties cat nat/techno — « même s'ils mentionnent une disposition contraire ». Les **multirisques professionnelles couvrent les dommages liés aux catastrophes naturelles et technologiques**.
+- Condition : **arrêté interministériel** reconnaissant l'état de catastrophe naturelle/technologique. Cat techno indemnisables : accidents ICPE, transport de matières dangereuses, stockages souterrains — seuls ceux endommageant **plus de 500 logements** (rendus inhabitables) ouvrent droit.
+- Exclusions notables : constructions annexes (remises, garages, parkings, terrasses, murs de clôture, serres…), exploitation de mines, accidents nucléaires. Remboursement inclut études géotechniques et frais d'architecte liés à la remise en état.
+- Chaque contrat porte l'usage des biens et la surface de l'établissement. Refus → BCT.
