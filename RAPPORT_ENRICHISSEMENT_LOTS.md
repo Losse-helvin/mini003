@@ -300,6 +300,7 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 05 | 18/12/2026 (accord reçu) | 18/12/2026 | ✅ VALIDÉ (PR #25) |
 | 06 | 18/12/2026 (accord « Go lot 6 ») | 18/12/2026 | ✅ VALIDÉ (PR #26) |
 | 07 | 18/12/2026 (accord « Go ») | 18/12/2026 | ✅ VALIDÉ (PR #27) |
+| 08 | 18/12/2026 (accord « Go lot 8 ») | 18/12/2026 | ✅ VALIDÉ (PR #28) |
 
 ## Refaire les lots 3 et 4 — plus de texte, plus de sources officielles (15 pages)
 
@@ -424,7 +425,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 **Capture** : section « Les délais de l'assureur, texte en main » de P043 (six étapes numérotées, encadré source) et FAQ 7 questions de la même page (`details` ouverts, CTA présent).
 
-## Lot 8 — Véhicules professionnels & activité (P046–P050) : présenté le 18/12/2026
+## Lot 8 — Véhicules professionnels & activité (P046–P050) : VALIDÉ LE 18/12/2026 (PR #28)
 
 **Périmètre** : 5 pages (P046 véhicules-pro hub, P047 auto-utilitaire, P048 flotte automobile, P049 marchandises transportées, P050 activité professionnelle), plan §J, sources R33–R35.
 
