@@ -622,3 +622,35 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Sous-traitance** : évoquée comme un fait d'exploitation à déclarer, sans reproduire les développements du lot 06 sur la multirisque ni ceux du lot 08 sur les obligations légales de la loi de 1975.
 - Ne pas recopier la clause de marque ni les formulations des lots 07 et 10 sur L241-1, L113-8 et L114-1 ; variantes obligatoires.
 - H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
+
+---
+
+## P. Lot 14 — Plan éditorial : commerces, franchises et garages (P085–P090)
+
+**Périmètre : 6 pages** (5 661 mots, cible 1 200–1 800 par page). FAQ : 6 → 7 sur les six pages. Deux pages sont déjà proches du plafond (commerces 1 205, franchises 1 089) : l'apport doit y être court et dense plutôt que long. Le fil du lot est la **responsabilité de celui qui vend ou qui garde** : produits défectueux d'un côté, véhicule confié de l'autre.
+
+| Page | Path | Mots | Sections ajoutées | Sources |
+|---|---|---|---|---|
+| **P085** | `/metiers/commerces/` | 1 205 | *« Cinq risques propres à un commerce »* + *« Vendre, c'est aussi répondre du produit »* | R58, R57 |
+| **P086** | `.../commerces/boulangerie/` | 732 | *« Hygiène et chaîne du froid : ce que le four ne règle pas »* + *« Ce qu'un rappel de produit déclenche »* | R57, R58 |
+| **P087** | `.../commerces/commerce-alimentaire/` | 752 | *« Trois températures, un plan de maîtrise »* + *« Le vendeur face à un produit défectueux : les trois mois qui comptent »* | R57, R58 |
+| **P088** | `/metiers/commerce-de-gros/` | 882 | *« Détail, entreposage, transport : trois régimes »* + *« La responsabilité remonte la chaîne »* | R57, R58 |
+| **P089** | `/metiers/franchises/` | 1 089 | *« Le DIP : ce que la loi impose avant de signer »* + *« Ce que le DIP ne dit pas de votre assurance »* | R59 |
+| **P090** | `/metiers/garages-automobile/` | 1 001 | *« Véhicules confiés : la garde engage »* + *« Trois couvertures distinctes dans un garage »* | R60 |
+
+### Détail des apports
+- **P085 (hub commerces)** : un tableau des cinq risques propres au commerce — atteinte aux personnes dans le local, atteinte aux biens confiés ou voisins, produit vendu, perte d'exploitation après sinistre, cyber et données clients — avec, pour chacun, ce qui relève de la responsabilité et ce qui relève du choix de couverture ; puis la responsabilité du vendeur (1245-6 : désignation du fournisseur dans les trois mois ; 1245-14 : clauses limitatives réputées non écrites sauf entre professionnels).
+- **P086 (boulangerie)** : l'hygiène alimentaire comme obligation d'exploitation — règlement 852/2004, article 5 et procédures HACCP, arrêté du 21 décembre 2009 pour les températures ; puis ce qu'un rappel de produit déclenche : traçabilité, identification du fournisseur, délais de trois ans et dix ans du régime des produits défectueux, et la différence entre une erreur de fabrication et un défaut du produit reçu.
+- **P087 (commerce alimentaire)** : trois repères de température et un plan de maîtrise sanitaire — pourquoi la règle est une obligation de résultat sur les moyens documentés, et ce qu'un contrôle demande ; puis le vendeur face à un produit défectueux : les trois mois pour désigner son fournisseur, l'articulation entre prescription de trois ans et extinction de dix ans, et l'effet d'une clause limitative dans les conditions de vente.
+- **P088 (commerce de gros)** : ce que le régime distingue — commerce de détail, entreposage et transport (champ de l'arrêté du 21 décembre 2009), agrément spécifique pour certaines denrées d'origine animale (règlement 853/2004) — et pourquoi un grossiste n'est pas « un détaillant en plus grand » ; puis la remontée de responsabilité dans la chaîne : producteur, importateur, fournisseur professionnel, et le recours du vendeur qui a désigné son fournisseur.
+- **P089 (franchises)** : le document d'information précontractuelle — contenu de l'article R330-1, délai de vingt jours avant signature ou avant tout versement, sanction pénale du manquement, et portée réelle de la nullité (elle suppose un consentement vicié, sinon réparation d'une perte de chance) ; puis ce que le DIP ne dit pas : l'assurance du franchiseur n'est pas celle du franchisé, le contrat type du réseau n'impose pas un assureur, et un réseau multi-sites multiplie les lieux à déclarer.
+- **P090 (garages)** : la garde du véhicule confié — contrat d'entreprise et dépôt accessoire, obligation de conservation et de restitution en l'état (1915, 1927, 1932), force majeure limitée par la mise en demeure (1929), et la charge de la preuve qui pèse sur le professionnel en cas de détérioration ou de vol ; puis trois couvertures distinctes : véhicules confiés, responsabilité d'exploitation, véhicule de prêt — avec les documents à conserver (ordre de réparation, état des lieux photographique, clés).
+
+### Garde-fous lot 14
+- **Aucun montant ni taux inventé** : ni amende, ni indemnisation, ni franchise, ni plafond. Les températures ne sont citées qu'à titre d'exemples de règles opposables.
+- **Produits défectueux** : prescription de **trois ans** (1245-16) et extinction de **dix ans** (1245-15) toujours distinguées ; le vendeur n'est pas présenté comme responsable de plein droit, mais comme responsable subsidiaire qui se libère en désignant son fournisseur **dans les trois mois**.
+- **Hygiène** : présentée comme une obligation d'exploitation, jamais comme une condition d'assurance ; le règlement 853/2004 et son agrément ne sont pas étendus au commerce de détail au-delà de ce que le texte prévoit.
+- **Franchise** : délai de **vingt jours** cité tel quel ; aucune affirmation de nullité automatique ; le DIP n'est jamais présenté comme un document d'assurance.
+- **Garage** : la garde crée une responsabilité, elle ne crée pas une obligation d'assurance ; aucune jurisprudence citée par numéro d'arrêt ; le vol n'est pas présenté comme automatiquement couvert.
+- Ne pas recopier les développements du lot 06 sur la multirisque professionnelle, du lot 09 sur la résiliation, ni la clause de marque ; variantes obligatoires.
+- H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
