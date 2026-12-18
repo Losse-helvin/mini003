@@ -152,7 +152,7 @@ Date du jour : **17/12/2026**.
 | 09 | P051–P055 | ✅ VALIDÉ ET FUSIONNÉ (R36–R37 : Légifrance L113-12 loi 2026-403 art. 30, L113-15-1, L113-15-2 / R113-11, L212-1 L243-4 L252-1 R250-2 BCT loi 2026-403 art. 34) — PR #29, 18/12/2026 |
 | 10 | P056–P062 | ✅ FAIT (R38–R43 : Légifrance code du travail L4121-1/L4121-2/R4121-1/R4121-2/L4121-3-1/R4512-2, CGI 991 et 1001, code des assurances L521-1/L521-4/L521-5, L114-1/L114-2/L114-3/L121-12, L121-1 + code civil 1103/1231-1/1240/2224) — en attente d’accord |
 | 11 | P063–P071 | ✅ FAIT (R44–R48 : LCEN art. 1-1/1-2 (loi SREN 2024-449), RGPD art. 12/15-22/77, CNIL cookies (recommandation 2026), art. 47 loi 2005-102 + décret 2019-768 + RGAA, synthèse des voies de recours) — en attente d’accord |
-| 12 | P072–P076 | Réclamations (L113-2, L113-5), attestations, médiation (R2) |
+| 12 | P072–P076 | ✅ FAIT (R49–R52 : Légifrance L113-2 4° (délais de déclaration), L241-1/L243-2/A243-2 à A243-5 + arrêté du 5 janvier 2016 (attestations), synthèse des délais légaux, L112-2 réclamation et médiation) — en attente d’accord |
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
 
 ---
@@ -419,3 +419,47 @@ Date du jour : **17/12/2026**.
 | **Source** | Articles du code des assurances (L114-1, L212-1, R250-2), article 2224 du code civil, RGPD article 77, fiche INC sur la médiation de l'assurance (sources déjà vérifiées dans R2, R37, R42 et R45) |
 | **URL** | https://www.inc-conso.fr/content/assurance/vous-saisissez-le-mediateur-en-assurances-pour-resoudre-un-litige ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044607740 |
 | **Usage prévu** | P067 : section « Quatre voies, quatre délais » (tableau) + section « Ce qu'une réclamation doit contenir pour être utile ». Aucun délai propre au service n'est promis. |
+
+---
+
+## Lot 12 — P072–P076 (Assistance : sinistre, suivi, attestations, contact) — recherches du 18/12/2026
+
+### R49. Déclaration de sinistre — article L113-2, 4° du code des assurances (Légifrance, vérifié le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P072 `/assistance/`, P073 `/assistance/qui-contacter-sinistre/` |
+| **Information collectée** | Version en vigueur depuis le **1<sup>er</sup> avril 2018** (ordonnance n° 2017-1433 du 4 octobre 2017, art. 3). L'assuré est obligé « de donner avis à l'assureur, dès qu'il en a eu connaissance et au plus tard dans le délai fixé par le contrat, de tout sinistre de nature à entraîner la garantie de l'assureur. **Ce délai ne peut être inférieur à cinq jours ouvrés.** Ce délai minimal est ramené à **deux jours ouvrés en cas de vol** et à **vingt-quatre heures en cas de mortalité du bétail**. Les délais peuvent être **prolongés d'un commun accord** entre les parties. » Lorsqu'elle est prévue au contrat, la **déchéance pour déclaration tardive** « ne peut être opposée à l'assuré que si l'assureur établit que le retard dans la déclaration lui a causé un préjudice » ; elle ne peut l'être « dans tous les cas où le retard est dû à un cas fortuit ou de force majeure ». Le 3° du même article fixe à **quinze jours** la déclaration des circonstances nouvelles, par lettre recommandée ou envoi recommandé électronique. |
+| **Source** | Légifrance — code des assurances, article L113-2 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302 |
+| **Usage prévu** | P073 : section « Le délai de déclaration, et son point de départ » (cinq jours ouvrés, deux jours en vol, vingt-quatre heures en mortalité du bétail, point de départ à la connaissance, déchéance conditionnée à un préjudice prouvé, force majeure). P072 : tableau des moments où l'assistance est sollicitée. |
+
+### R50. Attestation d'assurance décennale — L243-2 et arrêté du 5 janvier 2016 (Légifrance, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P075 `/assistance/attestations-contrats/` |
+| **Information collectée** | **L241-1** : toute personne dont la responsabilité décennale peut être engagée doit être couverte et **justifier, à l'ouverture de tout chantier**, qu'elle a souscrit un contrat ; **tout candidat à un marché public** doit pouvoir le justifier. **L243-2** : la preuve prend la forme d'**attestations d'assurance jointes aux devis et factures** des professionnels assurés ; un arrêté fixe le modèle et les **mentions minimales**. **Arrêté du 5 janvier 2016** (codifié aux articles **A243-2 à A243-5**), applicable aux attestations émises après le 1<sup>er</sup> juillet 2016 : mention « Attestation d'assurance » et termes « Assurance de responsabilité décennale obligatoire » en position centrale ; **dénomination et adresse de l'assuré**, **numéro unique d'identification** (SIREN ou numéro de TVA), **nom et coordonnées complètes de l'assureur**, **numéro de contrat**, **période de validité**, **date d'établissement** ; puis, pour une attestation visant un ensemble d'opérations, le **périmètre** : activités ou missions, dates d'ouverture de chantier, **étendue géographique**, **coût des opérations**, le cas échéant montant du marché, **nature des techniques**, présence éventuelle d'un **contrat collectif de responsabilité décennale** et montant de la **franchise absolue** ; enfin la formule selon laquelle l'attestation ne peut engager l'assureur au-delà des clauses et conditions du contrat. L'attestation doit être signée par un assureur habilité ou une personne dûment mandatée. Pour une **vente dans les dix ans**, l'acte mentionne l'existence ou l'absence des assurances et l'attestation y est annexée (L243-2, dernier alinéa). |
+| **Source** | Légifrance — code des assurances, articles L241-1, L243-2 et A243-2 à A243-5 ; arrêté du 5 janvier 2016 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073984/LEGISCTA000006142820/ ; https://legifrance.gouv.fr/loda/article_lc/JORFARTI000031824674 |
+| **Usage prévu** | P075 : section « Ce que doit contenir une attestation d'assurance » (tableau des mentions) + section « Attestation périodique ou nominative : quand l'une ne suffit plus » (périmètre, plafonds de coût, techniques non courantes, marchés publics, vente dans les dix ans). **Aucun montant ni plafond d'assurance n'est cité** ; aucun modèle n'est reproduit. |
+
+### R51. Ce qui a un délai légal, et ce qui n'en a pas (synthèse sourcée, consultée le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P074 `/assistance/suivi-demande/`, P076 `/assistance/nous-contacter/` |
+| **Information collectée** | Une demande commerciale — devis, mise en relation, question sur une garantie — **n'a pas de délai de réponse fixé par la loi** : aucun texte n'impose à un site d'information de répondre dans un délai déterminé, et cette page ne promet donc aucune durée. En revanche, quatre situations sont encadrées : **demande d'exercice de droits sur des données personnelles** — réponse **dans un mois**, prolongeable de **deux mois** avec information motivée (RGPD, article 12.3) ; **réclamation auprès d'un assureur** — une réponse insatisfaisante ou un **silence de deux mois** ouvre la médiation, saisine **dans l'année** (charte de La Médiation de l'Assurance) ; **refus d'assurance sur un risque obligatoire** — saisine du **bureau central de tarification dans les quinze jours**, silence de quinze jours valant refus, décision dans les trois mois (L212-1, R250-2) ; **action en justice** — prescription de **deux ans** pour les actions dérivant du contrat (L114-1). |
+| **Source** | RGPD article 12 ; charte de La Médiation de l'Assurance et fiche INC ; code des assurances articles L212-1, R250-2 et L114-1 (sources déjà vérifiées dans R2, R37, R42 et R45) |
+| **URL** | https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3 ; https://www.inc-conso.fr/content/assurance/vous-saisissez-le-mediateur-en-assurances-pour-resoudre-un-litige |
+| **Usage prévu** | P074 : section « Ce qui a un délai légal, et ce qui n'en a pas » (tableau) + « Les cinq références à conserver ». P076 : section « À qui écrire selon le sujet » + « Une demande écrite qui obtient une réponse ». |
+
+### R52. Contact, réclamation et médiation — ce que les documents doivent indiquer (L112-2, consulté le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P076 `/assistance/nous-contacter/`, P072 `/assistance/` |
+| **Information collectée** | L'article **L112-2** impose que les documents remis avant la conclusion — et le contrat — indiquent la **loi applicable**, les **modalités de réclamation** et le **recours à la médiation**. Ces mentions sont donc opposables : elles désignent l'interlocuteur compétent et la procédure à suivre, et non un service commercial choisi librement. Pour les **données personnelles**, la demande s'adresse au **responsable de traitement** (RGPD, articles 12 et 15 à 22), avec la possibilité de saisir la **CNIL** (article 77). Pour le **site**, l'identification de l'éditeur et de l'hébergeur relève de l'**article 1-1 de la LCEN**. |
+| **Source** | Code des assurances article L112-2 ; RGPD articles 12 et 77 ; LCEN article 1-1 (sources vérifiées dans R1, R44 et R45) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036920387 ; https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000801164 |
+| **Usage prévu** | P076 : tableau des destinataires par sujet, et éléments d'une demande écrite efficace. Aucune adresse, aucun numéro et aucun délai propre au service ne sont inventés. |
