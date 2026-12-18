@@ -144,7 +144,7 @@ Date du jour : **17/12/2026**.
 |-----|-------|----------------------------|
 | 02 | P007–P011 | ✅ FAIT (R5–R9 : Service-Public F23667/F37365, INSEE, INPI, economie.gouv.fr) — en attente d'accord |
 | 03 | P012–P021 | ✅ FAIT (R10–R15 : Ameli CSS/IJ, Service-Public F739/F33754/F3053/F3152/F36526) — en attente d’accord |
-| 04 | P022–P027 | Épargne salariale (économie.gouv.fr), PER/Agirc-Arrco (service-public), rémunération dirigeant |
+| 04 | P022–P026 *(corrigé : P027 = lot 05)* | ✅ FAIT (R16–R18 : Service-Public épargne salariale/participation/intéressement, impots.gouv cession dirigeant, BOFiP) — en attente d’accord |
 | 05 | P028–P032 | Cybermalveillance.gouv.fr, RGPD/CNIL 72 h, sinistre déclaration (Code des assurances L113-2) |
 | 06 | P033–P041 | Multirisque, locaux (bail commercial), flotte (Code des assurances assurance obligatoire véhicules) |
 | 07 | P042–P045 | Décennale L241-1/L242-1, dommages-ouvrage, marchés privés |
@@ -156,6 +156,21 @@ Date du jour : **17/12/2026**.
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
 
 ---
+
+
+## Lot 4 — P022–P026 (Épargne & retraite)
+
+### R16. Épargne salariale — Service-Public Entreprendre
+- URLs : https://entreprendre.service-public.gouv.fr/actualites/A18150 (25/03/2025) ; .../vosdroits/F2141 participation (01/01/2026) ; .../vosdroits/F2140 intéressement (01/01/2026) ; .../vosdroits/F31532 forfait social (01/01/2026) ; .../actualites/A16971 (16/06/2024) — consultés 17/12/2026
+- Participation : obligatoire ≥ 50 salariés/5 ans ; formule RSP = [½(B − 5 % C)] × [S/V] ; plafond 36 045 € (2026) ; exonération IR si placement sous 15 jours ; indisponibilité 5 ans ou retraite. Intéressement : accord/DUE, 20 % masse salariale, 36 045 €, demande sous 15 jours, versement ≤ 5ᵉ mois. Prime de partage : 3 000/6 000 €, seuil 1 % CA (11–49 salariés, 01/01/2025). Forfait social : 20 % standard, 8/10/16 %, seuils 11/50/250 sur 5 ans.
+
+### R17. Retraite carrière pluri-régimes — Service-Public
+- URL : https://www.service-public.fr/particuliers/vosdroits/F35063 (vérifié 01/09/2023) + compte info-retraite — consultés 17/12/2026
+- Taux plein : durée d’assurance totale tous régimes confondus ; trimestres selon date de naissance ; relevé de carrière et simulations sur info-retraite ; professions libérales → CNAVPL.
+
+### R18. Cession et départ à la retraite du dirigeant — impots.gouv.fr / BOFiP
+- URLs : https://www.impots.gouv.fr/professionnel/questions/dirigeant-de-societe-je-cede-mes-parts-pour-partir-en-retraite-puis-je (26/10/2026) ; .../particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value (03/09/2026) ; https://bofip.impots.gouv.fr/bofip/6209-PGP.html (BOI-BIC-PVMV-40-20-20-30, 11/05/2022)
+- Abattement fixe 500 000 € (CGI 150-0 D ter) : conditions cumulatives (PME < 250 salariés et < 50 M€/43 M€, 5 ans activité, 5 ans direction, ≥ 25 % droits, titre ≥ 1 an, cessation fonctions 2 ans, form. 2074 DIR) ; prolongé au 31/12/2031 (LF 2025) ; 600 000 € cessions échelonnées 3 ans (≥ 01/01/2025) ; PS dus avant abattement. PFU 12,8 % + 18,6 % PS (≥ 01/01/2025, 17,2 % avant), sauf option barème. 151 septies A : exonération plus-values EI au départ retraite (5 ans, 2 ans, < 50 % cessionnaire). Exonération totale ≤ 500 000 €, partielle 500 k–1 M€.
 
 ## Règles de fiabilité appliquées
 

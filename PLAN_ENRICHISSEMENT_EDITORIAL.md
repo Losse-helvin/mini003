@@ -263,3 +263,55 @@ Chaque page : **+1 FAQ** (6 → 7) avec réponse sourcée, **JSON-LD synchronis�
 Cohérence éditoriale · fiabilité des sources (trace dans `RECHERCHES_SOURCES_OFFICIELLES.md`) ·
 absence de répétition inter-pages · titres · liens (test 0 mort) · rendu (curl 200 + vérification visuelle) ·
 CTA intacts · **aucun chiffre/délai/tarif inventé**.
+
+## F. Lot 4 — Plan éditorial : Épargne & retraite (P022–P026)
+
+**Statut : PLAN PRÉSENTÉ — en attente de validation.** (Aucune modification HTML avant accord.)
+
+**Périmètre : 5 pages** (4 150 mots, cible 1 200–1 800 mots/page → ~7 000 mots, +70 %).
+*Correction de périmètre : le tableau des recherches indiquait « P022–P027 », mais le `SUIVI` classe P027 `/assurances/rc-pro/` au **lot 05** — le SUIVI fait foi, le tableau est corrigé.*
+
+**P022** `/assurances/epargne-retraite/retraite-dirigeant/` — 772 mots, 6 FAQ.
+**P023** `/assurances/epargne-retraite/per-individuel/` — 842 mots, 6 FAQ.
+**P024** `/assurances/epargne-retraite/retraite-collective/` — 963 mots, 6 FAQ.
+**P025** `/assurances/epargne-retraite/epargne-salariale/` — 861 mots, 6 FAQ.
+**P026** `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` — 712 mots, 6 FAQ.
+
+### R16–R18 (nouvelles sources, consultées 17/12/2026)
+
+**R16 — Service-Public Entreprendre : épargne salariale** (A18150 du 25/03/2025 ; F2141 et F2140 au 01/01/2026 ; F31532 au 01/01/2026 ; A16971 du 16/06/2024) :
+- **Participation** : obligatoire dans les entreprises ayant employé ≥ 50 salariés sans interruption pendant les 5 dernières années ; formule légale `RSP = [½(B − 5 % C)] × [S/V]` ; **plafond individuel 36 045 € pour 2026** (75 % du PASS) ; exonération d’IR si placée dans un plan sous 15 jours ; indisponibilité 5 ans (PEE/PEI) ou jusqu’à la retraite (Perco) ; cas de déblocage anticipé.
+- **Intéressement** : facultatif (accord ou décision unilatérale) ; plafond global 20 % de la masse salariale ; **36 045 € par salarié en 2026** ; le salarié dispose de 15 jours pour demander un paiement immédiat ; versement au plus tard le dernier jour du 5ᵉ mois après clôture ; placement automatique dans le PEE en cas de silence.
+- **Prime de partage de la valeur** : jusqu’à **3 000 €/an** (6 000 € si accord d’intéressement/de participation en place) ; dérogation pour les < 50 salariés et salariés < 3 SMIC jusqu’au 31/12/2026 ; expérimentation 11–49 salariés (bénéfice net ≥ 1 % du CA sur 3 exercices) depuis le 01/01/2025.
+- **Forfait social** : taux standard **20 %**, taux réduits 8 % / 10 % / 16 % (16 % pour les versements alimentant un Perco) ; seuils 11 / 50 / 250 salariés appréciés sur 5 années consécutives ; exonération des contributions employeur finançant l’intéressement et la participation.
+
+**R17 — Service-Public : retraite et carrière pluri-régimes** (F35063, vérifié 01/09/2023 ; info-retraite) :
+- Pour le taux plein avant l’âge du taux plein automatique, c’est la **durée d’assurance totale, tous régimes confondus**, qui est prise en compte (salariés, indépendants, agents publics…).
+- **Relevé de carrière** et simulations disponibles sur le compte **info-retraite** (Mon compte retraite) ; nombre de trimestres exigé selon la date de naissance.
+- Les professions libérales relèvent de la **CNAVPL** (et caisses de régimes professionnels) — une carrière de dirigeant peut donc croiser Cnav, SSI et CNAVPL : l’estimation doit agréger les trois.
+
+**R18 — impots.gouv.fr / BOFiP : cession et départ à la retraite du dirigeant** (questions du 26/10/2026 et 03/09/2026 ; BOI-BIC-PVMV-40-20-20-30 du 11/05/2022) :
+- **Abattement fixe 500 000 €** (art. 150-0 D ter du CGI) sur le gain net d’une cession de titres de société IS au départ à la retraite du dirigeant, sous conditions cumulatives : PME européenne (< 250 salariés et < 50 M€ de CA ou < 43 M€ de bilan), 5 ans d’activité continue, **5 ans de fonctions de direction**, **≥ 25 % des droits**, titres détenus ≥ 1 an, **cessation des fonctions dans les 2 ans avant ou après la cession**, formulaire **2074 DIR**. Prolongé jusqu’au **31/12/2031** (loi de finances pour 2025) ; **600 000 €** pour les cessions échelonnées sur 3 ans (à compter du 01/01/2025). Prélèvements sociaux dus sur le gain avant abattement.
+- **PFU** : 12,8 % d’IR + 18,6 % de prélèvements sociaux pour les cessions depuis le 01/01/2025 (17,2 % avant), sauf option globale pour le barème progressif ; l’abattement fixe se cumule avec le PFU, pas avec l’abattement proportionnel.
+- **Art. 151 septies A** : exonération des plus-values professionnelles de cession d’une entreprise individuelle IR au départ à la retraite : 5 ans d’activité, cessation de fonctions + droits à la retraite dans les 2 ans, cédant < 50 % du cessionnaire.
+- **Exonération selon le prix** : totale jusqu’à 500 000 €, partielle de 500 000 € à 1 000 000 € (PME conformes).
+
+### Apports par page
+
+| Page | Sections ajoutées (cible 1 200–1 800 mots) | Source |
+|---|---|---|
+| **P022** retraite dirigeant | *« Lire sa carrière tous régimes confondus »* (R17 : taux plein = durée totale, Cnav/SSI/CNAVPL, relevé info-retraite) ; *« Céder au départ à la retraite : ce que le texte prévoit »* (R18 : abattement fixe, conditions, 2074 DIR — chiffres datés) | R17, R18 |
+| **P023** PER individuel | *« Transférer plutôt que cumuler »* (R15 : transfert épargne salariale → PER, assurance-vie → PER, sans perte des droits acquis selon les cas) ; *« Déduction : lire le plafond en vigueur, pas une valeur recopiée »* (R15, angle procédure — formulation distincte de P021) | R15 |
+| **P024** retraite collective | *« Trois régimes, trois obligations »* (Agirc-Arrco obligatoire salarié ; PEREC ; PER collectif facultatif) ; *« Alimenter le plan : participation, intéressement, abondement »* (R16 : exonérations, indisponibilité, forfait social 16 % Perco) | R16 |
+| **P025** épargne salariale | *« Participation : pour qui, comment, jusqu’à quel plafond »* (R16 : ≥ 50 salariés/5 ans, formule légale, 36 045 € en 2026, placement sous 15 jours) ; *« Intéressement et prime de partage de la valeur »* (R16 : accord/DUE, 20 % masse salariale, 15 jours, 3 000/6 000 €, seuil 1 % CA) ; *« Le forfait social en clair »* (F31532 : 20 %, 8/10/16 %, seuils 11/50/250 sur 5 ans) | R16 |
+| **P026** gestion patrimoine dirigeants | *« Céder pour partir : l’abattement fixe et ses conditions »* (R18 : 500 000 €/600 000 €, 5 ans direction, 25 %, 2 ans, prolongation 2031, prélèvements avant abattement) ; *« Cessation d’activité : les exonérations du texte »* (R18 : 151 septies A, seuils 500 k/1 M€, PFU 12,8 + 18,6 %) | R18 |
+
+Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
+
+### Gardes-fous lot 4
+
+- Tous les montants sont **datés et attribués** (36 045 € = 2026 ; 18,6 % = cessions ≥ 01/01/2025 ; 500 000 € = art. 150-0 D ter) ; **jamais de valeur sans sa date** ; pas de « plafond » présenté comme permanent.
+- **Pas de conseil patrimonial personnalisé** ni de simulation de rendement ; P026 décrit les **dispositifs du texte**, jamais une stratégie « optimisée ».
+- Aucun tarif, prime moyenne ou promesse de rendement sans source ; Comparateur Pro jamais assureur ; pas de délai d’alan.
+- Répétitions à éviter **avec P021/P019 (lot 3)** : sortie/déblocage du PER et lecture fiscale déjà traités — P023 s’axe sur le **transfert** et la **procédure de déduction**.
+- H1 ≤ 65 c. ; title ≤ 75 ; meta ≤ 165 ; FAQ ≤ 7 ; ancres uniques ; style/composants conservés ; lots 1–3 intacts.
