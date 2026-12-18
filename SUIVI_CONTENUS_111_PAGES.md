@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOT 1 VALIDÉ + APPROFONDI** (PR #19 + passe dense 17/12 : 5 580 → 8 549 mots, +53 %) — **LOT 2 : PLAN SOUMIS EN ATTENTE D'ACCORD** (5 recherches R5–R9, densité identique appliquée).
+Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense validée : 5 580 → 8 549 mots, +53 %) — **LOT 2 : PLAN SOUMIS EN ATTENTE D'ACCORD** (5 recherches R5–R9, densité identique appliquée).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|

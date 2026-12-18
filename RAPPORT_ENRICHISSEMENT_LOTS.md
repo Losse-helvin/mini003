@@ -4,7 +4,7 @@ Un rapport détaillé par lot, présenté après vérification complète, **avan
 
 ---
 
-## LOT 1 — P001–P006 : ACCUEIL, HUB ASSURANCES & CONTACT — ✅ VALIDÉ LE 17/12/2026 (PR #19, `f283f8e`)
+## LOT 1 — P001–P006 : ACCUEIL, HUB ASSURANCES & CONTACT — ✅ VALIDÉ LE 17/12/2026 (PR #19 + passe d'approfondissement validée le 17/12/2026)
 
 Plan : `PLAN_ENRICHISSEMENT_EDITORIAL.md` §B (accord utilisateur reçu le 17/12/2026).
 Réalisé le 17/12/2026 — 23 enrichissements + 2 questions FAQ de seuil (P005).
@@ -150,4 +150,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 
 | Lot | Plan présenté | Réalisation présentée | Validation utilisateur |
 |-----|---------------|----------------------|------------------------|
-| 01 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
+| 01 | 17/12/2026 (accord reçu) | 17/12/2026 + passe d'approfondissement 17/12/2026 | ✅ VALIDÉ (dont approfondissement +53 %) |
