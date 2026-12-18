@@ -529,7 +529,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 11 — Informations légales, confiance et transparence (P063–P071) : présenté le 18/12/2026
+## Lot 11 — Informations légales, confiance et transparence (P063–P071) : VALIDÉ LE 18/12/2026 (PR #31)
 
 **Périmètre** : 9 pages de la rubrique `informations/` (hub, qui sommes-nous, fonctionnement, partenaires et transparence, réclamations, mentions légales, confidentialité, cookies, accessibilité), plan §M, sources R44–R48.
 
