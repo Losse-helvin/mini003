@@ -299,6 +299,7 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #23) |
 | 05 | 18/12/2026 (accord reçu) | 18/12/2026 | ✅ VALIDÉ (PR #25) |
 | 06 | 18/12/2026 (accord « Go lot 6 ») | 18/12/2026 | ✅ VALIDÉ (PR #26) |
+| 07 | 18/12/2026 (accord « Go ») | 18/12/2026 | ✅ VALIDÉ (PR #27) |
 
 ## Refaire les lots 3 et 4 — plus de texte, plus de sources officielles (15 pages)
 
@@ -392,3 +393,33 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Deux anomalies détectées puis corrigées en cours de lot** : (1) une FAQ « Quels documents préparer ? » apparaissait à l'identique sur P038 et P040 → variabilisée en « Que réunir avant de demander une étude perte d'exploitation ? » (HTML + JSON-LD) ; (2) 11 groupes de bigrammes correspondaient à des citations légales recopiées verbatim d'une page à l'autre → reformulées sans perdre la référence textuelle, jusqu'à 0 groupe restant.
 
 **Capture** : section « Un local, plusieurs intérêts à distinguer » et FAQ 7 questions de P033 (rendu desktop 900 px, `details` ouverts — 7/7 visibles, CTA présent).
+
+## Lot 7 — Construction & protection juridique (P041–P045) : VALIDÉ LE 18/12/2026 (PR #27)
+
+**Périmètre** : 5 pages (P041 hub construction, P042 décennale, P043 dommages-ouvrage, P044 tous risques chantier, P045 protection juridique), plan §I du `PLAN_ENRICHISSEMENT_EDITORIAL.md`, sources R29–R32.
+
+**Mots : 4 101 → 7 177 (+75 %)** — 5/5 dans la cible 1 200–1 850, FAQ 6 → 7 partout :
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P041 construction (hub) | 990 | **1 621** | 6 → **7** |
+| P042 décennale | 756 | **1 375** | 6 → **7** |
+| P043 dommages-ouvrage | 773 | **1 393** | 6 → **7** |
+| P044 tous risques chantier | 763 | **1 339** | 6 → **7** |
+| P045 protection juridique | 819 | **1 449** | 6 → **7** |
+
+**Sections ajoutées (2 par page, sourcées, nom + fiche/URL + date affichés)**
+- **P041** : « Trois garanties, trois durées : le calendrier légal » (R29 F2958, vérifiée 25/09/2026 : parfait achèvement 1 an, bon fonctionnement 2 ans sur les équipements dissociables, décennale 10 ans ; point de départ = réception avec ou sans réserves ; mise en œuvre par LRAR ; cause étrangère exonératoire ; sous-traitants hors champ) + « Chaque obligation, son article » (tableau L241-1 / L242-1 / L243-1-1 / L243-2 / L243-3).
+- **P042** : « Le maintien de la garantie : une clause réputée acquise » (R30 L241-1 : clause de maintien nonobstant toute stipulation contraire ; la garantie s'attache aux travaux dont l'ouverture de chantier tombe dans la période de validité) + « Devis, factures, acte de transfert : où l'attestation doit figurer » (L243-2 : attestations jointes aux devis et factures, modèle fixé par arrêté, mention et annexion dans les actes de transfert de propriété ou de jouissance dans les 10 ans hors baux).
+- **P043** : « Les délais de l'assureur, texte en main » (R30 L242-1 : déclaration → 60 j → 90 j → 15 j ; supplément motivé de 135 j maximum soumis à l'accord exprès ; majoration au double du taux de l'intérêt légal) + « Préfinancement n'est pas quitus » (paiement hors recherche de responsabilité, recours ultérieurs, notification au constructeur et à l'assureur DO, prise d'effet après parfait achèvement avec ses deux exceptions de garantie anticipée).
+- **P044** : « Indemniser sans désigner un responsable » (R32 fiche Cerema/BDT n° 06 : indemnisation sans recherche préalable de responsabilité ; couverture du premier jour de chantier à la réception ; travaux dès l'ouverture, matériaux dès leur arrivée) + « Prolongation et exclusions : deux points à trancher avant de signer » (information de l'assureur en cas de dépassement ; exclusions intempéries/explosion ; coût étudié au cas par cas).
+- **P045** : « Le sinistre n'est pas l'accident : c'est le refus » (R31 L127-1, L127-2-1 : le sinistre est le refus opposé à une réclamation ; L127-2-2 sur les actes antérieurs à la déclaration ; L127-2 sur le contrat ou chapitre distinct avec prime identifiée) + « Libre choix de l'avocat : les quatre garanties du texte » (L127-3, L127-2-3, L127-5-1).
+
+**Garde-fous §I tenus** : **aucun tarif ni taux** (les fourchettes « 0,1 à 0,5 % du montant des travaux » relevées chez un courtier ont été écartées) ; **TRC jamais présentée comme obligatoire** (facultative, éventuellement exigée par le marché ou le financeur) ; **décennale ≠ dommages-ouvrage** sur les deux pages concernées ; délais DO cités dans l'ordre du texte avec la majoration légale ; **aucun délai de carence** inventé en protection juridique ; sanction L243-3 citée avec son exception pour le particulier construisant pour lui-même.
+
+**Correction factuelle au passage** : six mentions erronées « article L241-1 / L242-1 du **code de la construction** » (P042, P043) et deux mentions équivalentes sur le hub `assurances/index.html` désignaient en réalité le **code des assurances**. Libellés corrigés et lien Légifrance du hub remplacé par le titre IV du code des assurances.
+
+**FAQ : 6 → 7 par page**, HTML + JSON-LD synchronisés (7/7, vérification question par question), profondeur `details` = 1.
+
+**Contrôles** : 5/5 dans la cible ; H1/title/meta/CTA — 0 régression ; **111 pages / 13 967 liens internes — 0 mort** ; FAQ doublons **0** ; bigrammes 12 mots hors nav/footer : **0 groupe hors garde-fous** (après variation de deux notes génériques et d'un crédit de source partagé entre P041 et P043).
+
+**Capture** : section « Les délais de l'assureur, texte en main » de P043 (six étapes numérotées, encadré source) et FAQ 7 questions de la même page (`details` ouverts, CTA présent).

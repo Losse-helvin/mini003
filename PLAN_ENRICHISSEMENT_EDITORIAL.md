@@ -396,3 +396,31 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **1733 CC** : présomption de responsabilité du locataire pour l'incendie, sauf preuve de cas fortuit, force majeure, vice de construction ou feu venu d'une maison voisine.
 - **F38603** : cat nat/techno de plein droit, arrêté interministériel requis, exclusions constructions annexes, > 500 logements pour la cat techno.
 - Ne pas dupliquer le L113-2 du lot 5 (renvoi bref) ; ne pas réécrire les clauses générales existantes ; Comparateur Pro jamais assureur ; distingué obligatoire (local locataire, véhicules) / contractuel (bail, protections) / facultatif (PE, bris de glace) ; H1 ≤ 65, title ≤ 75, meta ≤ 165, FAQ 7, ancres uniques.
+
+## I. Lot 7 — Plan éditorial : Construction & protection juridique (P041–P045)
+
+**Périmètre : 5 pages** (4 101 mots, cible 1 200–1 800 → ~7 500 mots, +85 %). FAQ 6 → 7 par page (HTML + JSON-LD).
+
+| Page | Path | Mots | Sections ajoutées (2/page) | Source |
+|---|---|---|---|---|
+| **P041** | `/assurances/construction/` | 990 | *« Trois garanties, trois durées : le calendrier légal »* + *« Qui doit s'assurer, qui doit souscrire »* | R29, R30 |
+| **P042** | `.../construction/decennale/` | 756 | *« L'attestation : ce que le texte impose d'y lire »* + *« Activités déclarées et ouverture de chantier : les deux limites »* | R30 |
+| **P043** | `.../construction/dommages-ouvrage/` | 773 | *« Les délais de l'assureur, texte en main »* + *« Ce que la DO ne remplace pas »* | R30, R29 |
+| **P044** | `.../construction/tous-risques-chantier/` | 763 | *« Une assurance de choses, pas de responsabilité »* + *« TRC, DO, décennale : trois moments, trois contrats »* | R32, R30 |
+| **P045** | `/assurances/protection-juridique/` | 819 | *« Le sinistre n'est pas l'accident : c'est le refus »* + *« Libre choix de l'avocat : ce que la loi garantit »* | R31 |
+
+### Détail des apports
+- **P041** : les trois garanties légales et leur point de départ (réception, avec ou sans réserves), durées 1/2/10 ans, la RAR comme mode de mise en œuvre, la cause étrangère exonératoire, l'exclusion des sous-traitants du champ (F2958) ; puis le partage des obligations : L241-1 (chaque constructeur, à l'ouverture de tout chantier, clause de maintien), L242-1 (maître d'ouvrage, avant ouverture), L243-1-1 (ouvrages exclus et existants sauf incorporés), L243-2 (attestations jointes aux devis et factures, arrêté), L243-3 (sanction).
+- **P042** : contenu et portée de l'attestation (modèle d'arrêté, validité, activités, montants, identité), son annexion aux actes de transfert de propriété ou de jouissance dans les 10 ans (L243-2 al. 3) ; puis les deux limites opérationnelles : seules les activités déclarées sont couvertes et la garantie s'attache aux travaux dont l'ouverture de chantier tombe dans la période de validité du contrat (L241-1).
+- **P043** : déroulé des délais L242-1 — 60 jours pour le principe, 90 jours pour l'offre (provisionnelle possible), 15 jours pour le règlement après acceptation, prolongation motivée de 135 jours maximum subordonnée à l'accord exprès de l'assuré, majoration au double du taux de l'intérêt légal en cas de dépassement ou d'offre manifestement insuffisante ; prise d'effet après le délai de parfait achèvement, avec les deux cas de garantie anticipée. Puis ce que la DO ne fait pas : elle préfinance sans recherche de responsabilité, elle n'exonère pas le constructeur, les désordres doivent aussi être notifiés à l'assureur DO (F2958).
+- **P044** : la TRC comme assurance de dommages indemnitaire — réparation sans recherche préalable de responsabilité, couverture des travaux dès l'ouverture et des matériaux dès leur arrivée, période limitée au chantier jusqu'à la réception, obligation d'informer l'assureur en cas de prolongation, exclusions à vérifier (intempéries, explosion). Puis la ligne de partage avec la DO et la décennale.
+- **P045** : la définition légale du sinistre (le refus opposé à une réclamation), les consultations et actes antérieurs à la déclaration (pas de déchéance, mais pas de prise en charge sauf urgence), le contrat distinct ou chapitre distinct avec prime identifiée ; puis le libre choix de l'avocat (contrat qui le stipule, interdiction pour l'assureur de proposer un nom sans demande écrite, avocat obligatoire quand la partie adverse est défendue, honoraires fixés entre l'avocat et son client).
+
+### Gardes-fous lot 7
+- **Aucun tarif ni taux** : pas de prime, pas de pourcentage du montant des travaux, pas de franchise TRC — les fourchettes trouvées sur des sites de courtage sont secondaires et restent hors du site.
+- **TRC jamais présentée comme obligatoire** : facultative, éventuellement exigée par le marché ou le financeur — le texte ne l'impose pas.
+- **Décennale ≠ DO** : la première est l'assurance du constructeur (L241-1), la seconde celle du maître d'ouvrage (L242-1) — jamais interchangeables, jamais « l'assurance qui couvre pendant 10 ans » pour la DO.
+- **Délais DO** cités dans l'ordre du texte (60 / 90 / 15 j, supplément 135 j max) avec la mention de la majoration légale ; **pas de délai de carence** ni de délai d'instruction inventé pour la protection juridique.
+- **Sous-traitants** : exclus du champ de la garantie décennale (F2958) — formulation prudente, sans affirmer qu'ils n'ont aucune responsabilité.
+- **Sanction L243-3** citée avec son exception (personne physique construisant pour elle-même ou sa famille).
+- Ne pas dupliquer le L113-2 du lot 5 ni le L121-1 du lot 6 ; H1 ≤ 65, title ≤ 75, meta ≤ 165, FAQ 7, ancres uniques, variantes de formulation dès qu'un même texte légal est cité sur deux pages.

@@ -146,8 +146,8 @@ Date du jour : **17/12/2026**.
 | 03 | P012–P021 | ✅ FAIT (R10–R15 : Ameli CSS/IJ, Service-Public F739/F33754/F3053/F3152/F36526) — en attente d’accord |
 | 04 | P022–P026 *(corrigé : P027 = lot 05)* | ✅ FAIT (R16–R18 : Service-Public épargne salariale/participation/intéressement, impots.gouv cession dirigeant, BOFiP) — en attente d’accord |
 | 05 | P027–P031 *(corrigé : P032 = lot 06)* | ✅ FAIT (R19–R22 : Cybermalveillance, Légifrance L113-2, Service-Public R33756, Légifrance L1142-2) — en attente d’accord |
-| 06 | P032–P040 *(corrigé d’après le SUIVI : multirisque-pro, locaux professionnels, matériel/storages, perte d’exploitation)* | ✅ FAIT (R26–R28 : Service-Public F37365/F38603, Légifrance L113-8/9, L121-1, L121-18 loi 2026-403) — en attente d’accord |
-| 07 | P042–P045 | Décennale L241-1/L242-1, dommages-ouvrage, marchés privés |
+| 06 | P032–P040 *(corrigé d’après le SUIVI : multirisque-pro, locaux professionnels, matériel/storages, perte d’exploitation)* | ✅ VALIDÉ ET FUSIONNÉ (R26–R28 : Service-Public F37365/F38603, Légifrance L113-8/9, L121-1, L121-18 loi 2026-403) — PR #26, 18/12/2026 |
+| 07 | P041–P045 *(corrigé : P041 = hub construction, P045 = protection juridique)* | ✅ FAIT (R29–R32 : Service-Public F2958, Légifrance L241-1/L242-1/L243-1-1/L243-2/L243-3, L127-1 à L127-3, fiche Cerema/BDT n° 06 TRC) — en attente d’accord |
 | 08 | P046–P050 | Activité professionnelle, INPI annuaire, véhicules pro |
 | 09 | P051–P055 | Besoins, résiliation (L113-2, L113-3), renouvellement, multi-établissements |
 | 10 | P056–P062 | Conseils : guides, FAQ, glossaire — renvois aux sources déjà validées |
@@ -232,3 +232,35 @@ Date du jour : **17/12/2026**.
 - Condition : **arrêté interministériel** reconnaissant l'état de catastrophe naturelle/technologique. Cat techno indemnisables : accidents ICPE, transport de matières dangereuses, stockages souterrains — seuls ceux endommageant **plus de 500 logements** (rendus inhabitables) ouvrent droit.
 - Exclusions notables : constructions annexes (remises, garages, parkings, terrasses, murs de clôture, serres…), exploitation de mines, accidents nucléaires. Remboursement inclut études géotechniques et frais d'architecte liés à la remise en état.
 - Chaque contrat porte l'usage des biens et la surface de l'établissement. Refus → BCT.
+
+### R29. Garanties après réception — Service Public (fiche F2958, vérifiée le 25/09/2026 ; consultée le 18/12/2026)
+- Trois garanties légales, **point de départ = la réception** (acceptation avec ou sans réserves au procès-verbal) : **parfait achèvement 1 an** (tous désordres réservés ou notifiés dans l'année, hors usure normale), **bon fonctionnement 2 ans** (éléments d'équipement **dissociables** uniquement), **décennale 10 ans** (solidité compromise, éléments indissociables atteints, ouvrage inhabitable ou impropre à sa destination).
+- Mise en œuvre par **lettre recommandée avec accusé de réception**, délai fixé par le maître d'ouvrage ; à défaut, médiation puis tribunal judiciaire dans la période couverte.
+- **Cause d'exonération du constructeur** : preuve d'une cause étrangère — force majeure, fait d'un tiers ou faute du maître d'ouvrage.
+- **Les sous-traitants sont exclus du champ de la garantie décennale** (pas de lien contractuel direct avec le maître d'ouvrage).
+- En cas de désordres de nature décennale, les signaler **aussi à l'assureur dommages-ouvrage**, par LR avec mise en demeure.
+
+### R30. Code des assurances, titre IV « L'assurance des travaux de construction » — Légifrance (version en vigueur au 18/12/2026, consultée le 18/12/2026)
+- **L241-1** (en vigueur depuis le 08/08/2015, loi 2015-990 art. 95) : toute personne dont la responsabilité décennale peut être engagée **doit être couverte** ; à l'**ouverture de tout chantier** elle doit **justifier** du contrat ; candidat à un marché public idem ; le contrat est **réputé comporter une clause de maintien de la garantie** pour toute la durée de la responsabilité décennale, nonobstant toute stipulation contraire.
+- **L242-1** (en vigueur depuis le 30/07/2008) : le maître d'ouvrage (propriétaire, vendeur ou mandataire) **souscrit avant l'ouverture du chantier** une assurance payant la totalité des réparations « **en dehors de toute recherche des responsabilités** ». Exceptions d'assujettissement : personnes morales de droit public, contrats de partenariat, personnes morales dépassant les seuils de l'art. L111-6 pour un usage autre que l'habitation.
+- **Délais DO (L242-1)** : **60 jours** après réception de la déclaration pour notifier la décision sur le principe ; si acceptation, **offre d'indemnité dans 90 jours** (provisionnelle possible) ; **15 jours** pour le règlement après acceptation de l'offre. Dépassement ou offre **manifestement insuffisante** → l'assuré peut engager les dépenses après notification, indemnité **majorée de plein droit du double du taux de l'intérêt légal**. Difficultés exceptionnelles : délai supplémentaire **motivé, accepté expressément, 135 jours maximum**.
+- **Prise d'effet de la DO** : après expiration du délai de parfait achèvement (1792-6 C. civ.), **sauf** deux cas de garantie anticipée — résiliation du contrat de louage après mise en demeure infructueuse avant réception, ou inexécution de ses obligations par l'entrepreneur après réception.
+- **L243-1-1** : ouvrages **exclus** de l'obligation — maritimes, lacustres, fluviaux, infrastructures routières/portuaires/aéroportuaires/héliportuaires/ferroviaires, traitement de résidus urbains, déchets industriels, effluents ; seconde liste (voiries, ouvrages piétonniers, parkings, réseaux, canalisations, lignes et câbles, énergie, stockage de solides en vrac et de fluides, télécoms, ouvrages sportifs non couverts) **sauf si accessoires** à un ouvrage soumis. **Ouvrages existants** avant ouverture du chantier exclus, **sauf** ceux totalement incorporés à l'ouvrage neuf et techniquement indivisibles.
+- **L243-2** : justification par **attestations d'assurance jointes aux devis et factures** ; **un arrêté** du ministre de l'économie fixe le modèle et les mentions minimales ; en cas de **transfert de propriété ou de jouissance** dans les 10 ans (hors baux à loyer), mention de l'existence ou de l'absence d'assurance dans l'acte, attestation annexée.
+- **L243-3** : sanction pénale — **6 mois d'emprisonnement et 75 000 € d'amende**, ou l'une de ces deux peines ; **exception** pour la personne physique construisant pour elle-même ou sa famille.
+
+### R31. Protection juridique — Code des assurances, chapitre VII (Légifrance, consulté le 18/12/2026)
+- **L127-1** (en vigueur depuis le 01/07/1990, loi 89-1014) : opération consistant, contre prime, à **prendre en charge des frais de procédure** ou fournir des services en cas de **différend ou litige opposant l'assuré à un tiers**, pour défendre ou représenter en demande, ou obtenir **réparation à l'amiable**.
+- **L127-2** : **contrat distinct** ou **chapitre distinct** d'une police unique, avec **indication du contenu et de la prime** correspondante.
+- **L127-2-1** : le **sinistre** est « **le refus qui est opposé à une réclamation** dont l'assuré est l'auteur ou le destinataire ».
+- **L127-2-2** : les consultations et actes de procédure **antérieurs à la déclaration** ne peuvent fonder la **déchéance** (clause contraire réputée non écrite), mais **ne sont pas pris en charge** sauf **urgence** justifiée.
+- **L127-2-3** : l'assuré **doit être assisté ou représenté par un avocat** lorsque l'assureur ou lui-même apprend que la partie adverse est défendue dans les mêmes conditions.
+- **L127-3** : le contrat **stipule explicitement la liberté de choisir** l'avocat ou toute personne qualifiée ; liberté renforcée **en cas de conflit d'intérêts** ; aucune clause ne peut y porter atteinte dans les limites de la garantie ; **l'assureur ne peut proposer le nom d'un avocat sans demande écrite** de l'assuré.
+- **L127-5-1** : les **honoraires** sont déterminés entre l'avocat et son client, **sans accord possible avec l'assureur**.
+
+### R32. Tous risques chantier — fiche publique « Construire ou réhabiliter un bâtiment », fiche n° 06 (janvier 2017, mise à jour octobre 2022), Cerema / Banque des territoires
+- **Assurance facultative** : la TRC peut être mise en œuvre lors de la phase chantier ; aucun texte ne l'impose (elle est en pratique exigée par le marché ou le financeur).
+- **Qui** : maître d'ouvrage et constructeurs (maître d'œuvre, contrôleur technique, entreprises et sous-traitants) peuvent être assurés.
+- **Principe indemnitaire** : dès le sinistre, l'**indemnisation s'applique sans recherche préalable de responsabilité** ; l'assurance intervient **uniquement en cours de chantier**, du premier jour jusqu'à la **réception** de l'ouvrage.
+- **Prolongation** de la durée du chantier : le maître d'ouvrage **doit informer l'assureur** dès que possible.
+- **Étendue usuelle** : travaux à compter de l'ouverture du chantier, matériaux et équipements à compter de leur arrivée sur le chantier ; **exclusions à vérifier** (intempéries, explosion) ; coût à étudier au cas par cas.
