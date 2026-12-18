@@ -12,7 +12,7 @@ Lots de 5 à 10 pages, validation obligatoire entre chaque lot.
 | Lot | Pages | Thème | Pages | Statut plan |
 |-----|-------|-------|-------|-------------|
 | 01 | P001–P006 | Accueil, hub assurances & contact | 6 | **RÉALISÉ — EN ATTENTE DE VALIDATION** |
-| 02 | P007–P011 | Profils entreprises | 5 | **RÉALISÉ — EN ATTENTE DE VALIDATION** |
+| 02 | P007–P011 | Profils entreprises | 5 | **VALIDÉ** |
 | 03 | P012–P021 | Santé & protection sociale | 10 | à venir |
 | 04 | P022–P027 | Épargne & retraite | 6 | à venir |
 | 05 | P028–P032 | Cyber & sinistres | 5 | à venir |

@@ -138,7 +138,7 @@ Densité applicable désormais **à chaque lot** (y compris le lot 2).
 
 ---
 
-## LOT 2 — P007–P011 : PROFILS ENTREPRISES — RÉALISÉ, EN ATTENTE DE VALIDATION
+## LOT 2 — P007–P011 : PROFILS ENTREPRISES — ✅ VALIDÉ LE 17/12/2026 (PR #21)
 
 Plan : `PLAN_ENRICHISSEMENT_EDITORIAL.md` §C (accord utilisateur reçu le 17/12/2026).
 Réalisé le 17/12/2026 — 14 enrichissements + approfondissement de densité (cible 1 200–1 800 mots/page).
@@ -226,4 +226,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | Lot | Plan présenté | Réalisation présentée | Validation utilisateur |
 |-----|---------------|----------------------|------------------------|
 | 01 | 17/12/2026 (accord reçu) | 17/12/2026 + passe d'approfondissement 17/12/2026 | ✅ VALIDÉ (dont approfondissement +53 %) |
-| 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ⏳ EN ATTENTE |
+| 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
