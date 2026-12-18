@@ -1,0 +1,83 @@
+# RECHERCHES_SOURCES_OFFICIELLES — Mission enrichissement éditorial approfondi
+
+Journal de recherche documentaire. Chaque information importante utilisée dans les pages
+doit y être tracée : page concernée, information, source, URL, date de consultation, usage.
+
+Date du jour : **17/12/2026**.
+
+---
+
+## Lot 1 — P001–P006 (Accueil, hub assurances, contact)
+
+### R1. Information précontractuelle de l'assurance — Code des assurances L112-2
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P002 `/assurances/`, P004 `/contact/devis/` |
+| **Information collectée** | Avant la conclusion : (1) fiche d'information **obligatoire sur le prix et les garanties** ; (2) remise du projet de contrat ou notice décrivant **garanties, exclusions et obligations de l'assuré** ; (3) les documents indiquent la **loi applicable**, les **modalités de réclamation** et le **recours à la médiation** ; (4) pour les garanties de responsabilité, une **fiche décrivant le fonctionnement dans le temps** des garanties ; (5) **« La proposition d'assurance n'engage ni l'assuré, ni l'assureur ; seule la police ou la note de couverture constate leur engagement réciproque. »** |
+| **Source** | Légifrance — Code des assurances, article L112-2 (version en vigueur depuis le 01/10/2018, modifié par Ordonnance n°2018-361 du 16 mai 2018) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036920387 |
+| **Date de consultation** | 17/12/2026 |
+| **Usage prévu** | P004 : section « Ce que contient une proposition d'assurance » + encadré « la proposition ne vous engage pas ». P002 : section « Lire une proposition avec méthode » approfondie. |
+
+### R2. Médiation de l'Assurance — dispositif de règlement des litiges
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P003 `/contact/`, P006 `/contact/rappel/` |
+| **Information collectée** | Pour saisir le Médiateur de l'Assurance : (1) **réclamation écrite préalable** auprès de l'assureur/intermédiaire ; (2) réponse insatisfaisante **ou silence depuis plus de 2 mois** ; (3) saisine **au plus tard dans l'année** suivant la réclamation ; (4) procédure **gratuite et écrite** ; (5) recevabilité notifiée **sous 3 semaines**, proposition de solution **sous 90 jours** (prorogeable) ; (6) l'avis **ne lie pas les parties** — le droit de saisir les tribunaux est conservé ; (7) **prescription suspendue** pendant la médiation (art. 2238 Code civil — reliquat, plancher 6 mois) ; (8) adresse : La Médiation de l'Assurance, TSA 50110, 75441 Paris Cedex 09 ; certaines compagnies ont un **médiateur interne** à saisir d'abord (coordonnées dans les CG). |
+| **Source** | Institut national de la consommation (INC) — « Vous saisissez le médiateur en assurances » ; compléments : charte de La Médiation de l'Assurance (France Assureurs) |
+| **URL** | https://www.inc-conso.fr/content/assurance/vous-saisissez-le-mediateur-en-assurances-pour-resoudre-un-litige ; https://www.franceassureurs.fr/wp-content/uploads/2022/09/charte-mediation-assurance.pdf |
+| **Date de consultation** | 17/12/2026 (page INC vérifiée le 03/03/2025 selon son mention) |
+| **Usage prévu** | P006 : section complète « Vos voies de recours : la médiation » avant la FAQ. P003 : encadré réclamation → médiation. **Aucun délai de réponse propre au site n'est promis.** |
+
+### R3. Marché français de l'assurance de dommages aux biens des professionnels
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P001 `/` (accueil), P002 `/assurances/` |
+| **Information collectée** | France Assureurs : cotisations dommages biens des professionnels (hors agricoles) = **9,5 Md€ en 2025 (+2,2 % vs 2024)** ; répartition : **31 % risques industriels, 27 % multirisque artisans/commerçants/prestataires (MACPS), 43 % autres catégories** (collectivités locales, etc.) ; **rapport sinistres/primes = 47 % en 2025** (hors catastrophes naturelles), sinistralité **−12,9 % vs 2024** ; **172 sinistres ≥ 2 M€** en 2025 (1 037 M€ d'indemnités). |
+| **Source** | France Assureurs — « L'assurance de dommages aux biens des professionnels en 2025 » (publié 25/08/2026) |
+| **URL** | https://www.franceassureurs.fr/nos-chiffres-cles/assurance-de-dommages-et-responsabilite/assurance-dommages-biens-professionnels-2025/ |
+| **Date de consultation** | 17/12/2026 |
+| **Usage prévu** | P001 : section « Pourquoi comparer : le marché en bref » (chiffres sourcés et datés, présentés comme contexte, pas comme promesse). P002 : encadré de contexte. **Aucun tarif moyen fabriqué.** |
+
+### R4. Cadre des intermédiaires d'assurance — ORIAS / ACPR / Code des assurances
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P002 `/assurances/`, P003 `/contact/`, P006 `/contact/rappel/` |
+| **Information collectée** | (1) **L. 512-1** : les intermédiaires d'assurance **doivent être immatriculés** sur un registre unique **libre d'accès au public** (tenu par l'ORIAS) ; (2) catégories : courtier (COA), agent général (AGA), mandataire d'assurance (MA), mandataire d'intermédiaire (MIA) ; (3) **L. 512-6** : tout intermédiaire doit être couvert par une **assurance RC professionnelle** (sauf prise en charge par le mandant) — niveau minimum **A. 512-4 : 1 500 000 €/sinistre et 2 000 000 €/an** pour les intermédiaires ; (4) **L. 513-3** (depuis 01/04/2022) : adhésion obligatoire à une **association professionnelle agréée par l'ACPR** pour courtiers et mandataires, offrant un service de médiation ; (5) le **numéro d'immatriculation doit figurer sur les documents commerciaux et précontractuels** ; (6) vérification possible gratuitement sur orias.fr. |
+| **Source** | ACPR (Banque de France) — « Intermédiaires d'assurance » ; ORIAS (FAQ immatriculation) ; Code des assurances L.512-1, L.512-6, L.513-3, A.512-4 |
+| **URL** | https://acpr.banque-france.fr/fr/professionnels/lacpr-vous-accompagne/intermediaires/intermediaires-dassurance ; https://www.orias.fr/ |
+| **Date de consultation** | 17/12/2026 |
+| **Usage prévu** | P002 : section « Vérifier l'intermédiaire qui vous accompagne » (conseil neutre : vérifier l'immatriculation ORIAS — **sans affirmer le statut propre de Comparateur Pro**). P006 : encadré médiation (le courtier relève de la médiation). |
+
+---
+
+## À venir (recherches par lot)
+
+| Lot | Pages | Thèmes de recherche prévus |
+|-----|-------|----------------------------|
+| 02 | P007–P011 | Création entreprise (INPI, guichet-entreprises), micro-entrepreneur (URSSAF), TPE/PME — obligations au démarrage |
+| 03 | P012–P021 | URSSAF indépendants, Ameli IJ/maternité, complémentaire santé obligatoire employeur (F33754), loi Madelin (BOFiP/Légifrance), prévoyance collective (BOSS) |
+| 04 | P022–P027 | Épargne salariale (économie.gouv.fr), PER/Agirc-Arrco (service-public), rémunération dirigeant |
+| 05 | P028–P032 | Cybermalveillance.gouv.fr, RGPD/CNIL 72 h, sinistre déclaration (Code des assurances L113-2) |
+| 06 | P033–P041 | Multirisque, locaux (bail commercial), flotte (Code des assurances assurance obligatoire véhicules) |
+| 07 | P042–P045 | Décennale L241-1/L242-1, dommages-ouvrage, marchés privés |
+| 08 | P046–P050 | Activité professionnelle, INPI annuaire, véhicules pro |
+| 09 | P051–P055 | Besoins, résiliation (L113-2, L113-3), renouvellement, multi-établissements |
+| 10 | P056–P062 | Conseils : guides, FAQ, glossaire — renvois aux sources déjà validées |
+| 11 | P063–P071 | Mentions légales (LCEN), confidentialité (RGPD), cookies (CNIL), accessibilité (RGAA/Déclaration) |
+| 12 | P072–P076 | Réclamations (L113-2, L113-5), attestations, médiation (R2) |
+| 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
+
+---
+
+## Règles de fiabilité appliquées
+
+- Sources **primaires** priorisées (Légifrance, ACPR, ORIAS, service-public, organismes publics).
+- En cas de divergence : le texte officiel applicable et sa date d'entrée en vigueur priment.
+- Chaque chiffre est **daté et attribué** ; aucun tarif, prime, délai ou économie inventé.
+- Benchmark (Allianz, Alan, Matmut, Independant.io) : analyse des sujets abordés uniquement, **jamais de copie de texte**.
+- Obligations légales ≠ pratiques commerciales ≠ options contractuelles : toujours distinguées.

@@ -1,0 +1,136 @@
+# RAPPORT_ENRICHISSEMENT_LOTS — Mission enrichissement éditorial approfondi
+
+Un rapport détaillé par lot, présenté après vérification complète, **avant** de passer au lot suivant.
+
+---
+
+## LOT 1 — P001–P006 : ACCUEIL, HUB ASSURANCES & CONTACT — RÉALISÉ, EN ATTENTE DE VALIDATION
+
+Plan : `PLAN_ENRICHISSEMENT_EDITORIAL.md` §B (accord utilisateur reçu le 17/12/2026).
+Réalisé le 17/12/2026 — 23 enrichissements + 2 questions FAQ de seuil (P005).
+
+---
+
+### P001 — `/` (index.html)
+
+| Rubrique | Détail |
+|---|---|
+| **Contenu initial** | 396 mots, sections home-* (univers, besoins, incidents, orientation, FAQ), service-note |
+| **Infos importantes ajoutées** | Contexte marché sourcé : 9,5 Md€ de cotisations dommages biens pro **2025** (+2,2 %), répartition 31 % industrie / 27 % MACPS / 43 % autres, S/P 47 %, 172 sinistres ≥ 2 M€ ; rappel de l'obligation de la fiche d'information prix/garanties (L112-2) |
+| **Informations nouvelles** | Panorama chiffré daté et attribué (France Assureurs 2025) ; contenu de l'information précontractuelle obligatoire ;3 réflexes de comparaison (obligatoire vs facultatif, garanties égales, vérification ORIAS) |
+| **Sources** | France Assureurs (publié 25/08/2026, consulté 17/12/2026) ; Légifrance L112-2 (consulté 17/12/2026) — liens dans un encadré `editorial-source` |
+| **Sections ajoutées/approfondies** | **+1 section** « Pourquoi comparer son assurance professionnelle aujourd'hui » (`home-editorial`, H2 id `marche-heading`) placée **après** « Que cherchez-vous à protéger ? » et **avant** « Les incidents… » ; encadré « Trois réflexes avant de souscrire » (`editorial-validation-note`) **dans** `home-orientation`, avant les3 étapes |
+| **Titres** | H2 FAQ reformulé : « Les questions posées avant de souscrire » → **« Les questions à poser avant de choisir votre assurance professionnelle »** (64 c.) ; H1/title/meta inchangés (53/64/157 c.) |
+| **Tableaux** | Aucun ajout (le site n'en comporte pas sur cette page) |
+| **FAQ** | 6 → 6 : 1 remplacée (« renoncer à s'assurer » → **« Puis-je comparer deux propositions d'assurance ? »** avec L112-2) ; JSON-LD FAQPage synchronisé |
+| **CTA** | 3 inchangés (libellés uniques), dont « Évaluer mes besoins en assurance » après la nouvelle section contexte |
+| **Contrôles** | H1 ≤65 ✓ · title ≤75 ✓ · meta ≤165 ✓ · FAQ ≥6 ✓ · 0 lien mort ✓ · HTTP 200 ✓ · rendu vérifié (captures) ✓ |
+
+### P002 — `/assurances/`
+
+| Rubrique | Détail |
+|---|---|
+| **Contenu initial** | ~1 000 mots, rich-sections 1–6 (copy, list, table, links, criteria, faq) |
+| **Infos importantes ajoutées** | Contenu complet de l'information précontractuelle (L112-2) ; grille obligatoire / contractuel / facultatif ; régime des intermédiaires (ORIAS, L512-1, L512-6, A.512-4, L513-3) |
+| **Informations nouvelles** | Fiche prix/garanties obligatoire, notice garanties+exclusions+obligations, loi applicable/réclamation/médiation, fiche « fonctionnement dans le temps » pour la responsabilité, principe « la proposition n'engage pas » ; distinction3 logiques de couverture avec exemples (bail, marché, client) ; registre public ORIAS, minima RC pro intermédiaires **1,5 M€/sinistre et 2 M€/an**, association agréée ACPR depuis 01/04/2022 |
+| **Sources** | Légifrance L112-2 ; ACPR (intermédiaires d'assurance) ; ORIAS — liens dans les sections + FAQ, trace dans `RECHERCHES_SOURCES_OFFICIELLES.md` |
+| **Sections ajoutées/approfondies** | **Section 5 (criteria) approfondie** : rich-lead L112-2 +3 puces ajoutées (exclusions/obligations, fiche responsabilité, conservation des documents) + rich-note « la proposition n'engage pas » ; **+1 section** « Obligatoire, contractuel ou facultatif : trois logiques distinctes » (`--list`, `--2b`) **entre** la liste des besoins et le tableau ; **+1 section** « Vérifier l'intermédiaire qui vous accompagne » (`--copy`, `--5b`) **avant la FAQ** |
+| **Titres** | Aucun H1/title/meta modifié (53/56/141 c.) — H2 nouveaux informatifs |
+| **Tableaux** | Inchangés (tableau famille/prère réglementaire conservé tel quel) |
+| **FAQ** | 5 → **7** : + « Que dois-je recevoir avant de signer un contrat ? » ; + « Comment vérifier qu'un courtier ou un mandataire est régulier ? » — JSON-LD synchronisé |
+| **CTA** | 3 inchangés |
+| **Contrôles** | H1/title/meta ✓ · FAQ ≥6 ✓ · 0 lien mort ✓ · 200 ✓ · rendu vérifié ✓ |
+
+### P003 — `/contact/`
+
+| Rubrique | Détail |
+|---|---|
+| **Contenu initial** | 444 mots, rich-sections 1–5 |
+| **Infos importantes ajoutées** | Les4 éléments à rassembler avant toute demande ; parcours officiel réclamation écrite → médiation |
+| **Informations nouvelles** | Référence de dossier, dates utiles, nature du problème, documents disponibles ; cadre médiation : réponse insatisfaisante ou **2 mois de silence**, saisine **dans l'année**, gratuit, recevabilité sous 3 semaines, solution sous 90 jours, avis non contraignant, médiateur interne possible |
+| **Sources** | INC — « Vous saisissez le médiateur en assurances » (consulté 17/12/2026) |
+| **Sections ajoutées/approfondies** | **+1 section** « Préparer votre demande : les quatre informations qui évitent un aller-retour » (`--list`, `--3b`) **après** les étapes d'envoi, **avant** « Choisir un parcours » ; **+1 section** « Une question sur un contrat : votre réclamation écrite d'abord » (`--copy`, `--4b`) **juste avant la FAQ** |
+| **Titres** | H1/title/meta inchangés (42/60/152 c.) |
+| **Tableaux** | Aucun |
+| **FAQ** | 5 → **6** : + « Et si ma demande concerne un litige avec mon assureur ? » — JSON-LD synchronisé |
+| **CTA** | 3 inchangés |
+| **Contrôles** | ✓ (H1, title, meta, FAQ ≥6, liens, 200, rendu) |
+
+### P004 — `/contact/devis/`
+
+| Rubrique | Détail |
+|---|---|
+| **Contenu initial** | 513 mots, rich-sections 1–4 + directory + service-note |
+| **Infos importantes ajoutées** | Droit à l'information précontractuelle (L112-2) ; principe « la proposition ne vous engage pas » ; grille de comparaison en5 critères |
+| **Informations nouvelles** | Fiche prix/garanties, notice garanties/exclusions/obligations, loi applicable/réclamation/médiation, fiche fonctionnement dans le temps de la responsabilité ; citation du principe L112-2 (proposition n'engage ni l'assuré ni l'assureur, seule la police/note de couverture) ; critères : périmètre, exclusions, franchises, plafonds, délais/carence ; facteurs de variance tarifaire (activité, CA, effectif, biens, localisation, sinistralité, garanties) **sans aucun tarif** |
+| **Sources** | Légifrance L112-2 (consulté 17/12/2026) — lien dans la section et source officielle |
+| **Sections ajoutées/approfondies** | **+1 section** « Ce que vous avez le droit de recevoir avant de signer » (`--copy`, `--2b`) **après** « Avant de poursuivre », **avant** « Que préparer… », avec encadré `editorial-validation-note` « La proposition ne vous engage pas » ; **+1 section** « Comparer deux propositions en cinq critères » (`--criteria`, `--3b`) **avant la FAQ** |
+| **Titres** | H1/title/meta inchangés (45/64/157 c.) |
+| **Tableaux** | Aucun (liste numérotée des5 critères) |
+| **FAQ** | 5 → **6** : + « Pourquoi les prix varient-ils d'un dossier à l'autre ? » — JSON-LD synchronisé |
+| **CTA** | 3 inchangés |
+| **Contrôles** | ✓ (idem) |
+
+### P005 — `/contact/diagnostic-assurances/`
+
+| Rubrique | Détail |
+|---|---|
+| **Contenu initial** | 519 mots, rich-sections 1–4 + directory + service-note |
+| **Infos importantes ajoutées** | Les3 axes du diagnostic (obligations, écart contrat/réelle, biens & responsabilités) ;3 questions typées avec leur « pourquoi » ; conditions de refaire un diagnostic |
+| **Informations nouvelles** | Renvois Service-Public F23667 + guide obligations ; risque des activités non déclarées (non-couverture) ; baux/marchés exigeant une attestation ; dimensionnement perte d'exploitation/prévoyance ; le diagnostic n'engage à rien |
+| **Sources** | Service-Public Entreprendre (F23667, consulté 17/12/2026) — lien dans la nouvelle section |
+| **Sections ajoutées/approfondies** | **+1 section** « Ce que le diagnostic examine » (`--criteria`, `--1b`) **après** l'ouverture, **avant** « Les étapes de préparation » ; **dl enrichi** de3 `dt/dd` (activités secondaires, contrats exigés par des tiers, ce que vous risquez de perdre) avec mention *Pourquoi* |
+| **Titres** | H1/title/meta inchangés (51/69/163 c.) |
+| **Tableaux** | Aucun |
+| **FAQ** | 4 → **6** : + « Le diagnostic m'engage-t-il à souscrire ? » ; + « Puis-je refaire un diagnostic après un changement d'activité ? » (seuil ≥6 respecté) — JSON-LD synchronisé |
+| **CTA** | 3 inchangés |
+| **Contrôles** | ✓ (idem) |
+
+### P006 — `/contact/rappel/`
+
+| Rubrique | Détail |
+|---|---|
+| **Contenu initial** | 456 mots, rich-sections 1–4 + directory + service-note |
+| **Infos importantes ajoutées** | Déroulé complet après demande de rappel (sans promesse de délai) ; section médiation exhaustive |
+| **Informations nouvelles** | Orientation par sujet, éléments à préparer, liberté de suite, mention explicite « aucun délai n'est promis » ; médiation : réclamation écrite préalable, réponse insatisfaisante ou **2 mois de silence**, saisine **dans l'année**, **gratuite et écrite**, recevabilité sous **3 semaines**, solution sous **90 jours** (prorogeable), avis **non contraignant** (droit au juge conservé), prescription suspendue (**art. 2238 CC**, plancher 6 mois), adresse **TSA 50110, 75441 Paris Cedex 09**, médiateur interne possible (CG) |
+| **Sources** | INC (médiateur assurances) + charte La Médiation de l'Assurance (consultées 17/12/2026) |
+| **Sections ajoutées/approfondies** | **+1 section** « Après votre demande de rappel : comment se déroule l'échange » (`--steps`, `--3b`) **après** « Préparer votre demande », **avant la FAQ**, avec note « aucun délai promis » ; **+1 section** « Vos voies de recours si un désaccord persiste : la médiation » (`--copy`, `--3c`, ancre `id="mediation"`) **entre les deux** |
+| **Titres** | H1/title/meta inchangés (56/70/144 c.) |
+| **Tableaux** | Aucun |
+| **FAQ** | 5 → **6** : + « Puis-je saisir la médiation sans avocat ? » (lien `#mediation`) — JSON-LD synchronisé |
+| **CTA** | 3 inchangés |
+| **Contrôles** | ✓ (idem) |
+
+---
+
+### Synthèse des contrôles lot 1
+
+| Contrôle | Résultat |
+|---|---|
+| Pages traitées | **6/6** (24 enrichissements au total) |
+| H1 (≤65 c.) | 42–56 ✓ (inchangés) |
+| Titles (≤75 c.) | 56–70 ✓ (inchangés) |
+| Metas (≤165 c.) | 141–163 ✓ (inchangées) |
+| FAQ | 6/6/7/6/6/6 ≥6 ✓ — toutes les FAQPage JSON-LD synchronisées et JSON valides |
+| CTA | 3/page, libellés uniques, aucun ajout d'assureur fictif ✓ |
+| Liens | **14 542 liens testés sur 111 pages : 0 mort** ✓ |
+| Rendu | 6× HTTP 200 + audit visuel (20 captures) : sections, encadrés, tableaux, sources, FAQ conformes ✓ |
+| Chiffres/délais/tarifs | Aucun inventé ; tous sourcés et datés (France Assureurs 2025, L112-2, INC, ACPR/ORIAS) ✓ |
+| Interdits | Comparateur Pro jamais présenté comme assureur ✓ ; aucun délai de rappel promis ✓ ; aucun texte copié du benchmark ✓ |
+| Répétitions inter-pages | Contenu différencié par page (marché → P001, lecture offre → P002, contact → P003, devis → P004, diagnostic → P005, recours → P006) ✓ |
+
+---
+
+## LOT 2 — P007–P011 : PROFILS ENTREPRISES — NON COMMENCÉ
+_(recherches prévues : INPI, guichet-entreprises, URSSAF micro-entrepreneur, obligations TPE/PME)_
+
+## LOTS 3 À 18 — NON COMMENCÉS
+_(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
+
+---
+
+## Journal des validations
+
+| Lot | Plan présenté | Réalisation présentée | Validation utilisateur |
+|-----|---------------|----------------------|------------------------|
+| 01 | 17/12/2026 (accord reçu) | 17/12/2026 | ⏳ EN ATTENTE |
