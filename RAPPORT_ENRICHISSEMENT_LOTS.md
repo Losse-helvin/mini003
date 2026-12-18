@@ -299,6 +299,7 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 | 04 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #23) |
 | 05 | 18/12/2026 (accord reçu) | 18/12/2026 | ✅ VALIDÉ (PR #25) |
 | 06 | 18/12/2026 (accord « Go lot 6 ») | 18/12/2026 | ✅ VALIDÉ (PR #26) |
+| 07 | 18/12/2026 (accord « Go ») | 18/12/2026 | ✅ VALIDÉ (PR #27) |
 
 ## Refaire les lots 3 et 4 — plus de texte, plus de sources officielles (15 pages)
 
@@ -393,7 +394,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 **Capture** : section « Un local, plusieurs intérêts à distinguer » et FAQ 7 questions de P033 (rendu desktop 900 px, `details` ouverts — 7/7 visibles, CTA présent).
 
-## Lot 7 — Construction & protection juridique (P041–P045) : présenté le 18/12/2026
+## Lot 7 — Construction & protection juridique (P041–P045) : VALIDÉ LE 18/12/2026 (PR #27)
 
 **Périmètre** : 5 pages (P041 hub construction, P042 décennale, P043 dommages-ouvrage, P044 tous risques chantier, P045 protection juridique), plan §I du `PLAN_ENRICHISSEMENT_EDITORIAL.md`, sources R29–R32.
 
