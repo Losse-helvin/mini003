@@ -656,3 +656,42 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 8/8 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 13** en double.
 
 **Capture** : section « Les trois garanties légales et leur point de départ commun » de P080 (tableau et encadré source), rendue correctement.
+
+---
+
+## Lot 14 — Commerces, franchises et garages (P085–P090) : présenté le 18/12/2026
+
+**Périmètre** : 6 pages (hub commerces, boulangerie, commerce alimentaire, commerce de gros, franchises, garages automobiles), plan §P, sources R57–R60.
+
+**Mots : 5 503 → 9 357 (+70 %)**, 6/6 dans la cible (1 288 à 1 790 mots).
+
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P085 `/metiers/commerces/` | 1 176 | **1 790** | 6 → 7 |
+| P086 boulangerie | 714 | **1 374** | 6 → 7 |
+| P087 commerce alimentaire | 733 | **1 288** | 6 → 7 |
+| P088 commerce de gros | 853 | **1 522** | 6 → 7 |
+| P089 franchises | 1 053 | **1 750** | 6 → 7 |
+| P090 garages automobiles | 974 | **1 633** | 6 → 7 |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P085** : « Cinq risques propres à un commerce » (tableau atteinte aux personnes / biens / produit vendu / perte d'exploitation / données) + « Vendre, c'est aussi répondre du produit » (1245-5 producteurs, 1245-6 désignation du fournisseur en trois mois, 1245-14 clauses réputées non écrites, 1245-15 et 1245-16).
+- **P086** : « Hygiène et chaîne du froid : ce que le four ne règle pas » (852/2004 annexe II, articles 5 et 6 ; arrêté du 21 décembre 2009, −18 °C, +63 °C, refroidissement en deux heures) + « Ce qu'un rappel de produit déclenche » (lot, fournisseur, clients destinataires, preuves, délais).
+- **P087** : « Trois températures, un plan de maîtrise » (tableau des repères et de leur base) + « Le vendeur face à un produit défectueux : les trois mois qui comptent ».
+- **P088** : « Détail, entreposage, transport : trois régimes » (champ de l'arrêté, 852/2004, agrément 853/2004 hors détail sauf mention contraire) + « La responsabilité remonte la chaîne » (1245-3, 1245-5, 1245-6, délais).
+- **P089** : « Le DIP : ce que la loi impose avant de signer » (L330-3, R330-1, vingt jours, R330-2, portée réelle de la nullité) + « Ce que le DIP ne dit pas de votre assurance » (assurance du franchiseur ≠ celle du franchisé, multi-sites, investissements à assurer).
+- **P090** : « Véhicules confiés : la garde engage » (1915, 1927, 1928, 1929, 1932, charge de la preuve) + « Trois couvertures distinctes dans un garage » (véhicules confiés, responsabilité d'exploitation, véhicule de prêt ; ordre de réparation et état des lieux).
+
+**Garde-fous §P tenus**
+- **Aucun montant, taux, amende ni indemnisation chiffrée** ; les températures ne sont citées qu'à titre d'exemples de règles opposables.
+- **Produits défectueux** : prescription de trois ans (1245-16) et extinction de dix ans (1245-15) toujours distinguées ; le vendeur est présenté comme responsable **subsidiaire**, libéré par la désignation de son fournisseur **dans les trois mois**.
+- **Hygiène** : obligation d'exploitation, jamais condition d'assurance ; l'agrément du règlement 853/2004 n'est pas étendu au détail au-delà du texte.
+- **Franchise** : délai de vingt jours cité tel quel ; **aucune nullité automatique** affirmée ; le DIP n'est jamais présenté comme un document d'assurance, et aucun assureur du réseau n'est supposé.
+- **Garage** : la garde crée une responsabilité, pas une obligation d'assurance ; le vol n'est pas présenté comme automatiquement couvert ; aucune jurisprudence citée par numéro d'arrêt.
+- Aucune reprise des développements des lots 06 et 09 ; aucune clause de marque recopiée.
+
+**FAQ** : 6 → 7 sur les six pages, HTML et JSON-LD vérifiés ; `details` = 7 partout.
+
+**Contrôles** : 6/6 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 14** en double.
+
+**Capture** : section « Cinq risques propres à un commerce » de P085 (tableau et encadré sources), rendue correctement.
