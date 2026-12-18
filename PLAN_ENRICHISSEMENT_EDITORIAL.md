@@ -187,7 +187,7 @@ Sources consultées (détail dans `RECHERCHES_SOURCES_OFFICIELLES.md`, section R
 
 ## D. Lot 3 — Plan éditorial : Santé & protection sociale (P012–P021)
 
-**Statut : PLAN PRÉSENTÉ — en attente de validation.** (Lots 1 et 2 accordés et fusionnés. Lot 3 = plan ci-dessous, aucune modification avant accord.)
+**Statut : PLAN ACCORDÉ, RÉALISÉ LE 17/12/2026 — en attente de validation utilisateur.** (Lots 1 et 2 accordés et fusionnés. Lot 3 = plan ci-dessous, aucune modification avant accord.)
 
 **Périmètre : 10 pages** (7 255 mots au total, cible 1 200–1 800 mots/page → ~13 000–15 000 mots, +80 %). Plus gros lot de la mission (10 = maximum autorisé).
 
