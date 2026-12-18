@@ -145,7 +145,7 @@ Date du jour : **17/12/2026**.
 | 02 | P007–P011 | ✅ FAIT (R5–R9 : Service-Public F23667/F37365, INSEE, INPI, economie.gouv.fr) — en attente d'accord |
 | 03 | P012–P021 | ✅ FAIT (R10–R15 : Ameli CSS/IJ, Service-Public F739/F33754/F3053/F3152/F36526) — en attente d’accord |
 | 04 | P022–P026 *(corrigé : P027 = lot 05)* | ✅ FAIT (R16–R18 : Service-Public épargne salariale/participation/intéressement, impots.gouv cession dirigeant, BOFiP) — en attente d’accord |
-| 05 | P028–P032 | Cybermalveillance.gouv.fr, RGPD/CNIL 72 h, sinistre déclaration (Code des assurances L113-2) |
+| 05 | P027–P031 *(corrigé : P032 = lot 06)* | ✅ FAIT (R19–R22 : Cybermalveillance, Légifrance L113-2, Service-Public R33756, Légifrance L1142-2) — en attente d’accord |
 | 06 | P033–P041 | Multirisque, locaux (bail commercial), flotte (Code des assurances assurance obligatoire véhicules) |
 | 07 | P042–P045 | Décennale L241-1/L242-1, dommages-ouvrage, marchés privés |
 | 08 | P046–P050 | Activité professionnelle, INPI annuaire, véhicules pro |
@@ -171,6 +171,24 @@ Date du jour : **17/12/2026**.
 ### R18. Cession et départ à la retraite du dirigeant — impots.gouv.fr / BOFiP
 - URLs : https://www.impots.gouv.fr/professionnel/questions/dirigeant-de-societe-je-cede-mes-parts-pour-partir-en-retraite-puis-je (26/10/2026) ; .../particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value (03/09/2026) ; https://bofip.impots.gouv.fr/bofip/6209-PGP.html (BOI-BIC-PVMV-40-20-20-30, 11/05/2022)
 - Abattement fixe 500 000 € (CGI 150-0 D ter) : conditions cumulatives (PME < 250 salariés et < 50 M€/43 M€, 5 ans activité, 5 ans direction, ≥ 25 % droits, titre ≥ 1 an, cessation fonctions 2 ans, form. 2074 DIR) ; prolongé au 31/12/2031 (LF 2025) ; 600 000 € cessions échelonnées 3 ans (≥ 01/01/2025) ; PS dus avant abattement. PFU 12,8 % + 18,6 % PS (≥ 01/01/2025, 17,2 % avant), sauf option barème. 151 septies A : exonération plus-values EI au départ retraite (5 ans, 2 ans, < 50 % cessionnaire). Exonération totale ≤ 500 000 €, partielle 500 k–1 M€.
+
+
+## Lot 5 — P027–P031 (RC & cyber)
+
+### R19. Conduite à tenir après cyberattaque — Cybermalveillance.gouv.fr
+- URLs : https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciels-ransomwares (23/11/2026) ; .../fiches-reflexes/piratage-de-compte (05/11/2026) — consultés 17/12/2026
+- Ne pas payer la rançon ; 17cyber.gouv.fr ; registre des événements ; preuves avant réinstallation ; plainte ; **plainte sous 72 h = condition d’indemnisation des assurances cyber (loi 2023-22 du 24/01/2023, art. 5)** ; **CNIL sous 72 h (art. 33 RGPD)** si données perso, information des personnes si risque élevé (art. 34) ; 3018 / Info Escroqueries.
+
+### R20. Obligations de l’assuré et déclaration de sinistre — Légifrance L113-2
+- URL : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302 (version en vigueur depuis 01/04/2018) — consulté 17/12/2026
+- Avis du sinistre dès connaissance, délai contractuel ≥ **5 jours ouvrés** (2 jours vol) ; circonstances nouvelles : LR sous **15 jours** ; déchéance tardive seulement si clause + caractères très apparents + **préjudice prouvé** par l’assureur + pas de cas fortuit/force majeure ; L114-1 : prescription **2 ans** (L114-2 interruption = R2 lot 1).
+
+### R21. Déclarer le sinistre à son assureur — Service-Public
+- URL : https://service-public.fr/particuliers/vosdroits/R33756 (consulté 17/12/2026) : écrit, descriptif précis, photographies, factures, coordonnées du tiers ; modèle de lettre.
+
+### R22. Obligation d’assurance des professionnels de santé — Légifrance L1142-2 CSP
+- URL : https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006185260 (consulté 17/12/2026)
+- L1142-2 : obligation d’assurance RC/administrative pour libéraux, établissements, organismes de soins, produits de santé (dommages aux tiers, atteintes à la personne) ; plafonds possibles avec minima fixés par décret (aucun montant cité) ; base réclamation L251-2 code des assurances : 1er assureur au moment de la réclamation, garantie subséquente ≥ 5 ans, « fait connu » = dommage + fait engageant responsabilité ; sanctions disciplinaires (L1142-25).
 
 ## Règles de fiabilité appliquées
 

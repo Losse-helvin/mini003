@@ -16,7 +16,7 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P043 | `/assurances/construction/dommages-ouvrage/` | Assurances professionnelles | 07 | 773 | 14 | 6 | 07 | EN ATTENTE |
 | P041 | `/assurances/construction/` | Assurances professionnelles | 07 | 990 | 14 | 6 | 07 | EN ATTENTE |
 | P044 | `/assurances/construction/tous-risques-chantier/` | Assurances professionnelles | 07 | 763 | 14 | 6 | 07 | EN ATTENTE |
-| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | 859 | 14 | 6 | 05 | EN ATTENTE |
+| P031 | `/assurances/cyber/` | Responsabilité civile & cyber | 05 | 859 | 14 | 6 | 05 | PRÉSENTÉ |
 | P025 | `/assurances/epargne-retraite/epargne-salariale/` | Épargne & retraite | 04 | 861 | 16 | 6 | 04 | VALIDÉ |
 | P026 | `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Épargne & retraite | 04 | 712 | 14 | 6 | 04 | VALIDÉ |
 | P021 | `/assurances/epargne-retraite/` | Épargne & retraite | 04 | 544 | 11 | 6 | 04 | VALIDÉ |
@@ -35,10 +35,10 @@ Statut global : **LOT 1 VALIDÉ + APPROFONDI CONFIRMÉ** (PR #19 + passe dense v
 | P040 | `/assurances/multirisque-pro/perte-exploitation/` | Assurances professionnelles | 06 | 719 | 13 | 6 | 06 | EN ATTENTE |
 | P045 | `/assurances/protection-juridique/` | Assurances professionnelles | 07 | 819 | 14 | 6 | 07 | EN ATTENTE |
 | P020 | `/assurances/protection-sociale/` | Santé & protection sociale | 03 | 496 | 10 | 6 | 03 | VALIDÉ |
-| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | 1001 | 13 | 6 | 05 | EN ATTENTE |
-| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | 761 | 13 | 6 | 05 | EN ATTENTE |
-| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | 826 | 12 | 6 | 05 | EN ATTENTE |
-| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | 794 | 13 | 6 | 05 | EN ATTENTE |
+| P027 | `/assurances/rc-pro/` | Responsabilité civile & cyber | 05 | 1001 | 13 | 6 | 05 | PRÉSENTÉ |
+| P029 | `/assurances/rc-pro/rc-dirigeants/` | Responsabilité civile & cyber | 05 | 761 | 13 | 6 | 05 | PRÉSENTÉ |
+| P028 | `/assurances/rc-pro/rc-exploitation/` | Responsabilité civile & cyber | 05 | 826 | 12 | 6 | 05 | PRÉSENTÉ |
+| P030 | `/assurances/rc-pro/rc-medicale/` | Responsabilité civile & cyber | 05 | 794 | 13 | 6 | 05 | PRÉSENTÉ |
 | P012 | `/assurances/sante-prevoyance/` | Santé & protection sociale | 03 | 808 | 14 | 6 | 03 | VALIDÉ |
 | P019 | `/assurances/sante-prevoyance/loi-madelin/` | Santé & protection sociale | 03 | 958 | 14 | 6 | 03 | VALIDÉ |
 | P017 | `/assurances/sante-prevoyance/mutuelle-collective/` | Santé & protection sociale | 03 | 698 | 14 | 6 | 03 | VALIDÉ |
