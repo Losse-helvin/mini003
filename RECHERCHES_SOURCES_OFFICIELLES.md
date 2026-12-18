@@ -153,6 +153,7 @@ Date du jour : **17/12/2026**.
 | 10 | P056–P062 | ✅ FAIT (R38–R43 : Légifrance code du travail L4121-1/L4121-2/R4121-1/R4121-2/L4121-3-1/R4512-2, CGI 991 et 1001, code des assurances L521-1/L521-4/L521-5, L114-1/L114-2/L114-3/L121-12, L121-1 + code civil 1103/1231-1/1240/2224) — en attente d’accord |
 | 11 | P063–P071 | ✅ FAIT (R44–R48 : LCEN art. 1-1/1-2 (loi SREN 2024-449), RGPD art. 12/15-22/77, CNIL cookies (recommandation 2026), art. 47 loi 2005-102 + décret 2019-768 + RGAA, synthèse des voies de recours) — en attente d’accord |
 | 12 | P072–P076 | ✅ VALIDÉ ET FUSIONNÉ (R49–R52 : Légifrance L113-2 4° (délais de déclaration), L241-1/L243-2/A243-2 à A243-5 + arrêté du 5 janvier 2016 (attestations), synthèse des délais légaux, L112-2 réclamation et médiation) — PR #32 |
+| 13 | P077–P084 | ✅ FAIT (R53–R56 : A243-1 activité déclarée et nomenclatures, CSP R1311-1 à R1311-5 + arrêtés des 23/12/2008 et 5/03/2024 (tatouage, maquillage permanent, perçage), code civil 1792-2/1792-3/1792-6 (trois garanties de construction), loi 46-1173 art. 3 contrôle effectif et qualification) — en attente d’accord |
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
 
 ---
@@ -463,3 +464,43 @@ Date du jour : **17/12/2026**.
 | **Source** | Code des assurances article L112-2 ; RGPD articles 12 et 77 ; LCEN article 1-1 (sources vérifiées dans R1, R44 et R45) |
 | **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036920387 ; https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000801164 |
 | **Usage prévu** | P076 : tableau des destinataires par sujet, et éléments d'une demande écrite efficace. Aucune adresse, aucun numéro et aucun délai propre au service ne sont inventés. |
+
+### R53. Activité déclarée et garantie décennale — A243-1 et L241-1 (Légifrance, vérifié le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P077 `/metiers/`, P078 `/metiers/artisanat/`, P080 `/metiers/btp/`, P081 à P084 (plombier, électricien, maçon, peintre) |
+| **Information collectée** | L'article **A243-1** impose à tout contrat souscrit au titre du titre IV du livre II du code des assurances de comporter les **clauses types** figurant aux annexes I (responsabilité) et II (dommages) ; aucune autre clause ne peut altérer leur contenu ou leur portée, sauf garantie plus large. Ces clauses types encadrent les exclusions admissibles. Deux conséquences pratiques, constantes : **la garantie porte sur les activités effectivement déclarées**, et non sur « le bâtiment » en général — un désordre relevant d'une activité absente des conditions particulières ne relève pas du contrat ; et **les contrats raisonnent par activité technique**, selon les nomenclatures professionnelles (activités de gros œuvre, couverture-zinguerie, étanchéité, plomberie, etc.), et non par code APE ni par intitulé de métier. La **technique courante** renvoie à un référentiel reconnu (norme, DTU, règles professionnelles) ; une technique non courante suppose un accord préalable de l'assureur. Le contrat de **construction de maison individuelle** est regardé comme une activité autonome devant être déclarée comme telle. |
+| **Source** | Légifrance — code des assurances, article A243-1 et annexes (consultation du 18/12/2026) ; doctrine constante de la troisième chambre civile sur la limitation de garantie au secteur d'activité déclaré |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006736468 |
+| **Usage prévu** | P077, P078 et P080 : expliquer que l'assureur raisonne par activité technique et non par métier. P081 à P084 : la liste des activités déclarées comme pièce à vérifier avant chaque chantier. **Aucune clause type n'est reproduite** ; aucun plafond ni montant n'est cité ; la jurisprudence n'est évoquée que par son principe, sans numéro d'arrêt inventé. |
+
+### R54. Tatouage, maquillage permanent et perçage — CSP R1311-1 à R1311-5 et arrêtés (Légifrance, vérifié le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P079 `/metiers/artisanat/coiffure-esthetique/` |
+| **Information collectée** | Les techniques de **tatouage par effraction cutanée**, de **maquillage permanent** et de **perçage corporel** relèvent des articles **R1311-1 à R1311-5** du code de la santé publique : **déclaration d'activité** auprès du **directeur général de l'agence régionale de santé** compétent, préalablement au démarrage, et déclaration de **cessation** auprès de la même autorité (R1311-2) ; **conditions d'hygiène et de salubrité** et **formation obligatoire** (R1311-3) ; modalités fixées par l'**arrêté du 23 décembre 2008** (déclaration préalable au préfet, mention des techniques mises en œuvre, production de l'attestation de formation, cessation déclarée au moins quinze jours avant, exercice ponctuel limité à cinq jours ouvrés par an sur un lieu). L'**arrêté du 5 mars 2024** modifié a transformé l'attestation d'hygiène en **certification délivrée par l'ARS, valable cinq ans**, après une formation d'au moins **21 heures** dont 7 heures de pratique, avec réactualisation périodique. Point de vigilance : le dossier de déclaration **ne comporte aucune attestation d'assurance**, et les tatoueurs ne figurent pas parmi les professionnels visés par l'obligation d'assurance de l'article **L1142-2** du code de la santé publique. |
+| **Source** | Légifrance — code de la santé publique, articles R1311-1 à R1311-5 ; arrêté du 23 décembre 2008 ; arrêté du 5 mars 2024 modifié (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022049719 ; https://www.legifrance.gouv.fr/loda/id/LEGITEXT000020091778 |
+| **Usage prévu** | P079 : section sur les techniques qui ne relèvent pas de la coiffure et imposent une déclaration ARS ; puis sur ce qu'une assurance RC professionnelle couvre dans ce cadre. **Aucune obligation d'assurance n'est inventée** : la page dit explicitement que la déclaration ARS n'exige pas d'attestation d'assurance et que la couverture relève du choix du professionnel (sauf obligation propre à une autre activité). |
+
+### R55. Les trois garanties légales de la construction — code civil 1792-2, 1792-3 et 1792-6 (Légifrance, vérifié le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P080 `/metiers/btp/`, P081 plombier, P082 électricien, P083 maçon, P084 peintre |
+| **Information collectée** | **Article 1792-6** : la **réception** est l'acte par lequel le maître de l'ouvrage accepte l'ouvrage, avec ou sans réserves ; la **garantie de parfait achèvement** est due **pendant un an à compter de la réception** et s'étend à la réparation de **tous les désordres signalés** — réserves au procès-verbal ou notification écrite pour ceux révélés ensuite ; à défaut d'accord sur les délais ou d'exécution, les travaux peuvent, après mise en demeure infructueuse, être exécutés **aux frais et risques de l'entrepreneur** ; la garantie ne couvre pas l'usure normale ni l'usage. **Article 1792-3** : les **autres éléments d'équipement** de l'ouvrage font l'objet d'une **garantie de bon fonctionnement d'une durée minimale de deux ans** à compter de la réception (éléments dissociables). **Article 1792-2** : la présomption de responsabilité s'étend aux dommages affectant la **solidité des éléments d'équipement** faisant **indissociablement corps** avec les ouvrages de viabilité, fondation, ossature, clos ou couvert. Le tout s'articule avec la **garantie décennale** de l'article 1792 et l'obligation d'assurance de l'article L241-1. |
+| **Source** | Légifrance — code civil, articles 1792-2, 1792-3 et 1792-6 (version en vigueur au 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443552 ; https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443548 |
+| **Usage prévu** | P080 : tableau des trois délais et de leur point de départ commun (la réception). P082 électricien : intérêt de la garantie biennale pour les équipements dissociables. P083 maçon : éléments indissociables et solidité. P084 peintre : désordres signalés dans l'année. **Aucune confusion entre parfait achèvement, biennale et décennale**, et aucun délai inventé. |
+
+### R56. Qualification professionnelle et accès au métier — loi du 23 mai 1946, article 3 (Légifrance, vérifié le 18/12/2026)
+
+| Champ | Détail |
+|---|---|
+| **Page(s)** | P077 `/metiers/`, P078 `/metiers/artisanat/`, P079 `/metiers/artisanat/coiffure-esthetique/` |
+| **Information collectée** | L'**article 3 de la loi n° 46-1173 du 23 mai 1946** dispose que « **toute entreprise de coiffure et chacun de ses établissements sont placés sous le contrôle effectif et permanent d'une personne professionnellement qualifiée** » et que l'**activité de coiffure au domicile des particuliers** doit être exercée par une personne qualifiée. Un décret en Conseil d'État fixe les diplômes et titres qui justifient cette qualification (brevet professionnel ou brevet de maîtrise de la coiffure, ou titre inscrit au répertoire national des certifications professionnelles de niveau égal ou supérieur), avec une dispense limitée aux **communes de moins de 2 000 habitants** pour les coiffeurs pour hommes exerçant à titre accessoire, et un régime de reconnaissance des qualifications européennes. S'y ajoute le cadre général de l'**activité artisanale** : immatriculation au registre national des entreprises et exercice réel de l'activité déclarée. |
+| **Source** | Légifrance — loi n° 46-1173 du 23 mai 1946, article 3 (consultation du 18/12/2026) |
+| **URL** | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000313944 |
+| **Usage prévu** | P077 et P078 : la qualification professionnelle comme information à faire figurer dans une demande d'assurance, sans être une condition d'assurance. P079 : le contrôle effectif et permanent comme réalité d'exploitation (salariés, indépendants en convention) qui change le périmètre de la RC. **Aucune obligation d'assurance déduite de la qualification** ; les niveaux de diplôme ne sont pas cités en détail. |
