@@ -213,7 +213,7 @@ Réalisé le 17/12/2026 — 14 enrichissements + approfondissement de densité (
 
 _(recherches prévues : INPI, guichet-entreprises, URSSAF micro-entrepreneur, obligations TPE/PME)_
 
-## LOT 3 — P012–P021 : SANTÉ & PROTECTION SOCIALE — ✅ RÉALISÉ LE 17/12/2026 (plan §D accordé)
+## LOT 3 — P012–P021 : SANTÉ & PROTECTION SOCIALE — ✅ VALIDÉ LE 17/12/2026 (PR #22)
 
 **Périmètre** : 10 pages, 7 255 → **13 999 mots** (+6 744, **+93 %**), toutes dans la cible **1 200–1 800 mots** (10/10). 23 sections ajoutées, **+1 FAQ par page** (6 → 7), JSON-LD synchronisé sur les 10 pages.
 
@@ -264,4 +264,4 @@ _(voir cartographie dans `PLAN_ENRICHISSEMENT_EDITORIAL.md`)_
 |-----|---------------|----------------------|------------------------|
 | 01 | 17/12/2026 (accord reçu) | 17/12/2026 + passe d'approfondissement 17/12/2026 | ✅ VALIDÉ (dont approfondissement +53 %) |
 | 02 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ |
-| 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ⏳ en attente de validation |
+| 03 | 17/12/2026 (accord reçu) | 17/12/2026 | ✅ VALIDÉ (PR #22) |
