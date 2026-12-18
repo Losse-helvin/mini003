@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — prochain : lot 09 (P051–P055).
+Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — **LOT 09 VALIDÉ ET FUSIONNÉ** (P051–P055, besoins, 3 355 → 6 690 mots, +99 %, PR #29).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
@@ -51,11 +51,11 @@ Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 a
 | P048 | `/assurances/vehicules-pro/flotte-automobile/` | Assurances professionnelles | 08 | 722 | 14 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
 | P046 | `/assurances/vehicules-pro/` | Assurances professionnelles | 08 | 907 | 14 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
 | P049 | `/assurances/vehicules-pro/marchandises-transportees/` | Assurances professionnelles | 08 | 709 | 14 | 6 | 08 | VALIDÉ — lot 8 (PR #28, 18/12) |
-| P053 | `/besoins/assurance-apres-resiliation/` | Besoins professionnels | 09 | 705 | 13 | 6 | 09 | EN ATTENTE |
-| P055 | `/besoins/assurance-multi-etablissements/` | Besoins professionnels | 09 | 672 | 13 | 6 | 09 | EN ATTENTE |
-| P052 | `/besoins/changer-assurance-professionnelle/` | Besoins professionnels | 09 | 748 | 13 | 6 | 09 | EN ATTENTE |
-| P051 | `/besoins/` | Besoins professionnels | 09 | 551 | 12 | 6 | 09 | EN ATTENTE |
-| P054 | `/besoins/renouvellement-assurance-professionnelle/` | Besoins professionnels | 09 | 679 | 13 | 6 | 09 | EN ATTENTE |
+| P053 | `/besoins/assurance-apres-resiliation/` | Besoins professionnels | 09 | 705 | 13 | 6 | 09 | VALIDÉ — lot 9 (PR #29, 18/12) |
+| P055 | `/besoins/assurance-multi-etablissements/` | Besoins professionnels | 09 | 672 | 13 | 6 | 09 | VALIDÉ — lot 9 (PR #29, 18/12) |
+| P052 | `/besoins/changer-assurance-professionnelle/` | Besoins professionnels | 09 | 748 | 13 | 6 | 09 | VALIDÉ — lot 9 (PR #29, 18/12) |
+| P051 | `/besoins/` | Besoins professionnels | 09 | 551 | 12 | 6 | 09 | VALIDÉ — lot 9 (PR #29, 18/12) |
+| P054 | `/besoins/renouvellement-assurance-professionnelle/` | Besoins professionnels | 09 | 679 | 13 | 6 | 09 | VALIDÉ — lot 9 (PR #29, 18/12) |
 | P057 | `/conseils/assurances-obligatoires/` | Conseils & informations | 10 | 802 | 13 | 6 | 10 | EN ATTENTE |
 | P061 | `/conseils/faq/` | Conseils & informations | 10 | 586 | 9 | 8 | 10 | EN ATTENTE |
 | P062 | `/conseils/glossaire/` | Conseils & informations | 10 | 733 | 10 | 6 | 10 | EN ATTENTE |

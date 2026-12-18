@@ -451,3 +451,29 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Conduite non autorisée** : reprise du texte avec ses deux limites (professionnels de la réparation, vente, contrôle ; exclusion des auteurs de vol) — pas de généralisation.
 - **Transport** : ne pas confondre responsabilité du voiturier (L133-1) et assurance des marchandises ; ne pas affirmer qu'un contrat d'assurance est obligatoire pour le transporteur.
 - Ne pas dupliquer le L121-1 du lot 6, le L113-2 du lot 5 ni le L211-1 déjà cité ailleurs ; H1 ≤ 65, title ≤ 75, meta ≤ 165, FAQ 7, ancres uniques, variantes de formulation dès qu'un texte est cité sur deux pages.
+
+## K. Lot 9 — Plan éditorial : Besoins (P051–P055)
+
+**Périmètre : 5 pages** (3 355 mots, cible 1 200–1 800 → ~7 000 mots, +108 %). FAQ 6 → 7 par page.
+
+| Page | Path | Mots | Sections ajoutées (2/page) | Source |
+|---|---|---|---|---|
+| **P051** | `/besoins/` | 551 | *« Trois moments où un contrat se repose en question »* + *« Ce que la loi ne permet pas de faire »* | R36 |
+| **P052** | `.../besoins/changer-assurance-professionnelle/` | 748 | *« Résilier à l'échéance : le droit commun du contrat professionnel »* + *« Loi Hamon : ce qu'elle ne couvre pas »* | R36 |
+| **P053** | `.../besoins/assurance-apres-resiliation/` | 705 | *« Un refus n'est pas une impasse : le bureau central de tarification »* + *« Déclarer l'historique sans se tromper »* | R37, R36 |
+| **P054** | `.../besoins/renouvellement-assurance-professionnelle/` | 679 | *« L'avis d'échéance et le préavis de deux mois »* + *« Ce qui se révise au renouvellement, et sur quelles pièces »* | R36 |
+| **P055** | `.../besoins/assurance-multi-etablissements/` | 672 | *« Un contrat, plusieurs sites : ce que la déclaration doit couvrir »* + *« Ajouter ou fermer un site en cours d'année »* | R33, R27 |
+
+### Détail des apports
+- **P051** : les trois moments qui justifient de rouvrir un dossier (échéance annuelle, changement d'activité ou de site, sinistre et refus) ; puis les limites : la résiliation infra-annuelle de la loi Hamon ne vise que les personnes physiques hors activité professionnelle, l'avis d'échéance protecteur de l'article L113-15-1 également — un contrat professionnel se résilie à l'échéance, avec le préavis prévu.
+- **P052** : L113-12 dans sa version issue de la loi 2026-403 — durée et résiliation fixées par la police, droit de résilier à l'expiration d'un an avec notification au moins deux mois avant l'échéance, délai compté à partir du cachet de la poste, symétrie pour l'assureur sur les contrats professionnels ; puis ce que la loi Hamon ne couvre pas (L113-15-2 et R113-11 : auto, habitation, affinitaires, santé des particuliers).
+- **P053** : le BCT — refus de souscription mentionnant désormais la saisine, rôle limité à la fixation de la prime et éventuellement de la franchise, décision dans les trois mois (L212-1, L243-4, L252-1 modifiés par la loi 2026-403 art. 34), saisine dans les quinze jours du refus, refus implicite au-delà de quinze jours ou quarante-cinq jours en construction, deux refus exigés en responsabilité civile médicale (L252-1) ; puis la déclaration de l'historique : antécédents, sinistralité, relevé d'informations, sans omettre ni embellir (L113-8 et L113-9 en renvoi).
+- **P054** : le mécanisme de l'échéance — contrat à tacite reconduction, préavis de deux mois, point de départ au cachet de la poste, information annuelle et ses effets protecteurs pour les particuliers (L113-15-1) ; puis les pièces qui font bouger une prime : inventaire des biens, chiffre d'affaires, sinistralité, évolution des sites et des véhicules.
+- **P055** : la déclaration de plusieurs établissements — chaque site, activité et valeur à décrire, cohérence avec le bail et les obligations locatives (F23667) ; puis la vie du contrat : ajout d'un site en cours d'année, fermeture, regroupement, et conséquence d'une omission au regard des articles L113-8 et L113-9.
+
+### Gardes-fous lot 9
+- **Loi Hamon jamais étendue aux contrats professionnels** ; l'article L113-15-2 ne vise que les personnes physiques hors activité professionnelle, dans les branches fixées par R113-11.
+- **L113-15-2-1 (résiliation des PME, loi 2026-403) : à vérifier sur Légifrance avant citation.** En l'absence de confirmation du texte et de son décret, la page s'en tient à L113-12 et signale la réforme sans en tirer de conséquence pratique.
+- **BCT** : rôle strictement limité (fixer la prime, éventuellement la franchise), jamais présenté comme un assureur ni comme un droit à l'indemnisation ; délais de saisine cités avec leur point de départ.
+- **Aucun montant** de prime, de franchise ou de majoration ; aucune promesse de « meilleure offre » au renouvellement.
+- Ne pas dupliquer le L113-2 du lot 5 ni le L121-18 du lot 6 ; H1 ≤ 65, title ≤ 75, meta ≤ 165, FAQ 7, ancres uniques, variantes de formulation dès qu'un même texte est cité sur deux pages.
