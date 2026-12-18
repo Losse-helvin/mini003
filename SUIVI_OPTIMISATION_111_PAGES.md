@@ -34,7 +34,7 @@
 | 15 | 5 | Métiers — Hôtellerie, formation & associations | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 16 | 5 | Métiers — Services conseil & digital | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 | 17 | 5 | Métiers — Santé libéral & immobilier | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
-| 18 | 6 | Métiers — Industrie, transport & services | EN ATTENTE | — |
+| 18 | 6 | Métiers — Industrie, transport & services | **VALIDÉ** | 2026-12-17 — validation explicite de l'utilisateur |
 
 **Répartition : 18 lots — 111 pages (6 à 9 pages par lot).**
 
@@ -147,12 +147,12 @@
 | P103 | `/metiers/sante-professions-liberales/droit-chiffre/` | Assurances par métier | 17 | secondaire | VALIDÉ | — |
 | P104 | `/metiers/immobilier/` | Assurances par métier | 17 | PRINCIPALE | VALIDÉ | — |
 | P105 | `/metiers/immobilier/syndics-gestionnaires/` | Assurances par métier | 17 | secondaire | VALIDÉ | — |
-| P106 | `/metiers/industrie/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
-| P107 | `/metiers/agriculture/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
-| P108 | `/metiers/transport-logistique/` | Assurances par métier | 18 | PRINCIPALE | EN ATTENTE | — |
-| P109 | `/metiers/transport-logistique/taxi-vtc/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
-| P110 | `/metiers/nettoyage/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
-| P111 | `/metiers/securite/` | Assurances par métier | 18 | secondaire | EN ATTENTE | — |
+| P106 | `/metiers/industrie/` | Assurances par métier | 18 | secondaire | VALIDÉ | — |
+| P107 | `/metiers/agriculture/` | Assurances par métier | 18 | secondaire | VALIDÉ | — |
+| P108 | `/metiers/transport-logistique/` | Assurances par métier | 18 | PRINCIPALE | VALIDÉ | — |
+| P109 | `/metiers/transport-logistique/taxi-vtc/` | Assurances par métier | 18 | secondaire | VALIDÉ | — |
+| P110 | `/metiers/nettoyage/` | Assurances par métier | 18 | secondaire | VALIDÉ | — |
+| P111 | `/metiers/securite/` | Assurances par métier | 18 | secondaire | VALIDÉ | — |
 
 ## Journal des validations
 
@@ -185,6 +185,8 @@
 | 2026-12-17 | 16 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +14 FAQ, 15 CTA, 3 titles, 5 FAQPage ; href ADW intact ; PR + fusion |
 | 2026-12-17 | 17 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +10 FAQ, 15 CTA, 5 H1, 5 FAQPage ; L1142-2 sans plafonds |
 | 2026-12-17 | 17 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +10 FAQ, 15 CTA, 5 H1, 5 FAQPage ; L1142-2 sans plafonds ; PR + fusion |
+| 2026-12-17 | 18 | **PRÉSENTÉ** — en attente de validation | Rapport A–F ; +17 FAQ, 18 CTA, 4 titles, 6 FAQPage ; 0 anomalie image |
+| 2026-12-17 | 18 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +17 FAQ, 18 CTA, 4 titles, 6 FAQPage ; 0 anomalie image ; PR + fusion — **18/18 lots terminés** |
 
 ## Progression éditoriale (à compléter lot par lot)
 
@@ -207,4 +209,4 @@
 | 15 | 5/5 | 5 H1 enrichis (46–57 c.), 3 titles resserrés (76→64, 85→67, 76→63), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +16 questions FAQ (6/page), sécurité publique ≠ assurance, subventions ≠ assurance, bénévole ≠ salarié | 15 CTA (3/page, libellés uniques par page), 4 libellés hero dupliqués diversifiés | **Dernière anomalie prompt traitée** : P092 doublon remplacé par `hotel-guest-checkin-service.jpg` (orphelin réutilisé, ALT réécrite) — 10/10 + doublon hotel = 0 anomalie restante | Contrôles OK : 111 pages, 13 926 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200  VALIDÉ + PR + FUSION |
 | 16 | 5/5 | 5 H1 enrichis (46–58 c.), 3 titles resserrés (79→66, 84→73, 83→70), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +14 questions FAQ (6/page), Cybermalveillance + notification CNIL 72 h citées (sources lot 05), données ≠ couverture automatique | 15 CTA (3/page, libellés uniques par page), 3 libellés hero dupliqués diversifiés, **href ADW P097 intact** | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 936 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200  VALIDÉ + PR + FUSION |
 | 17 | 5/5 | 5 H1 enrichis (54–60 c.), **0 title à corriger** (tous ≤75 déjà), 5 meta ≤ 165, 5 FAQPage JSON-LD ajoutés | +10 questions FAQ (6/page), L1142-2 cité SANS plafonds, honoraires impayés ≠ assurance, AG ≠ responsabilité syndic | 15 CTA (3/page, libellés uniques par page), 4 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 947 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 5 pages en HTTP 200  VALIDÉ + PR + FUSION |
-| 18 | 0/6 | — | — | — | — | — | — |
+| 18 | 6/6 | 6 H1 enrichis (50–61 c.), 4 titles resserrés (81→68, 91→64, 80→70, 88→70), 6 meta ≤ 165, 6 FAQPage JSON-LD ajoutés | +17 questions FAQ (6/page), aucune prime/taux inventée (agriculture), responsabilité transport par étape, ADW P107 intact | 18 CTA (3/page, libellés uniques par page), 4 libellés hero dupliqués diversifiés | 0 anomalie image (audit visuel) | Contrôles OK : 111 pages, 13 961 liens 0 mort, H1 uniques ≤65, titles ≤75, FAQ ≥6/page, CTA 3/page, JSON-LD valides, 6 pages en HTTP 200  VALIDÉ + PR + FUSION |
