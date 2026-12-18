@@ -614,7 +614,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 13 — Assurances par métier, premier groupe (P077–P084) : présenté le 18/12/2026
+## Lot 13 — Assurances par métier, premier groupe (P077–P084) : VALIDÉ LE 18/12/2026 (PR #33)
 
 **Périmètre** : 8 pages (hub métiers, artisanat, coiffure-esthétique, BTP et quatre métiers du bâtiment), plan §O, sources R53–R56.
 
