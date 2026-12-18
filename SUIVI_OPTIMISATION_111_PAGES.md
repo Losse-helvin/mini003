@@ -159,9 +159,9 @@
 | Date | Lot | Décision | Observations |
 |------|-----|----------|--------------|
 | 2026-12-17 | — | Plan de 18 lots validé par l'utilisateur | Inventaire P001→P111 approuvé |
-| 2026-12-17 | 01 | Présenté — EN ATTENTE DE VALIDATION | Audit, corrections ALT, enrichissements, SEO, CTA, contrôles techniques effectués |
+| 2026-12-17 | 01 | **VALIDÉ** par l'utilisateur | Audit, corrections ALT, enrichissements, SEO, CTA, contrôles techniques effectués ; PR #1 fusionnée |
 | 2026-12-17 | 01 | **VALIDÉ** par l'utilisateur (PR + fusion demandés) | Commit d166c7f, PR #1 fusionnée sur main |
-| 2026-12-17 | 02 | Présenté — EN ATTENTE DE VALIDATION | 5 pages enrichies, contrôles OK (610 liens) |
+| 2026-12-17 | 02 | **VALIDÉ** par l'utilisateur | 5 pages enrichies, contrôles OK (610 liens) ; PR #2 fusionnée |
 | 2026-12-17 | 02 | **VALIDÉ** par l'utilisateur | PR + fusion demandées, puis lot 03 |
 | 2026-12-17 | 03 | **VALIDÉ** par l'utilisateur | Rapport A–F ; image RH générée et intégrée ; +18 FAQ, 27 CTA, 4 sources, 9 FAQPage ; PR + fusion |
 | 2026-12-17 | 04 | **VALIDÉ** par l'utilisateur | Rapport A–F ; +11 FAQ, 18 CTA, 4 sources, 6 FAQPage ; 0 anomalie image ; PR + fusion |
