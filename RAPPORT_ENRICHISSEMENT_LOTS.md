@@ -327,7 +327,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 **Garde-fous respectés** : aucun tarif/chiffre/obligation inventé — toutes les valeurs portent une source datée ; P019 garde ses 3 liens officiels et aucun montant ; P026 décrit les dispositifs du texte (pièces à réunir), sans stratégie « optimisée » ; Comparateur Pro jamais assureur.
 
-## Lot 5 — RC & cyber (P027–P031) : PLAN ACCORDÉ ET RÉALISÉ (18/12/2026)
+## Lot 5 — RC & cyber (P027–P031) : VALIDÉ LE 18/12/2026 (PR #25)
 
 **Périmètre** : 5 pages (P027 rc-pro hub, P028 rc-exploitation, P029 rc-dirigeants, P030 rc-medicale, P031 cyber), plan §G du `PLAN_ENRICHISSEMENT_EDITORIAL.md`, sources R19–R22.
 

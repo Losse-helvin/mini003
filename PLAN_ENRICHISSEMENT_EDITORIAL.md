@@ -267,7 +267,7 @@ CTA intacts · **aucun chiffre/délai/tarif inventé**.
 
 ## G. Lot 5 — Plan éditorial : RC & cyber (P027–P031)
 
-**Statut : PLAN ACCORDÉ ET RÉALISÉ LE 18/12/2026.** (Accord user « Go lot 5 » ; exécution : 4 241 → 8 046 mots, FAQ 6→7 par page.)
+**Statut : PLAN ACCORDÉ, RÉALISÉ ET VALIDÉ LE 18/12/2026 (PR #25).**
 
 **Périmètre : 5 pages** (4 241 mots, cible 1 200–1 800 → ~7 000 mots, +65 %).
 *Correction de périmètre : le tableau indiquait « P028–P032 », mais le `SUIVI` classe P032 `/assurances/multirisque-pro/` au **lot 06** — SUIVI fait foi, tableau corrigé.*
