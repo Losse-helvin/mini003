@@ -3416,3 +3416,39 @@ Lots suivants, par ordre de rentabilité décroissante :
 | A68 | P0xx `/assistance/`, `/assurances/protection-sociale/` | Avertissements internes visibles du public (« doivent être confirmés avant publication », « avant publication ») réécrits en consignes adressées au lecteur. |
 
 **État après sept lots** : **52 anomalies corrigées sur 89**. Restent 37 — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), **3 MOYENNE** (A36, A38, A69), 30 FAIBLE.
+
+## 21. LOT 8 — BALAYAGE DU MOTIF « RÈGLE CONDITIONNELLE PRÉSENTÉE COMME GÉNÉRALE »
+
+Les lots 5 à 7 ont corrigé six anomalies qui relevaient toutes du même raisonnement : une règle valable **sous condition** y était énoncée comme valable **en général**. Plutôt que d'attendre qu'un audit page par page les retrouve une à une, le corpus entier a été repassé au crible sur ce motif précis.
+
+### 21.1 Méthode
+Cinq familles de formulations ont été recherchées dans les **110 fichiers** `index.html` du site (hors journal) :
+
+| Motif recherché | Occurrences |
+|---|---|
+| « dès que / dès lors que » | 29 |
+| « toujours obligatoire », « obligatoire pour tout… » | 13 |
+| « pour toute activité / entreprise / profession » | 9 |
+| « automatiquement », « suffit à », « il suffit de » | 97 |
+| « sans exception », « dans tous les cas » | 2 |
+| **Total examiné** | **150** |
+
+Chaque occurrence a été relue avec son contexte. Le tri consistait à repérer celles où la condition avait disparu de la phrase — pas celles où elle était énoncée, même en style direct.
+
+### 21.2 Corrections appliquées
+
+| Réf. | Page | Formulation fautive | Correction |
+|---|---|---|---|
+| **A56** | P044 `/assurances/construction/tous-risques-chantier/` | « Dès qu'un sinistre survient, l'indemnisation s'applique **sans recherche préalable de responsabilité** de la part des assureurs. » | C'est la règle de l'**assurance dommages-ouvrage** (article L242-1 du code des assurances), pas celle de la TRC : la phrase est désormais rattachée à la dommages-ouvrage, et il est précisé qu'en TRC il faut un dommage matériel garanti et que l'assureur conserve ses recours. |
+| **A07 (résidu)** | P009 `/entreprises/micro-entrepreneurs/` | « La RC Pro devient obligatoire **dès que votre activité est réglementée** » — la correction du lot 5 n'avait touché que le bloc JSON-LD, la phrase visible subsistait. | Phrase visible alignée sur la version corrigée : « lorsque le texte propre à votre métier l'impose ». |
+| **B01** (nouveau) | P0xx `/assurances/sante-prevoyance/protection-sociale-collective/` | « Le volet santé est le seul strictement obligatoire **pour tout employeur du privé** ». | Restreint à son champ réel : les employeurs **relevant du régime général**, et **hors salariés bénéficiant d'une dispense d'adhésion**. |
+| **B02** (nouveau) | P0xx `/assurances/activite-professionnelle/` | « **Dès qu'il y a des salariés**, l'employeur doit mettre en place une protection sociale complémentaire » — sans la réserve des dispenses. | Réserve ajoutée : « sous réserve des cas de dispense d'adhésion ». |
+
+### 21.3 Les 146 autres occurrences sont exactes
+Le balayage a surtout montré que le site **nomme** le plus souvent sa condition, et parfois qu'il refuse explicitement la généralisation. Exemples relevés, laissés en l'état : « Une multirisque protège-t-elle automatiquement toute l'activité ? — **Non**. L'intitulé ne suffit pas… » (P0xx) ; « Une attestation couvre-t-elle automatiquement tous les lots ? — Vérifiez les activités désignées… » (décennale) ; « Un arrêt d'activité lié à un incident informatique est-il automatiquement couvert ? — **Ne le présumez pas** » (cyber) ; « Le dispositif Madelin ne s'applique **pas automatiquement à tous** » (loi Madelin).
+
+### 21.4 État
+**53 anomalies de l'audit corrigées sur 89**, plus **2 constats nouveaux** issus du balayage (B01, B02). Restent 36 anomalies : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), **2 MOYENNE** (A36, A38), 30 FAIBLE — auxquelles s'ajoute A69 (coordonnées de médiation), bloquée par des données que seul l'exploitant détient.
+
+### 21.5 Ce que le balayage apprend
+Le motif n'est pas une maladie du texte : c'est une **économie de mots**. Écrire « dès qu'un sinistre survient » demande quatre mots de moins qu'écrire « en dommages-ouvrage, dès qu'un sinistre survient ». Le contrôle qui marche n'est donc pas stylistique mais mécanique : à chaque « dès que », « tout », « automatiquement », se demander *quel texte, pour quel régime, sous quelle réserve* — et si la réponse manque dans la phrase, la phrase est incomplète.
