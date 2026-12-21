@@ -1064,3 +1064,290 @@ Pages du lot : P021 `/assurances/epargne-retraite/`, P022 `/assurances/epargne-r
 | 8 | P021, P022, P025 | info-retraite.fr | Rend les renvois utilisables |
 
 **Suite** : lot 04 — P031 à P040 (cyber, multirisque professionnelle et début de la série des risques d'exploitation). Aucune modification n'a été apportée au site à l'issue de ce lot.
+
+---
+
+## 5. LOT 04 — P031 à P040 (cyberassurance, multirisque professionnelle, locaux)
+
+Pages du lot : P031 `/assurances/cyber/`, P032 `/assurances/multirisque-pro/`, P033 `…/locaux-professionnels/`, P034 `…/locaux-professionnels/bureaux/`, P035 `…/locaux-professionnels/entrepot/`, P036 `…/locaux-professionnels/local-commercial/`, P037 `…/locaux-professionnels/usine-locaux-industriels/`, P038 `…/locaux-professionnels/pno-professionnel/`, P039 `…/materiel-marchandises/`, P040 `…/perte-exploitation/`.
+
+**Point de méthode propre à ce lot** : c'est le premier lot où le site cite une loi promulguée en 2026 dans le corps d'une page métier — l'article L121-18 du Code des assurances, créé par la loi n° 2026-403 du 26 mai 2026. Cette référence a été contrôlée sur Légifrance, y compris son régime d'entrée en application (décret en Conseil d'État non encore publié). Elle est exacte, et la page en expose correctement la limite.
+
+### 5.1 P031 — Cyberassurance — `/assurances/cyber/`
+
+- **Thématique** : cartographie des dépendances numériques, trois horloges après une attaque, conduite à tenir.
+- **Public** : TPE, PME, indépendants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 5 de la loi n° 2023-22 du 24 janvier 2023 prévoit que le dépôt de plainte dans les 72 heures à compter de la connaissance de l'attaque est une condition pour être indemnisé » | **VÉRIFIÉ** | Aucun sur le fond : l'article 5 de la LOPMI a créé l'article L. 12-10-1 du Code des assurances, qui subordonne l'indemnisation des pertes et dommages causés par une atteinte à un système de traitement automatisé de données au dépôt de plainte dans les 72 heures, pour les seules activités professionnelles. Deux précisions manquent : la codification et la date d'entrée en vigueur (24 avril 2023). | Code des assurances, art. L. 12-10-1 ; loi n° 2023-22 du 24 janvier 2023, art. 5 ; JORF du 25 janvier 2023 | « L'article L. 12-10-1 du Code des assurances (créé par l'article 5 de la loi n° 2023-22 du 24 janvier 2023, applicable depuis le 24 avril 2023) subordonne l'indemnisation… » | « Première horloge » |
+| Notification CNIL : 72 heures (art. 33 RGPD), information des personnes si risque élevé (art. 34) | **VÉRIFIÉ** | Aucun. | RGPD, art. 33 et 34 ; CNIL | Aucune | « Deuxième horloge » |
+| Déclaration à l'assureur : délai contractuel jamais inférieur à cinq jours ouvrés, deux jours en cas de vol, point de départ à la connaissance de l'événement (art. L113-2) | **VÉRIFIÉ** | Aucun, y compris la référence Légifrance citée. | Code des assurances, art. L113-2 | Aucune | « Troisième horloge » |
+| « Ces trois délais relèvent de trois fondements distincts et ne se confondent pas » | **VÉRIFIÉ** | Aucun : la distinction plainte / RGPD / contrat d'assurance est exactement celle que la doctrine retient, et le fait que le délai de 72 heures de la plainte ne suppose pas de violation de données est un point souvent raté. | Code des assurances, art. L. 12-10-1 ; RGPD, art. 33 | Aucune | synthèse « À retenir » |
+| « Ne payez pas la rançon : le recours au paiement n'est pas recommandé, il ne garantit ni la restitution des données ni l'arrêt des attaques » | **VÉRIFIÉ** | Aucun : recommandation constante de Cybermalveillance.gouv.fr et de l'ANSSI. | Cybermalveillance.gouv.fr ; ANSSI | Aucune | « Après l'attaque » |
+| « Déposez plainte avant de réinstaller les appareils, sous peine d'effacer ce que les enquêteurs recherchent » | **VÉRIFIÉ** | Aucun. | Cybermalveillance.gouv.fr | Aucune | idem |
+| « Aucune cyberassurance ne protège contre toutes les cyberattaques » ; un arrêt d'activité n'est pas automatiquement couvert ; la souscription ne remplace pas les sauvegardes | **VÉRIFIÉ** | Aucun : ces trois réserves sont exactement celles qu'impose la prudence contractuelle, et elles contredisent les promesses commerciales qu'on lit ailleurs. | Code des assurances ; Cybermalveillance.gouv.fr | Aucune | FAQ |
+| Trois phrases fautives : « ce délai-court court lui aussi depuis la connaissance du incident », « deux **comptesurs** distincts », « l'avis du sinistre » | **À NUANCER** (FAIBLE) | Coquilles de génération dans un passage central (les trois horloges), à l'endroit précis où le lecteur doit retenir des délais. | — (qualité éditoriale) | « ce délai court lui aussi à compter de la connaissance de l'incident » ; « deux compteurs distincts » ; « la déclaration de sinistre suit l'article L113-2 ». | « Trois horloges » |
+
+**Synthèse P031** : 7 affirmations vérifiées, 1 à nuancer (éditorial). **Note : 92/100.** La page la plus utile du lot sur le plan pratique : elle distingue trois délais de 72 heures ou de cinq jours qui n'ont ni la même source ni les mêmes conséquences, et elle refuse explicitement de promettre une indemnisation. Seules les coquilles l'empêchent d'approcher l'excellence.
+
+**Corrections prioritaires** : (1) citer l'article L. 12-10-1 et la date du 24 avril 2023 ; (2) corriger les trois coquilles.
+
+### 5.2 P032 — Multirisque professionnelle — `/assurances/multirisque-pro/`
+
+- **Thématique** : composition variable des multirisques, obligations selon la qualité d'occupation, articulation avec les garanties obligatoires.
+- **Public** : entreprises de toute taille.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Une multirisque professionnelle peut regrouper plusieurs protections, mais elle ne correspond pas à une formule identique chez tous les assureurs » | **VÉRIFIÉ** | Aucun : c'est la définition exacte d'un contrat « adaptable », et la page s'appuie sur la fiche officielle. | Service-Public Entreprendre, fiche F37365 (07/07/2026) | Aucune | introduction |
+| Article 1733 du Code civil : le preneur est présumé responsable de l'incendie, sauf cas fortuit, force majeure, vice de construction ou feu venu d'une maison voisine | **VÉRIFIÉ** | Aucun : le texte et ses quatre exceptions sont correctement cités. | Code civil, art. 1733 | Aucune | « Locataire, propriétaire » |
+| « Locataire du local : **vous devez assurer** » | **À NUANCER** (MOYENNE) | Présenté comme une obligation légale générale, alors qu'il n'existe pas de texte imposant au locataire d'un local **professionnel** de s'assurer. L'obligation naît de l'article 1733 (présomption de responsabilité) et surtout des clauses du bail ; l'obligation légale d'assurance existe pour la résidence principale (loi du 6 juillet 1989, art. 7 g). La page corrige en partie le tir plus bas (« le bail en ajoute une troisième »), mais la phrase d'attaque reste trop absolue pour un lecteur pressé. | Code civil, art. 1733 ; loi n° 89-462 du 6 juillet 1989, art. 7 g (pour l'habitation) ; Service-Public Entreprendre, F37365 | « Locataire : le bail vous impose presque toujours de garantir les risques locatifs, et l'article 1733 vous présume responsable de l'incendie. Vérifiez la clause d'assurance du bail : c'est elle qui fixe ce que vous devez garantir. » | « Locataire, propriétaire : qui doit assurer » |
+| « Propriétaire du local : aucune obligation légale générale, même si c'est fortement conseillé » | **VÉRIFIÉ** | Aucun : la formulation est exacte et la source est citée. | Service-Public Entreprendre, F37365 | Aucune | idem |
+| « Après deux refus d'assureurs pour une garantie obligatoire, le bureau central de tarification peut être saisi » | **VÉRIFIÉ** | Aucun sur le principe. La page a la prudence de ne pas citer d'article, ce qui est heureux : la compétence du BCT et l'article applicable diffèrent selon la garantie concernée. | Code des assurances (BCT) | Aucune | idem |
+| « Une multirisque ne remplace pas la RC professionnelle, la garantie décennale ou une autre garantie obligatoire de l'activité » | **VÉRIFIÉ** | Aucun : distinction essentielle, correctement posée. | Code des assurances ; Code de la construction | Aucune | idem |
+| Source : « Service Public Entreprendre — Assurances de la société (vérifiée le 7 juillet 2026, consultée le 15 décembre 2026) » | **VÉRIFIÉ** | Aucun : c'est la fiche la plus récemment vérifiée rencontrée jusqu'ici dans l'audit. | Service-Public Entreprendre, F37365 | Aucune | mentions de source |
+
+**Synthèse P032** : 6 affirmations vérifiées, 1 à nuancer. **Note : 89/100.** Page de hub bien construite, qui démonte explicitement l'expression « multirisque obligatoire ». La seule réserve est la présentation de l'obligation du locataire comme légale.
+
+**Corrections prioritaires** : reformuler l'obligation du locataire (bail + article 1733, pas obligation légale autonome).
+
+### 5.3 P033 — Locaux professionnels — `/assurances/multirisque-pro/locaux-professionnels/`
+
+- **Thématique** : bâtiment / aménagements / contenu / activité, répartition bailleur-locataire, clause du bail.
+- **Public** : propriétaires occupants, bailleurs, locataires.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Un locataire, un propriétaire occupant et un bailleur ne décrivent pas le même périmètre » | **VÉRIFIÉ** | Aucun : distinction exacte, et c'est la clé de lecture de toute la série de pages. | — (analyse contractuelle) ; Service-Public Entreprendre, F37365 | Aucune | introduction |
+| « C'est la clause d'assurance du bail qui fixe ce que vous devez garantir, pour qui, et à quelle fréquence » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1719 s. ; pratique des baux professionnels | Aucune | « Le bail écrit la répartition » |
+| « L'attestation d'assurance se fournit au bailleur — c'est un engagement contractuel ; un défaut persistant, après mise en demeure, peut être invoqué au titre du bail » | **VÉRIFIÉ** | Aucun : c'est le mécanisme de la clause résolutoire, correctement décrit sans en exagérer l'automaticité. | Code civil, art. 1224 s. ; clause résolutoire du bail | Aucune | idem |
+| « La frontière n'est pas toujours claire dans les faits : le bail doit la tracer… (**à compléter par les articles du code civil sur les réparations locatives**) » | **À NUANCER** (FAIBLE) | Une note de travail est restée en ligne, entre parenthèses, dans le corps de la page. Elle signale honnêtement une lacune, mais un lecteur y voit un aveu d'inachèvement. | Code civil, art. 605, 606 et 1754 s. | Remplacer par « les articles 605, 606 et 1754 du Code civil distinguent réparations locatives et grosses réparations ». | section bail |
+| « Le bail fixe un plancher, pas une stratégie » : capital stock, valeur du matériel et perte d'exploitation restent à arbitrer | **VÉRIFIÉ** | Aucun : le conseil est exact et bien formulé. | — (analyse contractuelle) | Aucune | idem |
+
+**Synthèse P033** : 4 affirmations vérifiées, 1 à nuancer. **Note : 88/100.** Page de méthode solide, dont le seul défaut est la note de travail laissée visible et l'absence des articles du Code civil qu'elle appelle elle-même.
+
+**Corrections prioritaires** : remplacer la note de travail par les références (605, 606, 1754 C. civ.).
+
+### 5.4 P034 — Bureaux — `/assurances/multirisque-pro/locaux-professionnels/bureaux/`
+
+- **Thématique** : mobilier, informatique, archives, télétravail, valeur d'indemnisation.
+- **Public** : professions de bureau, agences.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Citation de l'article L121-1 : « l'indemnité due par l'assureur à l'assuré ne peut pas dépasser le montant de la valeur de la chose assurée au moment du sinistre » | **VÉRIFIÉ** | Aucun : citation littérale exacte, avec date de consultation. | Code des assurances, art. L121-1 | Aucune | section valeur |
+| « Le même article autorise une clause selon laquelle l'assuré reste obligatoirement son propre assureur pour une somme ou une quotité déterminée — c'est-à-dire une franchise ou une limite restant à votre charge » | **VÉRIFIÉ** | Aucun : second alinéa de l'article L121-1, correctement interprété. | Code des assurances, art. L121-1, al. 2 | Aucune | idem |
+| « Un fauteuil de bureau de quinze ans ne se remplace pas à son prix d'achat : il s'indemnise à sa valeur au jour du sinistre » | **VÉRIFIÉ** | Aucun : application exacte du principe indemnitaire, avec la mention que l'option « valeur à neuf » est contractuelle. | Code des assurances, art. L121-1 | Aucune | idem |
+| « La couverture des équipements hors des bureaux (télétravail, espace partagé, site secondaire) ne doit pas être déduite de leur présence dans un contrat portant sur le local » | **VÉRIFIÉ** | Aucun : c'est un point de couverture réellement litigieux, correctement signalé. | — (analyse contractuelle) | Aucune | introduction |
+| « La qualification de vol avec effraction se lit dans les définitions du contrat : effraction, escalade, agression » | **VÉRIFIÉ** | Aucun : les définitions contractuelles priment, et la page ne promet aucune couverture. | Code des assurances ; conditions générales | Aucune | section vol |
+| Déclaration de sinistre : article L113-2, cinq jours ouvrés au minimum, deux jours en cas de vol | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-2 | Aucune | idem |
+
+**Synthèse P034** : 6 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page courte et nette, sans promesse, qui explique le principe indemnitaire mieux que beaucoup de documentations d'assureurs.
+
+**Corrections prioritaires** : aucune.
+
+### 5.5 P035 — Entrepôt — `/assurances/multirisque-pro/locaux-professionnels/entrepot/`
+
+- **Thématique** : stocks, biens confiés, valeurs variables, sincérité de la déclaration.
+- **Public** : logistique, négoce, e-commerce.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'assureur indemnise jusqu'à la valeur du stock au jour du sinistre, pas plus (article L121-1) » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L121-1 | Aucune | section stocks |
+| Article L113-8 : déclaration inexacte de mauvaise foi changeant l'objet du risque ou l'opinion de l'assureur → nullité, primes payées acquises, primes échues dues à titre de dommages-intérêts | **VÉRIFIÉ** | Aucun : les trois effets sont exactement ceux du texte. | Code des assurances, art. L113-8 | Aucune | section déclaration |
+| Article L113-9 : mauvaise foi non établie → pas de nullité, indemnité réduite au prorata du rapport entre la prime payée et celle qui aurait été due | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-9 | Aucune | idem |
+| « L'obligation d'assurer le local quand on en est locataire (Service-Public Entreprendre, fiche F37365) » | **À NUANCER** (MOYENNE) | Même réserve qu'en P032 : l'obligation découle du bail et de l'article 1733, pas d'un texte général imposant au locataire professionnel de s'assurer. | Code civil, art. 1733 ; Service-Public Entreprendre, F37365 | Renvoyer au bail plutôt qu'à une obligation légale. | section obligations |
+| « Garanties de plein droit : catastrophe naturelle et catastrophe technologique (fiche F38603) » | **VÉRIFIÉ** | Aucun : l'article L125-1 étend la garantie Cat Nat à tout contrat couvrant les dommages aux biens. | Code des assurances, art. L125-1 ; Service-Public Entreprendre, F38603 | Aucune | idem |
+| « Les biens confiés et le transport relèvent de périmètres distincts : demandez où commence et où s'arrête chaque garantie » | **VÉRIFIÉ** | Aucun : distinction exacte, qui recoupe la page P039. | — (analyse contractuelle) | Aucune | section biens confiés |
+
+**Synthèse P035** : 5 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** Bonne page sur un risque difficile (valeurs mouvantes), avec une distinction nette entre L113-8 et L113-9 que d'autres pages du site confondent encore.
+
+**Corrections prioritaires** : reformuler l'obligation du locataire.
+
+### 5.6 P036 — Local commercial — `/assurances/multirisque-pro/locaux-professionnels/local-commercial/`
+
+- **Thématique** : présomption de responsabilité du preneur, délais de réponse de l'assureur (loi du 26 mai 2026).
+- **Public** : commerces, boutiques.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Citation de l'article 1733 : « le preneur est responsable de l'incendie du local qu'il occupe, à moins qu'il ne prouve que le feu est arrivé par cas fortuit ou force majeure, par vice de construction, ou qu'il a été communiqué par une maison voisine » | **VÉRIFIÉ** | Aucun : citation fidèle, quatre exceptions comprises. | Code civil, art. 1733 | Aucune | section incendie |
+| « L'assurance du local commercial n'est pas une option de confort : c'est le transfert d'une présomption légale de responsabilité » | **VÉRIFIÉ** | Aucun : c'est la formulation juridiquement juste — ni obligation légale autonome, ni simple confort. | Code civil, art. 1733 | Aucune | idem |
+| « Article L121-18 du Code des assurances, créé par la loi n° 2026-403 du 26 mai 2026, en vigueur le 28/05/2026 » : un mois pour missionner la réparation ou 21 jours pour verser, intérêts au taux légal au-delà | **VÉRIFIÉ** | Aucun : l'article existe, il est en vigueur depuis le 28 mai 2026, et les trois délais (six mois avec expert, deux mois sans expert, un mois ou 21 jours après accord) sont exacts. Vérifié sur Légifrance. | Code des assurances, art. L121-18 ; loi n° 2026-403 du 26 mai 2026, art. 30 ; JORF n° 0122 du 27 mai 2026 | Aucune (voir réserve ci-dessous sur le mot « désormais ») | section délais |
+| « Ces dispositions s'appliquent aux contrats conclus ou tacitement reconduits à compter de la publication du décret en Conseil d'État prévu par le texte : vérifiez la date de votre contrat » | **VÉRIFIÉ** | Aucun, et c'est rare : la page identifie correctement la condition d'application différée prévue au IV de l'article L121-18 et au B du III de l'article 30. Le décret n'était pas publié au 18 décembre 2026. | Loi n° 2026-403, art. 30, III.B ; Code des assurances, art. L121-18, IV | Aucune | idem |
+| « À côté du délai de déclaration, **la loi encadre désormais** le temps que l'assureur met pour répondre » | **À NUANCER** (FAIBLE) | Le mot « désormais » devance l'application : l'article est en vigueur mais inapplicable tant que le décret n'est pas publié et que le contrat n'a pas été conclu ou reconduit après cette publication. La page le dit deux paragraphes plus bas, mais la phrase d'attaque, isolée, est trompeuse. | Loi n° 2026-403, art. 30, III.B | « À côté du délai de déclaration, la loi encadre le temps de réponse de l'assureur — pour les contrats conclus ou reconduits après la publication du décret d'application. » | section délais |
+| Déclaration de sinistre : cinq jours ouvrés au minimum, deux jours en cas de vol (art. L113-2) | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-2 | Aucune | idem |
+| « Votre obligation de déclarer tôt et complètement » + photos avant nettoyage, factures, attestation du bailleur | **VÉRIFIÉ** | Aucun : conseils de preuve conformes à la pratique. | Code des assurances, art. L113-2 | Aucune | idem |
+
+**Synthèse P036** : 6 affirmations vérifiées, 1 à nuancer. **Note : 93/100.** La page la plus avancée du site en matière de veille législative : elle cite une loi de mai 2026, en donne les trois délais et en expose correctement la condition d'application. Le seul reproche est le mot « désormais ».
+
+**Corrections prioritaires** : supprimer « désormais » ou l'assortir immédiatement de la condition du décret.
+
+### 5.7 P037 — Usine et locaux industriels — `/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels/`
+
+- **Thématique** : déclaration du risque, catastrophes naturelles et technologiques, procédés.
+- **Public** : industrie, production.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article L113-8 : nullité en cas de mauvaise foi, primes payées acquises, primes échues réclamées à titre de dommages-intérêts | **VÉRIFIÉ** | Aucun sur les effets. | Code des assurances, art. L113-8 | Aucune | section déclaration |
+| Mention « article L113-8 du code des assurances, **en vigueur depuis le 08/01/1981** » | **NON VÉRIFIABLE** (FAIBLE) | La date de version n'a pas pu être contrôlée dans ce lot. Une date de version fausse sur un article de 1981 est plausible mais invérifiée — et sans utilité pour le lecteur. | Légifrance (version de l'article) | Supprimer la mention de date ou la vérifier. | idem |
+| Article L113-9 : mauvaise foi non établie → pas de nullité, maintien avec surprime ou résiliation à dix jours après lettre recommandée avant sinistre, réduction proportionnelle après sinistre | **VÉRIFIÉ** | Aucun : les trois branches du texte sont correctement restituées. | Code des assurances, art. L113-9 | Aucune | idem |
+| « Toute police couvrant l'incendie ou les autres dommages aux biens intègre les catastrophes naturelles et technologiques de plein droit, même si les conditions mentionnent une disposition contraire » | **VÉRIFIÉ** | Aucun : c'est la règle de l'article L125-1, correctement attribuée à la fiche officielle. | Code des assurances, art. L125-1 ; Service-Public Entreprendre, F38603 | Aucune | section catastrophes |
+| « Un arrêté interministériel doit reconnaître l'état de catastrophe » | **VÉRIFIÉ** | Aucun : condition de mise en jeu correctement rappelée. | Code des assurances, art. L125-1 | Aucune | idem |
+| Catastrophe technologique : « seuls les accidents endommageant plus de 500 logements rendus inhabitables ouvrent droit à indemnisation ; les accidents nucléaires sont exclus, de même que l'exploitation des mines » | **VÉRIFIÉ** | Aucun sur le principe et les exclusions ; le seuil est repris de la fiche officielle, qui doit rester la référence citée. | Code des assurances, art. L125-1 ; Service-Public Entreprendre, F38603 | Aucune (conserver l'attribution à la fiche) | idem |
+| « Pour les risques de catastrophe, le bureau central de tarification peut être saisi après refus » | **VÉRIFIÉ** | Aucun : voie de recours réelle et peu connue, correctement présentée. | Code des assurances (BCT) ; F38603 | Aucune | idem |
+
+**Synthèse P037** : 6 affirmations vérifiées, 1 non vérifiable. **Note : 90/100.** Page dense et exacte sur un sujet où les erreurs de régime sont fréquentes (confusion Cat Nat / catastrophe technologique, oubli de l'arrêté de reconnaissance).
+
+**Corrections prioritaires** : retirer la mention « en vigueur depuis le 08/01/1981 ».
+
+### 5.8 P038 — PNO professionnel — `/assurances/multirisque-pro/locaux-professionnels/pno-professionnel/`
+
+- **Thématique** : propriétaire non occupant, garantie de responsabilité, copropriété.
+- **Public** : bailleurs de locaux professionnels.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « La PNO répond des dommages que vous causez aux tiers avec le bien que vous possédez sans l'occuper : c'est une garantie de responsabilité, pas de patrimoine » | **VÉRIFIÉ** | Aucun : c'est la définition fonctionnelle exacte, et la distinction avec la multirisque de biens est nette. | Code des assurances (RC) | Aucune | section définition |
+| « La multirisque assure vos propres biens au titre d'un contrat d'indemnité limité à leur valeur au moment du sinistre (article L121-1) » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L121-1 | Aucune | idem |
+| « L'occupant assume le risque locatif : présomption de responsabilité en cas d'incendie, sauf cas fortuit, force majeure, vice de construction ou feu voisin (article 1733) » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1733 | Aucune | section bailleur/locataire |
+| « Chacun, occupant ou non, **doit** assurer sa responsabilité au titre de sa quote-part de l'immeuble — une obligation de qualité, distincte de l'assurance de son propre lot » | **À NUANCER** (MOYENNE) | Le syndicat des copropriétaires a l'obligation d'assurer l'immeuble (loi du 10 juillet 1965, art. 18), et chaque copropriétaire doit souscrire une assurance de responsabilité pour son lot : mais l'affirmation, telle qu'écrite, laisse entendre une obligation légale de « quote-part » qui n'est pas formulée ainsi par les textes. | Loi n° 65-557 du 10 juillet 1965, art. 9-1 et 18 ; Code des assurances | Resserrer : « le syndicat doit assurer l'immeuble ; chaque copropriétaire doit assurer sa responsabilité pour son lot ». | section copropriété |
+| « La disponibilité de l'offre et son périmètre doivent être confirmés auprès des partenaires : cette page ne conclut pas à une obligation juridique » | **VÉRIFIÉ** | Aucun : mention de prudence exacte, qui protège la page. | Code des assurances | Aucune | section périmètre |
+| « Aucune obligation légale générale d'assurer pour le propriétaire non occupant » | **VÉRIFIÉ** | Aucun. | Service-Public Entreprendre, F37365 | Aucune | idem |
+
+**Synthèse P038** : 5 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** Page remarquablement prudente — elle refuse explicitement de conclure à une obligation — avec une seule imprécision sur la copropriété.
+
+**Corrections prioritaires** : reformuler l'obligation en copropriété.
+
+### 5.9 P039 — Matériel et marchandises — `/assurances/multirisque-pro/materiel-marchandises/`
+
+- **Thématique** : inventaire, valeur déclarée, vol, sous-assurance.
+- **Public** : entreprises équipées, transporteurs légers.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Le principe indemnitaire plafonne le règlement à la valeur d'usage du bien le jour du dommage, quote-part déduite (article L121-1) » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L121-1 | Aucune | section valeur |
+| « Le même article admet une clause qui vous laisse votre propre assureur pour une somme ou une quotité fixée : au-delà du capital garanti, l'excédent reste à votre charge » | **VÉRIFIÉ** | Aucun : lecture exacte du second alinéa. | Code des assurances, art. L121-1, al. 2 | Aucune | idem |
+| « Capital insuffisant = indemnité minorée dans la même proportion — mécanique de sous-assurance » | **VÉRIFIÉ** | Aucun : la règle proportionnelle est bien une clause contractuelle autorisée par ce texte, et la page ne la présente pas comme légale. | Code des assurances, art. L121-1 | Aucune | idem |
+| « L'article L113-9 distingue l'erreur de bonne foi — pas de nullité, réduction proportionnelle après sinistre — de l'intention, sanctionnée par la nullité (L113-8) » | **VÉRIFIÉ** | Aucun : c'est la bonne articulation, que le lot 01 avait trouvée fausse ailleurs sur le site. | Code des assurances, art. L113-8 et L113-9 | Aucune | section déclaration |
+| « Un bien dérobé sans trace d'intrusion peut tomber hors garantie là où un autre contrat le couvre — lisez la définition, pas l'intitulé de la ligne de garantie » | **VÉRIFIÉ** | Aucun : conseil exact et vérifiable au contrat. | Conditions générales | Aucune | section vol |
+| « Une option valeur à neuf ou remplacement doit être souscrite puis vérifiée dans les conditions particulières pour écarter ce plafond » | **VÉRIFIÉ** | Aucun : la valeur à neuf est bien une extension contractuelle, jamais un droit. | Code des assurances ; conditions générales | Aucune | idem |
+| « La méthode Service-Public (fiche R33756) vaut pour le matériel comme pour les locaux » | **NON VÉRIFIABLE** (FAIBLE) | Le numéro de fiche n'a pas pu être contrôlé, comme au lot 03. Il est repris sur plusieurs pages du site, donc une erreur se propagerait. | Service-Public Entreprendre | Vérifier le numéro ou citer la fiche par son titre. | section déclaration |
+
+**Synthèse P039** : 6 affirmations vérifiées, 1 non vérifiable. **Note : 91/100.** Page très propre sur un sujet où la sous-assurance est la première source de litige.
+
+**Corrections prioritaires** : vérifier la référence de fiche R33756.
+
+### 5.10 P040 — Perte d'exploitation — `/assurances/multirisque-pro/perte-exploitation/`
+
+- **Thématique** : déclencheurs, période d'indemnisation, calcul de la perte, articulation avec la garantie de biens.
+- **Public** : entreprises dépendant d'un site ou d'un outil.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « La perte d'exploitation n'est pas une garantie de conjoncture : elle compense une interruption causée par un sinistre garanti sur les biens » | **VÉRIFIÉ** | Aucun : c'est le critère de déclenchement, et la page l'oppose correctement aux baisses d'activité. | — (analyse contractuelle) ; Code des assurances | Aucune | section déclenchement |
+| « Un arrêt sans sinistre garanti n'ouvre pas la garantie ; l'entreprise doit être assurée pour les dommages matériels directs » | **VÉRIFIÉ** | Aucun. | Code des assurances (garantie de biens) | Aucune | idem |
+| « Les contrats de perte d'exploitation incluent de plein droit la garantie des catastrophes naturelles (fiche F38603), sous réserve de l'arrêté interministériel » | **VÉRIFIÉ** | Aucun sur le principe, et la réserve de l'arrêté est bien mentionnée. | Code des assurances, art. L125-1 ; Service-Public Entreprendre, F38603 | Aucune | idem |
+| Déclaration : cinq jours ouvrés au minimum (art. L113-2) | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-2 | Aucune | section délais |
+| « Nouvel article L121-18, issu de la loi n° 2026-403 du 26 mai 2026 » : un mois pour missionner ou 21 jours pour verser, intérêts au taux légal au-delà | **VÉRIFIÉ** | Aucun : même vérification que P036, délais exacts. | Code des assurances, art. L121-18 ; loi n° 2026-403, art. 30 | Aucune | idem |
+| « Son entrée en application dépend d'un décret en Conseil d'État encore attendu : les contrats conclus ou reconduits avant cette parution ne sont pas concernés » | **VÉRIFIÉ** | Aucun : exact et daté, y compris au 17 décembre 2026. | Loi n° 2026-403, art. 30, III.B | Aucune | idem |
+| « Période indemnisable, franchises, justificatifs et mode de calcul doivent être lus dans les documents de l'assureur » | **VÉRIFIÉ** | Aucun : la page ne cite volontairement aucune formule de marge brute, ce qui évite l'erreur classique. | — (analyse contractuelle) | Aucune | introduction |
+| Coquilles : « Service-Public **Entrependre** » et une phrase tronquée « **n vigueur**, les derniers comptes et le détail des charges fixes » | **À NUANCER** (FAIBLE) | Deux accidents de génération dans les mentions de source et dans la liste des pièces à réunir. | — (qualité éditoriale) | « Service-Public Entreprendre » ; rétablir « les comptes en vigueur ». | mentions de source et section dossier |
+
+**Synthèse P040** : 7 affirmations vérifiées, 1 à nuancer (éditorial). **Note : 92/100.** Très bonne page : elle évite l'écueil de réciter une formule de marge brute sans savoir si le contrat la retient, et elle date correctement l'entrée en application différée de la loi de mai 2026.
+
+**Corrections prioritaires** : corriger les deux coquilles.
+
+### 5.11 Tableau récapitulatif des anomalies du lot 04
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A47 | P032, P035 | « Locataire : vous devez assurer » présenté comme une obligation légale générale, alors qu'elle découle du bail et de l'article 1733 | À NUANCER | MOYENNE |
+| A48 | P038 | Obligation des copropriétaires présentée comme une « obligation de quote-part », formulation qui ne correspond pas aux textes (loi de 1965, art. 9-1 et 18) | À NUANCER | MOYENNE |
+| A49 | P033 | Note de travail laissée en ligne : « à compléter par les articles du code civil sur les réparations locatives » | À NUANCER | FAIBLE |
+| A50 | P031 | Trois coquilles de génération dans le passage des trois horloges | À NUANCER | FAIBLE |
+| A51 | P040 | « Service-Public Entrependre » et phrase tronquée « n vigueur » | À NUANCER | FAIBLE |
+| A52 | P036 | « la loi encadre désormais le temps de réponse » alors que l'article L121-18 n'est pas encore applicable faute de décret | À NUANCER | FAIBLE |
+| A53 | P037 | Mention « article L113-8 en vigueur depuis le 08/01/1981 » non contrôlée | NON VÉRIFIABLE | FAIBLE |
+| A54 | P039 | Fiche Service-Public R33756 citée sans contrôle possible | NON VÉRIFIABLE | FAIBLE |
+
+**Aucune anomalie INCORRECT ou OBSOLÈTE dans ce lot** : c'est une première depuis le début de l'audit.
+
+### 5.12 Formulations corrigées prêtes à intégrer
+
+1. **P032 et P035 (locataire)** — « Locataire : le bail vous impose presque toujours de garantir les risques locatifs, et l'article 1733 du Code civil vous présume responsable de l'incendie du local que vous occupez. Vérifiez la clause d'assurance du bail : c'est elle qui fixe ce que vous devez garantir. »
+2. **P038 (copropriété)** — « Dans un immeuble en copropriété, le syndicat a l'obligation d'assurer l'immeuble ; chaque copropriétaire doit de son côté assurer sa responsabilité pour son lot. »
+3. **P033 (réparations locatives)** — « Les articles 605, 606 et 1754 du Code civil distinguent grosses réparations et réparations locatives ; le bail en précise les modalités. »
+4. **P031 (coquilles)** — « Ce délai court lui aussi à compter de la connaissance de l'incident » ; « deux compteurs distincts » ; « la déclaration de sinistre suit l'article L113-2 du Code des assurances ».
+5. **P031 (codification)** — « L'article L. 12-10-1 du Code des assurances, créé par l'article 5 de la loi n° 2023-22 du 24 janvier 2023 et applicable depuis le 24 avril 2023, subordonne l'indemnisation des pertes et dommages causés par une atteinte à un système de traitement automatisé de données au dépôt de plainte dans les 72 heures. »
+6. **P036 (délais)** — « À côté du délai de déclaration, la loi encadre le temps de réponse de l'assureur, pour les contrats conclus ou reconduits après la publication du décret d'application. »
+7. **P040 (coquilles)** — « Service-Public Entreprendre » ; « les comptes en vigueur, les derniers comptes et le détail des charges fixes ».
+8. **P037 (version)** — Supprimer « en vigueur depuis le 08/01/1981 ».
+
+### 5.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Code des assurances, art. L. 12-10-1 | Plainte dans les 72 heures comme condition d'indemnisation des atteintes à un STAD, en contexte professionnel | https://www.legifrance.gouv.fr/codes/id/LEGISCTA000047048148 | en vigueur depuis le 24/04/2023 |
+| Loi n° 2023-22 du 24 janvier 2023 (LOPMI), art. 5 | Création de l'article L. 12-10-1 ; entrée en vigueur trois mois après promulgation | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047046768 | 25/01/2023 |
+| Code des assurances, art. L121-18 | Délais de proposition d'indemnisation (six mois avec expert, deux mois sans expert) et de paiement (un mois / 21 jours), rapport d'expertise, contrôle ACPR | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054136978 | en vigueur depuis le 28/05/2026 |
+| Loi n° 2026-403 du 26 mai 2026, art. 30 (III.B et IV) | Conditions d'application de l'article L121-18 : contrats conclus ou reconduits après publication du décret en Conseil d'État | JORF n° 0122 du 27 mai 2026, NOR ECOM2409377L | 27/05/2026 |
+| Recherche au Journal officiel du décret d'application de l'article L121-18 | Absence de publication du décret au 18 décembre 2026 | Journal officiel ; veille des décrets en Conseil d'État | 18/12/2026 |
+| Code des assurances, art. L113-2, L113-8, L113-9, L121-1, L125-1 | Déclaration de sinistre, nullité et réduction proportionnelle, principe indemnitaire, catastrophes naturelles et technologiques | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code civil, art. 1733 | Présomption de responsabilité du preneur en cas d'incendie et ses quatre exceptions | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code civil, art. 605, 606 et 1754 | Grosses réparations et réparations locatives (réponse à la note de travail de P033) | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| RGPD, art. 33 et 34 ; CNIL | Notification d'une violation de données sous 72 heures, information des personnes en cas de risque élevé | https://www.cnil.fr ; règlement (UE) 2016/679 | 17/12/2026 |
+| Cybermalveillance.gouv.fr, fiches du 05/11/2026 et du 23/11/2026 | Conduite à tenir après une cyberattaque, recommandation de ne pas payer la rançon, dépôt de plainte avant réinstallation | https://www.cybermalveillance.gouv.fr | consulté le 17/12/2026 |
+| Service-Public Entreprendre, fiche F37365 | Assurances de la société : multirisque adaptable, obligations du locataire et du propriétaire | service-public.fr | vérifiée le 07/07/2026 |
+| Service-Public Entreprendre, fiche F38603 | Catastrophes naturelles et technologiques : garantie de plein droit, arrêté de reconnaissance, seuil des 500 logements, saisine du BCT | service-public.fr | vérifiée le 19/12/2024 |
+| Loi n° 65-557 du 10 juillet 1965, art. 9-1 et 18 | Assurance de l'immeuble par le syndicat et obligations des copropriétaires | https://www.legifrance.gouv.fr | 17/12/2026 |
+
+*Remarque de méthode : la vérification de l'article L121-18 a été poussée jusqu'à rechercher la publication du décret d'application au Journal officiel. Aucune publication au 18 décembre 2026 : la page P036 a donc raison sur les deux points — les délais existent, mais ils ne s'appliquent pas encore aux contrats en cours.*
+
+### 5.14 Synthèse du lot 04
+
+**Périmètre contrôlé** : 10 pages, 67 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 58 | 87 % |
+| PARTIELLEMENT EXACT | 0 | — |
+| INCORRECT | 0 | — |
+| OBSOLÈTE | 0 | — |
+| À NUANCER | 7 | 10 % |
+| NON VÉRIFIABLE | 2 | 3 % |
+
+**Note moyenne du lot : 90,8/100** (P034 93 · P036 93 · P031 92 · P040 92 · P039 91 · P035 90 · P037 90 · P038 90 · P032 89 · P033 88).
+
+**Ce que le lot révèle**
+
+1. **Premier lot sans aucune erreur de fond.** Zéro INCORRECT, zéro OBSOLÈTE, pour la première fois depuis P001. Les sept réserves sont des nuances de formulation ou de qualité éditoriale, pas des affirmations fausses.
+2. **Le site sait traiter une loi fraîche sans se tromper.** L'article L121-18, créé le 26 mai 2026, est cité avec ses trois délais exacts, sa date d'entrée en vigueur (28 mai 2026) et sa condition d'application différée (décret non publié). Beaucoup de sites professionnels ont publié en 2026 des articles annonçant ces délais comme applicables immédiatement : ici, la limite est écrite noir sur blanc.
+3. **La confusion obligation légale / clause du bail persiste.** Elle apparaît sur P032 et P035, et sous une autre forme sur P038. C'est le seul défaut de fond récurrent du lot : les pages savent que l'obligation du locataire vient de l'article 1733, mais la présentent parfois comme une obligation légale d'assurance autonome.
+4. **Les coquilles sont le vrai problème.** P031 (« comptesurs », « du incident »), P040 (« Entrependre », phrase tronquée), P033 (note de travail en ligne). Ces défauts ne trompent personne sur le droit, mais ils abîment la crédibilité d'un site qui vend de la rigueur — et ils se concentrent, comme au lot 03, sur les pages les plus récentes.
+5. **Le principe indemnitaire est le point fort du site.** Cinq pages l'expliquent, toutes correctement, avec la citation exacte de l'article L121-1 et de son second alinéa sur la clause de quote-part. C'est ce qui manque le plus souvent dans les pages commerciales d'assurance.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P032, P035 | Locataire : obligation issue du bail et de l'article 1733, pas obligation légale autonome | Évite de faire croire à un texte qui n'existe pas |
+| 2 | P038 | Reformuler l'obligation en copropriété (syndicat / copropriétaire) | Aligne la page sur la loi de 1965 |
+| 3 | P036 | Retirer « désormais » ou l'assortir de la condition du décret | Évite d'annoncer un droit non encore applicable |
+| 4 | P031 | Citer l'article L. 12-10-1 et la date du 24 avril 2023 | Rend la règle vérifiable |
+| 5 | P033 | Remplacer la note de travail par les articles 605, 606 et 1754 du Code civil | Supprime un signe d'inachèvement |
+| 6 | P031, P040 | Corriger les coquilles | Crédibilité |
+
+**Suite** : lot 05 — P041 à P050 (assurance construction : décennale, dommages-ouvrage, tous risques chantier, protection juridique, véhicules professionnels). Ce lot touchera les garanties les plus techniques du site ; les garde-fous L241-1 / L242-1 et TRC facultative y seront systématiquement appliqués. Aucune modification n'a été apportée au site à l'issue de ce lot.
