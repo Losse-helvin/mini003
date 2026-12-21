@@ -436,3 +436,316 @@ Pages du lot : P001 `/`, P002 `/assurances/`, P003 `/contact/`, P004 `/contact/d
 | 6 | P004 | « aucun engageant » → « aucune de ces pièces ne peut vous être refusée » | Corrige une coquille visible dans un argument juridique |
 
 **Suite** : lot 02 — P011 à P020 (ETI et grandes entreprises, santé, prévoyance, protection sociale). Aucune modification n'a été apportée au site à l'issue de ce lot ; les corrections ci-dessus restent à l'état de propositions.
+
+---
+
+## 3. LOT 02 — P011 à P020 (ETI et grandes entreprises, santé, prévoyance, protection sociale)
+
+Pages du lot : P011 `/entreprises/eti-grandes-entreprises/`, P012 `/assurances/sante-prevoyance/`, P013 `/assurances/sante-prevoyance/sante-independants/`, P014 `/assurances/sante-prevoyance/prevoyance-independants/`, P015 `/assurances/sante-prevoyance/prevoyance-dirigeant/`, P016 `/assurances/sante-prevoyance/prevoyance-collective/`, P017 `/assurances/sante-prevoyance/mutuelle-collective/`, P018 `/assurances/sante-prevoyance/protection-sociale-collective/`, P019 `/assurances/sante-prevoyance/loi-madelin/`, P020 `/assurances/protection-sociale/`.
+
+**Point de méthode propre à ce lot** : les pages reposent sur des paramètres sociaux datés (taux Urssaf, plafond annuel, montants forfaitaires) et sur des règles fiscales. Chaque paramètre a été confronté à la publication Urssaf ou Ameli en vigueur en 2026, et non à une valeur mémorisée. Deux régimes distincts coexistent dans le code : celui des artisans, commerçants et professions libérales non réglementées (SSI) et celui des professions libérales relevant de la CNAVPL ; plusieurs erreurs du lot viennent de la confusion entre les deux.
+
+### 3.1 P011 — ETI et grandes entreprises — `/entreprises/eti-grandes-entreprises/`
+
+- **Thématique** : catégories d'entreprise, cartographie des risques de groupe, obligations par entité.
+- **Public** : directions d'ETI, de groupes et de filiales.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| ETI : « 250 à 4 999 salariés » avec CA ≤ 1,5 Md€ ou bilan ≤ 2 Md€, plus le cas des entreprises de moins de 250 salariés dépassant 50 M€ de CA et 43 M€ de bilan | **VÉRIFIÉ** | Aucun. Définition conforme au décret n° 2008-1354 et à la fiche de l'Insee. | Insee, *Catégorie d'entreprise* ; economie.gouv.fr, *Tour de France des ETI* | Aucune | paragraphe « La définition administrative d'une ETI » |
+| « la catégorie est née de la loi de modernisation de l'économie d'août 2008 et sert de pont entre les PME et les grandes entreprises (à partir de 500 salariés) » | **INCORRECT** (ÉLEVÉE) | Deux erreurs dans une phrase : la loi du 4 août 2008 crée bien la catégorie, mais le seuil des grandes entreprises est de **5 000 salariés**, non 500. La même erreur figure déjà sur P007 : l'anomalie est systémique, pas accidentelle. | Insee, *Catégorie d'entreprise* (grande entreprise : 5 000 salariés ou plus) ; economie.gouv.fr, *Tour de France des ETI* | « … et sert de pont entre les PME et les grandes entreprises, celles-ci employant 5 000 salariés ou plus, ou dépassant 1,5 milliard d'euros de chiffre d'affaires et 2 milliards de total de bilan. » | « (à partir de 500 salariés) » |
+| « La France compte environ 5 400 ETI, qui emploient près de 3 millions de salariés et représentent environ 30 % des investissements et 34 % des exportations » | **OBSOLÈTE** (MOYENNE) | La citation est fidèle à la source affichée, mais cette source est la page « Tour de France des ETI » publiée en 2020 : elle décrit la France de 2016-2019. Les publications Insee plus récentes comptent environ **7 150 ETI** et des poids différents (de l'ordre de 27 % des investissements et 29 % des exportations). Présentées au présent, ces données donnent une photographie vieille de six à neuf ans. | economie.gouv.fr, *Tour de France des ETI* (2020) ; Insee, *Les entreprises en France* ; Insee, focus Ésane 2024 (donnée à reconfirmer sur insee.fr avant correction) | « Les ETI sont environ 7 000 en France selon les dernières données disponibles (Insee, Ésane 2024) ; en 2019, elles représentaient 30 % des investissements et 34 % du chiffre d'affaires à l'export. » | « La France compte environ 5 400 ETI… » |
+| « La responsabilité civile professionnelle pour toute activité réglementée exercée par le groupe ou ses filiales » | **À NUANCER** (MOYENNE) | Même généralisation qu'en P009 : l'obligation de RC professionnelle ne découle pas du caractère réglementé de l'activité, mais de textes propres à certaines professions. Pour un groupe, l'affirmation conduit à des vérifications inutiles et à des oublis inverses (activités non réglementées mais soumises à une obligation spécifique, comme la construction). | Code des assurances (art. L241-1) ; Code de la santé publique (art. L1142-2) | « Les responsabilités imposées par un texte : RC professionnelle dans les professions qui y sont soumises (santé, professions juridiques), garantie décennale pour les entités constructrices, assurance des véhicules. » | liste « Déjà imposé » |
+| Garantie décennale pour les entités constructrices | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L241-1 | Aucune | idem |
+| Complémentaire santé des salariés financée au moins à 50 % par l'employeur | **VÉRIFIÉ** | Aucun. | Code de la sécurité sociale, art. L911-7 | Aucune | idem |
+| « les contrats nomment les assurés » : chaque entité à couvrir doit figurer au contrat | **VÉRIFIÉ** | Aucun : principe contractuel exact, et point de vigilance réel sur les programmes de groupe. | Code des assurances, art. L112-2 (contenu du contrat) | Aucune | FAQ « Un seul contrat peut-il couvrir toutes les filiales ? » |
+| « Aucune couverture sur mesure ni comparaison exhaustive n'est garantie » | **VÉRIFIÉ** | Aucun : limite explicite, cohérente avec le statut du service. | — (absence de promesse commerciale trompeuse, art. L121-2 s. C. conso.) | Aucune | encadré de limites |
+
+**Synthèse P011** : 5 affirmations vérifiées, 1 incorrecte, 1 obsolète, 1 à nuancer. **Note : 72/100.** La page est bien construite sur le fond (cartographie, entités, périmètres) mais elle répète l'erreur de seuil de P007 et présente des statistiques de 2019 comme actuelles.
+
+**Corrections prioritaires** : (1) 500 → 5 000 salariés ; (2) actualiser les chiffres ETI et les dater ; (3) restreindre l'affirmation sur la RC professionnelle.
+
+### 3.2 P012 — Santé et prévoyance des indépendants — `/assurances/sante-prevoyance/`
+
+- **Thématique** : distinction santé / prévoyance / fiscalité, socle PUMA, financement des cotisations.
+- **Public** : indépendants, micro-entrepreneurs, dirigeants non salariés.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| PUMA : prise en charge des frais de santé sans condition de durée d'activité (art. L160-1 à L160-7 du CSS) | **VÉRIFIÉ** | Aucun : la PUMA couvre toute personne exerçant une activité professionnelle, sans condition de durée ni de montant de revenus. | Code de la sécurité sociale, art. L160-1 à L160-7 ; ameli.fr | Aucune | passage sur le socle obligatoire |
+| Complémentaire santé solidaire : « gratuitement ou avec une participation plafonnée à moins de 1 € par jour et par personne selon les ressources du foyer » | **VÉRIFIÉ** | Aucun sur le montant. Nuance : la participation, quand elle est due, dépend de l'**âge** des personnes couvertes, pas de leur niveau de ressources (les ressources déterminent l'accès à la CSS gratuite ou payante). | complementaire-sante-solidaire.gouv.fr ; ameli.fr (montants au 1er avril 2026) | « … avec, selon les ressources du foyer, une participation dont le montant dépend de l'âge et ne dépasse pas 1 € par jour et par personne. » | phrase sur la CSS |
+| Bénéficiaire de la CSS : dispense d'adhérer au contrat collectif obligatoire de l'employeur, et possibilité de « résilier une complémentaire individuelle en cours d'année » | **PARTIELLEMENT EXACT** (MOYENNE) | La dispense est exacte (art. L911-7, III, 2° CSS). En revanche la résiliation « en cours d'année » d'un contrat individuel du seul fait de l'entrée dans la CSS n'est pas établie par une source officielle consultée dans ce lot : la résiliation infra-annuelle de droit commun suppose un an d'ancienneté. | Code de la sécurité sociale, art. L911-7 et D911-6 | Supprimer la mention de résiliation, ou la remplacer par : « vérifiez les conditions de résiliation prévues par votre contrat ». | phrase sur la CSS |
+| Complémentaire santé obligatoire pour les salariés, financée à 50 % au moins par l'employeur | **VÉRIFIÉ** | Aucun. | CSS, art. L911-7 ; Service-Public Entreprendre, fiche F33754 | Aucune | passage sur le salarié |
+| « panier de soins minimum (tiers payant, service d'assistance, prévention) » et contrat responsable | **VÉRIFIÉ** | Aucun : contenu conforme au panier de soins réglementaire et au cahier des charges des contrats responsables. | CSS, art. L871-1 et R871-1 à R871-2 | Aucune | idem |
+| Cotisation « maladie 1 » : « 0 % sous le seuil de 20 % du PASS, puis croissant par tranches **jusqu'au taux supérieur au-delà de trois fois ce plafond** » | **À NUANCER** (MOYENNE) | Le barème 2026 est exact jusqu'à 3 PASS (0 % sous 9 612 €, taux plein de 8,5 % atteint à 3 PASS, soit 144 180 €), mais **au-delà de 3 PASS le taux redescend à 6,5 %** sur la fraction excédentaire. La formulation laisse croire à une progression continue. | Urssaf, *Réforme de l'assiette sociale et du barème* (7 mai 2026) ; Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) | « 0 % jusqu'à 20 % du PASS, taux progressif jusqu'à 8,5 % à 3 PASS, puis 6,5 % sur la fraction dépassant 3 PASS. » | descriptions de la maladie 1 |
+| Cotisation « maladie 2 — indemnités journalières » : « due au taux de 0,30 % dans la limite de trois fois le plafond annuel, soit 144 180 € en 2026 » | **INCORRECT** (ÉLEVÉE) | Le taux et le plafond dépendent du régime : pour les **artisans, commerçants et professions libérales non réglementées** (SSI, soit l'immense majorité des lecteurs de la page), la cotisation est de **0,50 % jusqu'à 5 PASS**, soit 240 300 €. Le couple « 0,30 % / 3 PASS » ne concerne que les **professions libérales relevant de la CNAVPL**. | Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) : « dans la limite de 240 300 € (5 PASS) — 0,50 % » ; Urssaf, *Réforme de l'assiette sociale* : 0,30 % jusqu'à 3 PASS pour les libéraux CNAVPL | « 0,50 % jusqu'à 5 PASS (240 300 € en 2026) pour les artisans, commerçants et libéraux non réglementés ; 0,30 % jusqu'à 3 PASS (144 180 €) pour les professions libérales relevant de la CNAVPL. » | passage sur la maladie 2 |
+| CSG-CRDS « au taux global de 9,70 % » | **VÉRIFIÉ** | Aucun (9,20 % de CSG + 0,50 % de CRDS). | Urssaf, barèmes 2026 | Aucune | passage sur les prélèvements |
+| Allocations familiales « plafonnées à 3,10 % » | **VÉRIFIÉ** | Aucun pour 2026 : 0 % jusqu'à 110 % du PASS, puis progressif jusqu'à 3,10 % à 140 % du PASS, puis 3,10 % sans plafond. | Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) | Aucune (préciser « depuis la réforme de 2026 ») | idem |
+| Réforme de l'assiette : LFSS 2024 (loi n° 2023-1250), décret n° 2024-688, application en avril 2026 | **VÉRIFIÉ** | Aucun : article 18 de la LFSS 2024, décret du 5 juillet 2024, entrée en vigueur à la déclaration des revenus 2025. | Urssaf, *Réforme de l'assiette sociale et du barème des cotisations sociales* (7 mai 2026) | Aucune | encadré réforme |
+
+**Synthèse P012** : 7 affirmations vérifiées, 1 partiellement exacte, 1 à nuancer, 1 incorrecte. **Note : 78/100.** La page est dense et bien ordonnée ; l'erreur sur la « maladie 2 » n'est pas une faute de frappe mais une confusion de régime, répétée sur cinq pages du lot.
+
+**Corrections prioritaires** : (1) corriger le taux et le plafond de la maladie 2 selon le régime ; (2) corriger la sortie du barème maladie 1 au-delà de 3 PASS ; (3) retirer la mention de résiliation liée à la CSS.
+
+### 3.3 P013 — Santé des indépendants — `/assurances/sante-prevoyance/sante-independants/`
+
+- **Thématique** : comparaison des complémentaires santé, socle PUMA, arrêt de travail, AT/MP.
+- **Public** : indépendants et micro-entrepreneurs.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Les conditions d'accès aux soins sont les mêmes » que pour un salarié ; PUMA applicable à tous | **VÉRIFIÉ** | Aucun : le taux de remboursement de l'assurance maladie obligatoire ne dépend pas du statut. | CSS, art. L160-1 s. ; ameli.fr | Aucune | section « Être remboursé comme un salarié » |
+| « le risque accident du travail et maladie professionnelle n'est pas inclus automatiquement dans le régime des non-salariés » ; adhésion volontaire possible | **VÉRIFIÉ** | Aucun : l'assurance volontaire AT/MP existe et doit être souscrite. | ameli.fr, assurance volontaire AT/MP ; CSS | Aucune | section « AT/MP » |
+| IJ : « 12 mois d'affiliation continue », arrêt prescrit, cessation d'activité, 1/730e du revenu moyen des 3 années | **VÉRIFIÉ** | Aucun : les trois conditions cumulatives et la formule sont exactes. | ameli.fr, *Arrêt de travail pour maladie : les indemnités journalières de l'artisan/commerçant* | Aucune | section « Arrêt maladie » |
+| « Ce revenu est plafonné à trois fois le plafond annuel de la sécurité sociale » | **PARTIELLEMENT EXACT** (ÉLEVÉE) | Le plafond varie selon le régime : pour les **artisans et commerçants**, le revenu est pris en compte **dans la limite du PASS** (48 060 € en 2026), soit une IJ maximale de 65,84 € par jour ; pour les **professions libérales**, la limite est de 3 PASS, soit 197,51 €. Énoncer la règle des 3 PASS comme générale multiplie par trois le plafond réel de la majorité des lecteurs. | ameli.fr, fiche artisan/commerçant (IJ max 65,84 € au 1er janvier 2026) ; ameli.fr, fiche profession libérale (3 PASS, IJ max 197,51 €) | « Le revenu retenu est plafonné au PASS pour les artisans et commerçants (IJ maximale de 65,84 € par jour en 2026) et à 3 PASS pour les professions libérales (197,51 €). » | phrase sur le plafond |
+| Carence de 3 jours, versements tous les 14 jours en moyenne | **VÉRIFIÉ** | Aucun. | ameli.fr, mêmes fiches | Aucune | idem |
+| Maladie 1 : « de 0 % sous 9 612 € jusqu'à 8,5 % au-delà de 144 180 € » | **À NUANCER** (MOYENNE) | Les seuils sont exacts (9 612 € = 20 % du PASS ; 144 180 € = 3 PASS), mais le taux ne continue pas de croître au-delà : il redescend à 6,5 % sur la fraction excédentaire. | Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) ; Urssaf, *Réforme de l'assiette* | « … jusqu'à 8,5 % à 3 PASS, puis 6,5 % au-delà. » | idem |
+| Maladie 2 : « due au taux de 0,30 % dans la limite de trois fois le plafond annuel, soit 144 180 € en 2026 » | **INCORRECT** (ÉLEVÉE) | 0,50 % jusqu'à 5 PASS (240 300 €) pour les artisans, commerçants et libéraux non réglementés ; 0,30 % jusqu'à 3 PASS seulement pour les libéraux CNAVPL. La page cite pourtant justement le barème « profession libérale réglementée » plus haut, ce qui rend la contradiction interne visible. | Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) ; Urssaf, *Réforme de l'assiette* | Idem P012 : distinguer les deux régimes. | passage sur la maladie 2 |
+| « l'ACRE peut exonérer de maladie pendant douze mois selon vos revenus » | **À NUANCER** (MOYENNE) | L'ACRE 2026 n'exonère pas entièrement : elle porte sur **un quart** des cotisations maladie-maternité, indemnités journalières, retraite de base, allocations familiales et invalidité-décès, pendant 12 mois, pour un revenu ≤ 75 % du PASS (36 045 €), puis de façon dégressive jusqu'à 1 PASS. | Urssaf, barèmes 2026 (ACRE) | « L'ACRE réduit d'un quart vos cotisations maladie, IJ, retraite de base et allocations familiales pendant 12 mois, sous condition de revenu. » | phrase sur l'ACRE |
+| Réforme de l'assiette applicable en avril 2026 | **VÉRIFIÉ** | Aucun. | Urssaf, *Réforme de l'assiette sociale* | Aucune | encadré |
+
+**Synthèse P013** : 5 affirmations vérifiées, 1 partiellement exacte, 2 à nuancer, 1 incorrecte. **Note : 74/100.** Page techniquement ambitieuse, avec des références de barèmes datées — ce qui est une bonne pratique — mais une erreur de régime sur la cotisation IJ et une généralisation du plafond de 3 PASS.
+
+**Corrections prioritaires** : (1) maladie 2 selon le régime ; (2) plafond des IJ selon le régime ; (3) ACRE décrite comme réduction d'un quart.
+
+### 3.4 P014 — Prévoyance des indépendants — `/assurances/sante-prevoyance/prevoyance-independants/`
+
+- **Thématique** : arrêt de travail de l'indépendant, calcul des IJ, comparaison avec le salarié, cotisation IJ.
+- **Public** : indépendants, artisans, commerçants, libéraux.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Trois conditions cumulatives : 12 mois d'affiliation continue, arrêt prescrit, cessation réelle d'activité | **VÉRIFIÉ** | Aucun. | ameli.fr, fiches IJ artisans/commerçants et professions libérales | Aucune | section « Calculer ses indemnités journalières » |
+| IJ = 1/730e du revenu d'activité annuel moyen des trois années civiles précédentes | **VÉRIFIÉ** | Aucun. | ameli.fr, mêmes fiches | Aucune | idem |
+| « Ce revenu est plafonné à trois fois le plafond annuel de la sécurité sociale » | **PARTIELLEMENT EXACT** (ÉLEVÉE) | Voir P013 : 1 PASS pour les artisans et commerçants (IJ max 65,84 €/jour), 3 PASS pour les libéraux (197,51 €). | ameli.fr, fiches précitées | Distinguer les deux régimes et donner les deux plafonds. | idem |
+| Carence de 3 jours (IJ dues à compter du 4e jour), versements tous les 14 jours | **VÉRIFIÉ** | Aucun ; la page a raison d'indiquer que la carence ne s'applique pas dans certains cas (prolongation, ALD, fausse couche). | ameli.fr | Aucune | idem |
+| Maladie 2 : « due au taux de 0,30 % sur le revenu d'activité, dans la limite de trois fois le plafond annuel » | **INCORRECT** (ÉLEVÉE) | 0,50 % jusqu'à 5 PASS pour les artisans, commerçants et libéraux non réglementés. | Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) | Idem P012. | section « Cotiser pour ses IJ » |
+| « durée maximale d'indemnisation selon le régime » (sans chiffre) | **VÉRIFIÉ** | Aucun : la formulation prudente évite une erreur, la durée étant de 360 jours sur 3 ans en maladie ordinaire et de 3 ans en ALD. | ameli.fr | Ajouter les deux durées, désormais vérifiées. | idem |
+| Maintien de salaire du salarié : 8e jour, 1 an d'ancienneté, certificat sous 48 h, durées de 60 à 180 jours réparties en deux tranches | **VÉRIFIÉ** | Aucun : la grille reproduite (60/80/100/120/140/160/180 jours, 90 % puis 66,66 %) est exacte, y compris l'ancienneté appréciée au premier jour d'absence. | Code du travail, art. L1226-1, D1226-1 à D1226-3 ; service-public.fr | Aucune | section « Indépendant et salarié » |
+| Fiscalité : exonération totale (ALD, radio-induites, amiante, contrats à adhésion facultative), 50 % pour les IJ AT/MP, imposition des IJ maladie et du complément employeur | **VÉRIFIÉ** | Aucun sur le principe : la distinction entre prestations d'un régime obligatoire (imposables) et d'un contrat facultatif (non imposables) est correcte, de même que l'exonération de 50 % des IJ AT/MP. La référence au BOFiP renvoie sans citer d'identifiant daté, ce qui reste préférable à une référence inexacte. | CGI, art. 79 à 81 quater ; BOFiP | Aucune | FAQ fiscalité |
+
+**Synthèse P014** : 6 affirmations vérifiées, 1 partiellement exacte, 1 incorrecte. **Note : 78/100.** Bonne page sur la mécanique des IJ, gâchée par deux règles généralisées à tort (plafond et taux), toutes deux issues de la même confusion entre régime SSI et régime CNAVPL.
+
+**Corrections prioritaires** : (1) maladie 2 ; (2) plafond des IJ ; (3) ajouter les durées maximales d'indemnisation.
+
+### 3.5 P015 — Prévoyance du dirigeant — `/assurances/sante-prevoyance/prevoyance-dirigeant/`
+
+- **Thématique** : statut du dirigeant (TNS / assimilé salarié), fiscalité des IJ, financement de la protection.
+- **Public** : dirigeants de SARL, SAS, EURL, SELARL.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Dirigeant TNS : IJ calculées sur la moyenne des revenus des trois années (1/730e), carence de 3 jours, 12 mois d'affiliation | **VÉRIFIÉ** | Aucun. | ameli.fr, fiches IJ | Aucune | section « TNS ou assimilé-salarié » |
+| « Il n'a pas d'employeur : aucun maintien de salaire ne lui est dû » | **VÉRIFIÉ** | Aucun : le maintien de salaire est une obligation de l'employeur envers un salarié. | Code du travail, art. L1226-1 | Aucune | idem |
+| « Le dirigeant assimilé-salarié (président de SAS, **gérant majoritaire de SARL affilié au régime général dans certains cas**, mandataires sociaux assimilés) » | **INCORRECT** (ÉLEVÉE) | Le critère est inversé : le **gérant majoritaire** de SARL relève du régime des travailleurs non salariés, c'est le gérant **minoritaire ou égalitaire** qui est assimilé salarié. Un lecteur gérant majoritaire se croira couvert par le régime général et par le maintien de salaire de l'entreprise. La mention « dans certains cas » n'atténue pas l'erreur, elle l'entretient. | CSS, art. L611-1 et L311-3 ; URSSAF, *Gérant majoritaire de SARL* (assiette : rémunération au sens de l'article 62 du CGI, régime des indépendants) | « Le dirigeant assimilé-salarié (président de SAS, gérant minoritaire ou égalitaire de SARL, mandataires sociaux assimilés) relève du régime des salariés. » | phrase sur les assimilés salariés |
+| Fiscalité des IJ : exonération totale (ALD, radio-induites, amiante, contrats facultatifs), 50 % AT/MP, imposition des IJ maladie et du maintien de salaire | **VÉRIFIÉ** | Aucun sur le principe. | CGI, art. 79 à 81 quater ; BOFiP | Aucune | section « Fiscalité des indemnités » |
+| CSG-CRDS 9,70 % (9,20 + 0,50) | **VÉRIFIÉ** | Aucun. | Urssaf, barèmes 2026 | Aucune | section « Financer sa propre protection » |
+| Allocations familiales « plafonnée à 3,10 % pour les professions libérales réglementées » | **VÉRIFIÉ** | Aucun pour 2026 : le taux atteint 3,10 % au-delà de 140 % du PASS. | Urssaf, *Taux de cotisations AC-PLNR* | Aucune | idem |
+| Maladie 2 : « prélèvement spécifique de 0,30 % retenu jusqu'au triple du plafond annuel (144 180 € en 2026) » | **INCORRECT** (ÉLEVÉE) | 0,50 % jusqu'à 5 PASS pour les TNS du régime général (artisans, commerçants, libéraux non réglementés, gérants majoritaires) ; 0,30 % jusqu'à 3 PASS pour les libéraux CNAVPL — catégorie minoritaire parmi les dirigeants concernés par la page. | Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) | Idem P012, en adaptant la formulation au statut du dirigeant. | idem |
+| « l'ACRE peut exonérer de cotisations maladie pendant douze mois » | **À NUANCER** (MOYENNE) | Réduction d'un quart des cotisations concernées, et non exonération. | Urssaf, barèmes 2026 (ACRE) | Idem P013. | idem |
+
+**Synthèse P015** : 5 affirmations vérifiées, 2 incorrectes (statut du dirigeant et taux de la cotisation), 1 à nuancer. **Note : 72/100.** L'erreur sur le gérant majoritaire est la plus grave du lot sur le plan pratique : elle touche l'identification même du régime de protection, socle de toute la page.
+
+**Corrections prioritaires** : (1) gérant majoritaire = TNS, gérant minoritaire/égalitaire = assimilé salarié ; (2) maladie 2 selon le régime ; (3) ACRE.
+
+### 3.6 P016 — Prévoyance collective — `/assurances/sante-prevoyance/prevoyance-collective/`
+
+- **Thématique** : maintien de salaire, régime collectif, retraite complémentaire Agirc-Arrco.
+- **Public** : employeurs et services RH de TPE/PME.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Maintien de salaire : 1 an d'ancienneté apprécié au premier jour d'absence, certificat sous 48 h, IJ du régime obligatoire, versement à compter du 8e jour (1er jour en AT/MP) | **VÉRIFIÉ** | Aucun : conforme aux articles L1226-1 et D1226-3. | Code du travail, art. L1226-1, D1226-1 à D1226-3 ; service-public.fr | Aucune | section « Ce que la loi impose déjà » |
+| Durées maximales « 60 jours de 1 à 5 ans, 80 de 6 à 10 ans, 100 de 11 à 15, 120 de 16 à 20, 140 de 21 à 25, 160 de 26 à 30, 180 à partir de 31 ans », fractionnées 90 % puis 66,66 % | **VÉRIFIÉ** | Aucun : grille exacte (30 jours à 90 % + 30 jours aux deux tiers, allongés de 10 jours par tranche de 5 ans, plafonnés à 90 jours par période). | Code du travail, art. D1226-1 et D1226-2 | Aucune | idem |
+| Complémentaire santé obligatoire, 50 %, panier de soins, contrat responsable | **VÉRIFIÉ** | Aucun. | CSS, art. L911-7, L871-1 et R871-2 | Aucune | section « Obligatoire, conventionnel, facultatif » |
+| Affiliation Agirc-Arrco obligatoire pour les salariés du privé | **VÉRIFIÉ** | Aucun. | Agirc-Arrco ; Service-Public Entreprendre | Aucune | section retraite |
+| « un seul compte de points depuis le 1er janvier 2019 : les anciens points Arrco ont été convertis à raison d'un point pour un point » | **VÉRIFIÉ** | Aucun : fusion Agirc-Arrco au 1er janvier 2019, conversion à parité. | Agirc-Arrco, *Alimentation des comptes de points* | Aucune | idem |
+| Retraite de base : « jusqu'à quatre trimestres par année civile », périodes assimilées (maladie, chômage, maternité, invalidité) | **VÉRIFIÉ** | Aucun. | CSS, art. L351-1 s. ; service-public.fr, fiche retraite | Aucune | idem |
+| Fiscalité des IJ de prévoyance : régime obligatoire imposable, 50 % d'exonération AT/MP, contrats facultatifs non imposés | **VÉRIFIÉ** | Aucun sur le principe. | CGI, art. 79 à 81 quater | Aucune | idem |
+| Source affichée : « Service-Public, fiche F35063, **vérifiée le 01/09/2023** » | **À NUANCER** (FAIBLE) | La fiche est citée avec une date de vérification vieille de plus de trois ans, alors que la page affirme des règles de retraite susceptibles d'avoir évolué. Le reste des sources de la page est daté de 2025-2026 : l'écart est visible. | Service-Public Entreprendre | Re-vérifier la fiche et actualiser sa date, ou citer une fiche plus récente. | mentions de source |
+
+**Synthèse P016** : 7 affirmations vérifiées, 1 à nuancer (fraîcheur d'une source). **Note : 94/100.** La meilleure page du lot sur le plan technique : la grille de maintien de salaire, souvent approximative ailleurs, est reproduite sans erreur, y compris l'ancienneté au premier jour d'absence et le fractionnement des durées.
+
+**Corrections prioritaires** : actualiser la fiche F35063 (fraîcheur), sans autre correction de fond.
+
+### 3.7 P017 — Mutuelle collective — `/assurances/sante-prevoyance/mutuelle-collective/`
+
+- **Thématique** : obligations de l'employeur, panier de soins, dispenses d'adhésion, versement santé.
+- **Public** : employeurs du privé, associations.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Tout employeur du secteur privé — entreprise ou association — doit offrir une couverture santé collective à tous ses salariés, quelle que soit leur ancienneté » | **VÉRIFIÉ** | Aucun : la généralisation est ici légitime. | CSS, art. L911-7 | Aucune | section « Le cadre légal » |
+| Participation de l'employeur au moins égale à 50 % de la cotisation | **VÉRIFIÉ** | Aucun. | CSS, art. L911-7 ; Service-Public Entreprendre, F33754 | Aucune | idem |
+| Panier de soins minimum : tiers payant, service d'assistance, prévention et dépistage, contrat responsable | **VÉRIFIÉ** | Aucun : ces éléments figurent bien au panier de soins réglementaire et au cahier des charges responsable. | CSS, art. L871-1, R871-1 et R871-2 | Aucune | idem |
+| Dispenses : CDD ou mission de moins de 3 mois, temps partiel ≤ 15 h, couverture individuelle antérieure, CSS, ayant droit d'un autre contrat collectif | **VÉRIFIÉ** | Aucun sur la liste : elle correspond aux dispenses légales et réglementaires. | CSS, art. L911-7, III et D911-6 ; art. L911-7-1 et D911-7 ; URSSAF, *Complémentaire frais de santé* | Aucune | section « Dispenses d'adhésion » |
+| « Depuis avril 2024, le salarié qui bénéficie déjà, en tant qu'ayant droit, d'un autre contrat collectif — qu'il soit obligatoire ou optionnel — peut renoncer » | **NON VÉRIFIABLE** (FAIBLE) | La dispense pour les personnes couvertes en tant qu'ayant droit existe, mais ni la date d'avril 2024 ni l'extension aux garanties « optionnelles » n'ont pu être confirmées sur une source officielle dans ce lot. La référence précise (texte et date) manque. | CSS, art. L911-7 et D911-6 (liste des dispenses) | Supprimer la date, ou la justifier par le texte : « le salarié couvert en tant qu'ayant droit par un contrat collectif obligatoire peut demander une dispense ». | section « Dispenses » et FAQ |
+| Versement santé (appelé « santé payante ») : « 22,27 € **pour l'année 2026** », coefficient de 105 % pour les CDI et de 125 % pour les CDD ou missions | **PARTIELLEMENT EXACT** (MOYENNE) | Le montant et les coefficients sont exacts (arrêté du 8 janvier 2026), mais 22,27 € est un montant **mensuel**, proratisé selon les heures travaillées — et non un montant annuel. Écrit « pour l'année 2026 », il minore fortement l'obligation de l'employeur. | Arrêté du 8 janvier 2026 (NOR : TRSS2600881A), JO du 13 janvier 2026 ; URSSAF, *Complémentaire frais de santé* | « Le montant de référence est de 22,27 € par mois en 2026, proratisé selon la durée du travail, auquel s'applique un coefficient de 105 % (CDI) ou 125 % (CDD et missions). » | section « La santé payante » |
+| « Deux contrats successifs de moins de trois mois dont l'ensemble dépasse trois mois ouvrent la santé payante sur le premier contrat seulement » | **À NUANCER** (FAIBLE) | Règle plausible mais non confirmée par une source officielle dans ce lot ; sa formulation est suffisamment précise pour être vérifiée avant publication. | URSSAF, *Complémentaire frais de santé* | Conserver sous réserve de vérification, ou retirer. | section « Dispenses » |
+| « L'adhésion est obligatoire pour les salariés, sauf dispense » ; les ayants droit ne sont pas obligatoirement couverts | **VÉRIFIÉ** | Aucun. | CSS, art. L911-7 ; Service-Public Entreprendre | Aucune | FAQ |
+
+**Synthèse P017** : 5 affirmations vérifiées, 1 partiellement exacte, 1 à nuancer, 1 non vérifiable. **Note : 86/100.** Page opérationnelle et précise ; le point à corriger en priorité est la nature mensuelle du versement santé, qui change l'ordre de grandeur de l'obligation.
+
+**Corrections prioritaires** : (1) 22,27 € par mois ; (2) sourcer ou retirer la date d'avril 2024 ; (3) vérifier la règle des contrats successifs.
+
+### 3.8 P018 — Protection sociale collective — `/assurances/sante-prevoyance/protection-sociale-collective/`
+
+- **Thématique** : vue d'ensemble santé / prévoyance / retraite des salariés, droits individuels.
+- **Public** : employeurs et dirigeants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Le volet santé est le seul strictement obligatoire pour tout employeur du privé » (50 %, panier de soins, contrat responsable) | **VÉRIFIÉ** | Aucun : la prévoyance lourde est conventionnelle, la santé est légale. | CSS, art. L911-7 ; L871-1 | Aucune | section « Trois volets » |
+| Prévoyance : IJ du régime obligatoire, puis maintien de salaire « réservé aux salariés ayant au moins un an d'ancienneté » et dû « au huitième jour d'arrêt » | **VÉRIFIÉ** | Aucun. | Code du travail, art. L1226-1 et D1226-3 | Aucune | idem |
+| Cinq dispenses d'adhésion (contrat court, temps partiel < 15 h, contrat individuel antérieur, CSS, ayant droit) | **VÉRIFIÉ** | Aucun sur la liste. | CSS, art. L911-7 et D911-6 ; URSSAF | Aucune | section « Droits des salariés » |
+| Cumuls : IJ cumulables avec le complément employeur et une pension d'invalidité ; non cumulables avec les allocations chômage ni avec les IJ maternité ou AT | **VÉRIFIÉ** | Aucun sur le principe des incompatibilités. | CSS, art. L321-1 s. ; France Travail | Aucune | idem |
+| Fiscalité : prestations obligatoires et maintien de salaire imposables, 50 % d'exonération AT/MP, contrats facultatifs non imposés | **VÉRIFIÉ** | Aucun sur le principe. | CGI, art. 79 à 81 quater | Aucune | idem |
+| Agirc-Arrco : affiliation obligatoire, compte de points unique depuis 2019, points crédités hors activité sous conditions | **VÉRIFIÉ** | Aucun. | Agirc-Arrco, *Comprendre ma retraite* ; *Alimentation des comptes de points* | Aucune | section retraite |
+| « BOFiP, BOI-IR-BASE-20-50-20 du 17 février 2026 » | **NON VÉRIFIABLE** (FAIBLE) | L'identifiant n'a pas pu être contrôlé dans ce lot ; la doctrine existe sur le sujet (articulation des enveloppes d'épargne retraite), mais la date avancée doit être vérifiée avant d'être opposable. Une référence fausse en matière fiscale est plus dommageable qu'une référence absente. | BOFiP (à vérifier) | Vérifier l'identifiant et la date, ou retirer la date. | passage sur la déduction PER |
+| « Service-Public Entreprendre, fiche F38214 du 06/10/2025 » | **NON VÉRIFIABLE** (FAIBLE) | Numéro de fiche non contrôlé dans ce lot. | Service-Public Entreprendre | Vérifier le numéro avant publication. | mention de source |
+
+**Synthèse P018** : 6 affirmations vérifiées, 2 non vérifiables (références documentaires), aucune erreur de fond. **Note : 88/100.** La page agrège correctement trois volets ; le seul risque tient aux deux références citées sans contrôle possible, dont l'une est une référence fiscale datée.
+
+**Corrections prioritaires** : vérifier ou retirer les deux références (BOFiP, F38214).
+
+### 3.9 P019 — Loi Madelin — `/assurances/sante-prevoyance/loi-madelin/`
+
+- **Thématique** : contrats Madelin, conditions de déduction, distinction avec le PER.
+- **Public** : TNS et dirigeants non salariés.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « les nouvelles souscriptions [de contrats retraite Madelin] ne sont plus commercialisées depuis le 1er octobre 2020 » | **VÉRIFIÉ** | Aucun : la loi Pacte a fermé la commercialisation des contrats Madelin retraite et des PERP à cette date. | Loi n° 2019-486 du 22 mai 2019 (art. 108) ; impots.gouv.fr | Aucune | section « Retraite Madelin et PER individuel » |
+| PER : produit distinct, « ouvert à tous sans condition de situation professionnelle ni d'âge », créé par la loi Pacte | **VÉRIFIÉ** | Aucun. | Loi n° 2019-486 ; impots.gouv.fr | Aucune | section « Madelin retraite et PER » |
+| « L'article 154 bis du Code général des impôts et la doctrine administrative précisent les conditions et limites » | **VÉRIFIÉ** | Aucun : l'article 154 bis est bien le siège de la déduction des cotisations de protection sociale complémentaire des TNS. | CGI, art. 154 bis | Aucune | section « Référence fiscale » |
+| Transfert de l'épargne d'un PERP ou d'un contrat Madelin vers un PER « à votre demande » | **VÉRIFIÉ** | Aucun : le transfert est possible, y compris pour les contrats arrivés à échéance, avec les conséquences fiscales propres au PER. | Loi n° 2019-486 ; Service-Public Entreprendre | Aucune | FAQ |
+| « La déduction Madelin s'inscrit dans le calcul du résultat imposé après déduction des charges ; au régime micro, l'abattement forfaitaire s'applique à la place » | **VÉRIFIÉ** | Aucun : la réponse est exacte et correctement prudente (renvoi au service des impôts). | CGI, art. 154 bis et 50-0 | Aucune | FAQ micro-entrepreneur |
+| Choix éditorial : « aucun plafond chiffré unique n'est indiqué ici » | **VÉRIFIÉ** | Aucun ; au contraire, c'est la seule page du lot qui refuse de publier un chiffre non daté. Choix cohérent avec l'exigence de fiabilité, à condition que le renvoi aux textes soit exploitable. | CGI, art. 154 bis ; BOFiP | Aucune | section « Les trois textes de la page » |
+| « le code général des impôts (article L114-2 du code de la sécurité sociale et son pendant fiscal) » | **À NUANCER** (FAIBLE) | Formulation confuse : un article du code de la sécurité sociale ne peut être présenté comme un article du CGI, et la locution « son pendant fiscal » n'est pas une référence vérifiable. Le lecteur ne sait pas quel texte ouvrir. | Code de la sécurité sociale, art. L114-2 ; CGI, art. 154 bis | « le socle légal : l'article 154 bis du CGI pour la déduction, et, pour les contrats d'assurance de groupe, l'article L114-2 du code de la sécurité sociale ». | phrase de présentation des trois références |
+
+**Synthèse P019** : 6 affirmations vérifiées, 1 à nuancer (formulation). **Note : 96/100.** Page exemplaire dans sa méthode : elle refuse d'afficher un plafond fiscal non daté, distingue déduction / obligation / contrat, et renvoie aux textes. La seule faiblesse est la présentation des références, qui gagnerait à être nettoyée.
+
+**Corrections prioritaires** : clarifier la phrase sur « l'article L114-2 du CGI ».
+
+### 3.10 P020 — Protection sociale — `/assurances/protection-sociale/`
+
+- **Thématique** : page pivot TNS / salariés, quatre piliers, calendrier d'un arrêt, financement.
+- **Public** : tout dirigeant et indépendant.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Quatre piliers (maladie, prévoyance, retraite, famille) ; PUMA sans durée minimale d'activité (art. L160-1 à L160-7) | **VÉRIFIÉ** | Aucun. | CSS, art. L160-1 à L160-7 ; ameli.fr | Aucune | section « Les quatre piliers » |
+| Prévision en trois étages : IJ après carence de 3 jours, maintien de salaire dès le 8e jour pour un an d'ancienneté, contrats de prévoyance | **VÉRIFIÉ** | Aucun. | Code du travail, art. L1226-1 ; ameli.fr | Aucune | idem |
+| Affiliation Agirc-Arrco obligatoire ; épargne volontaire en troisième pilier | **VÉRIFIÉ** | Aucun. | Agirc-Arrco | Aucune | idem |
+| Prestations familiales « selon les ressources et la situation », renvoi à mesdroitssociaux.gouv.fr | **VÉRIFIÉ** | Aucun : le portail cité est bien le simulateur public inter-régimes. | CAF ; mesdroitssociaux.gouv.fr | Aucune | idem |
+| Indépendant : 12 mois d'affiliation continue, IJ calculées sur trois années de revenus, pas d'AT/MP automatique, pas de maintien de salaire | **VÉRIFIÉ** | Aucun. | ameli.fr, fiches IJ ; CSS | Aucune | section « Qui couvre quoi » |
+| « maladie 2 — indemnités journalières » des indépendants : « 0,30 % dans la limite de trois fois le plafond annuel, soit 144 180 € en 2026 » | **INCORRECT** (ÉLEVÉE) | 0,50 % jusqu'à 5 PASS (240 300 €) pour les artisans, commerçants et libéraux non réglementés ; 0,30 % jusqu'à 3 PASS pour les libéraux CNAVPL. La page pivot du site propage donc la même erreur. | Urssaf, *Taux de cotisations AC-PLNR* (27 février 2026) | Idem P012. | section « Qui paie quoi » |
+| Cotisation maladie sur le revenu : « de 0 % sous 20 % du plafond annuel jusqu'aux taux supérieurs au-delà de trois fois ce plafond » | **À NUANCER** (MOYENNE) | Exact jusqu'à 3 PASS, mais le taux redescend ensuite à 6,5 % sur la fraction excédentaire. | Urssaf, *Réforme de l'assiette* ; *Taux AC-PLNR* | « … jusqu'à 8,5 % à 3 PASS, puis 6,5 % au-delà. » | idem |
+| Maintien de salaire « dans les durées maximales liées à l'ancienneté (de 60 à 180 jours selon la grille légale) » | **VÉRIFIÉ** | Aucun : la fourchette est exacte. | Code du travail, art. D1226-1 et D1226-2 | Aucune | section « Le calendrier d'un arrêt » |
+| Versements de la Sécurité sociale « en moyenne tous les 14 jours » | **VÉRIFIÉ** | Aucun. | ameli.fr | Aucune | idem |
+
+**Synthèse P020** : 7 affirmations vérifiées, 1 incorrecte, 1 à nuancer. **Note : 80/100.** Page de synthèse solide, qui hérite de l'erreur de taux propagée depuis les pages individuelles.
+
+**Corrections prioritaires** : corriger la maladie 2 (une seule correction à répercuter sur cinq pages).
+
+### 3.11 Tableau récapitulatif des anomalies du lot 02
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A17 | P012, P013, P014, P015, P020 | Cotisation « maladie 2 » donnée à 0,30 % jusqu'à 3 PASS, alors qu'elle est de 0,50 % jusqu'à 5 PASS (240 300 €) pour les artisans, commerçants et libéraux non réglementés | INCORRECT | **ÉLEVÉE** |
+| A18 | P013, P014 | Plafond des IJ indépendants donné à 3 PASS, alors qu'il est de 1 PASS pour les artisans et commerçants (IJ max 65,84 €/jour) | PARTIELLEMENT EXACT | **ÉLEVÉE** |
+| A19 | P015 | Gérant majoritaire de SARL présenté comme assimilé salarié (il est TNS ; le gérant minoritaire ou égalitaire est assimilé salarié) | INCORRECT | **ÉLEVÉE** |
+| A20 | P011 | Grandes entreprises « à partir de 500 salariés » (répétition de l'anomalie A02 de P007) | INCORRECT | **ÉLEVÉE** |
+| A21 | P011 | Statistiques ETI (5 400, 3 M de salariés, 30 % des investissements, 34 % des exportations) issues d'une publication de 2020 | OBSOLÈTE | MOYENNE |
+| A22 | P012, P013, P020 | Barème maladie 1 : « jusqu'à 8,5 % au-delà de 3 PASS », alors que le taux redescend à 6,5 % au-delà de 3 PASS | À NUANCER | MOYENNE |
+| A23 | P017 | Versement santé de 22,27 € présenté comme un montant annuel alors qu'il est mensuel et proratisé | PARTIELLEMENT EXACT | MOYENNE |
+| A24 | P013, P015 | ACRE décrite comme une exonération de cotisations maladie, alors qu'il s'agit d'une réduction d'un quart | À NUANCER | MOYENNE |
+| A25 | P011 | RC professionnelle présentée comme obligatoire pour « toute activité réglementée » | À NUANCER | MOYENNE |
+| A26 | P017, P018 | Dispense d'adhésion « depuis avril 2024 » pour les ayants droit d'un contrat collectif, sans référence vérifiable | NON VÉRIFIABLE | FAIBLE |
+| A27 | P018 | Références BOFiP (BOI-IR-BASE-20-50-20) et Service-Public F38214 non contrôlables en l'état | NON VÉRIFIABLE | FAIBLE |
+| A28 | P016 | Source retraite « vérifiée le 01/09/2023 » citée en décembre 2026 | À NUANCER | FAIBLE |
+| A29 | P012 | « Résilier une complémentaire individuelle en cours d'année » du fait de la CSS, non établi | PARTIELLEMENT EXACT | FAIBLE |
+| A30 | P019 | « Article L114-2 du Code général des impôts » : référence hybride et inexploitable | À NUANCER | FAIBLE |
+| A31 | P017 | Règle des deux contrats courts successifs (versement santé sur le premier seulement) non confirmée | À NUANCER | FAIBLE |
+
+### 3.12 Formulations corrigées prêtes à intégrer
+
+1. **P012 / P013 / P014 / P015 / P020 (maladie 2)** — « La cotisation « indemnités journalières » est de 0,50 % du revenu, dans la limite de 5 PASS (240 300 € en 2026), pour les artisans, commerçants, professions libérales non réglementées et gérants majoritaires. Les professions libérales relevant de la CNAVPL cotisent à 0,30 % dans la limite de 3 PASS (144 180 €). »
+2. **P013 / P014 (plafond des IJ)** — « Le revenu servant au calcul est plafonné au PASS pour les artisans et commerçants : l'indemnité journalière ne peut alors dépasser 65,84 € par jour en 2026. Pour les professions libérales, le plafond est de 3 PASS, soit 197,51 € par jour. »
+3. **P015 (statut du dirigeant)** — « Le dirigeant assimilé salarié — président de SAS, gérant minoritaire ou égalitaire de SARL, mandataire social assimilé — relève du régime des salariés. Le gérant majoritaire de SARL, lui, est travailleur non salarié et relève du régime des indépendants. »
+4. **P011 (seuil des grandes entreprises)** — « … et sert de pont entre les PME et les grandes entreprises, celles-ci employant 5 000 salariés ou plus, ou dépassant 1,5 milliard d'euros de chiffre d'affaires et 2 milliards de total de bilan. »
+5. **P011 (chiffres ETI)** — « Les ETI sont environ 7 000 en France selon les dernières données Insee disponibles ; en 2019, elles représentaient 30 % des investissements et 34 % du chiffre d'affaires à l'export. »
+6. **P012 / P013 / P020 (barème maladie 1)** — « 0 % jusqu'à 20 % du PASS, un taux progressif jusqu'à 8,5 % à 3 PASS, puis 6,5 % sur la fraction qui dépasse 3 PASS. »
+7. **P017 (versement santé)** — « Le montant de référence du versement santé est de 22,27 € par mois en 2026 (7,44 € en Alsace-Moselle), proratisé selon la durée du travail, auquel s'applique un coefficient de 105 % pour un CDI et de 125 % pour un CDD ou une mission. »
+8. **P013 / P015 (ACRE)** — « L'ACRE réduit d'un quart les cotisations maladie-maternité, indemnités journalières, retraite de base, allocations familiales et invalidité-décès pendant les douze premiers mois, pour un revenu inférieur ou égal à 75 % du PASS, puis de façon dégressive jusqu'à 1 PASS. »
+9. **P019 (références)** — « Le socle légal : l'article 154 bis du Code général des impôts pour la déduction des cotisations, et l'article L114-2 du Code de la sécurité sociale pour les contrats d'assurance de groupe. »
+
+### 3.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Urssaf, *Taux de cotisations — artisan, commerçant et profession libérale non réglementée* | Maladie 1 (0 % à 8,5 %), maladie 2 (0,50 % jusqu'à 5 PASS, soit 240 300 €), allocations familiales (0 à 3,10 %), CSG-CRDS, retraite complémentaire, invalidité-décès, ACRE | https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-ac-plnr.html | 27/02/2026 (page), consultée le 17/12/2026 |
+| Urssaf, *Réforme de l'assiette sociale et du barème des cotisations sociales* | Réforme LFSS 2024, abattement de 26 %, taux plein maladie 8,5 %, sortie à 6,5 % au-delà de 3 PASS, maladie 2 à 0,30 % / 3 PASS pour les libéraux CNAVPL | https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/reforme-cotisations-independants.html | 7 mai 2026 |
+| Urssaf, *Mettre en place une complémentaire frais de santé obligatoire* | Versement santé, montant de référence 22,27 € en 2026 (7,44 € Alsace-Moselle), coefficients 105 % / 125 %, dispenses d'adhésion | https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/complementaire-frais-sante.html | consulté le 17/12/2026 |
+| Arrêté du 8 janvier 2026 (NOR : TRSS2600881A), JO du 13 janvier 2026 | Fixation du montant de référence du versement santé pour 2026 | Journal officiel du 13 janvier 2026 | 13/01/2026 |
+| ameli.fr, *Arrêt de travail pour maladie : les indemnités journalières de l'artisan/commerçant* | 12 mois d'affiliation, 1/730e, carence 3 jours, versement tous les 14 jours, plafond 1 PASS et IJ maximale de 65,84 € | https://www.ameli.fr/assure/remboursements/indemnites-journalieres-maladie-maternite-paternite/arret-maladie-artisans-commercants | consulté le 17/12/2026 |
+| ameli.fr, *Arrêt de travail pour maladie ou accident : les indemnités journalières du professionnel libéral* | Plafond de 3 PASS pour les libéraux, IJ maximale de 197,51 € | https://www.ameli.fr/assure/remboursements/indemnites-journalieres-maladie-maternite-paternite/indemnites-journalieres-pour-maladie/arret-maladie-profession-liberale | consulté le 17/12/2026 |
+| Code du travail, art. L1226-1 et D1226-1 à D1226-5 | Maintien de salaire : 1 an d'ancienneté, 48 h, 8e jour, grille 60 à 180 jours (90 % puis deux tiers) | https://www.legifrance.gouv.fr (Code du travail) ; service-public.fr | 17/12/2026 |
+| Code de la sécurité sociale, art. L160-1 à L160-7 | Protection universelle maladie | https://www.legifrance.gouv.fr (CSS) | 17/12/2026 |
+| Code de la sécurité sociale, art. L911-7, D911-6, L911-7-1, D911-7, L871-1, R871-1 et R871-2 | Complémentaire santé obligatoire, 50 %, panier de soins, contrat responsable, dispenses | https://www.legifrance.gouv.fr (CSS) | 17/12/2026 |
+| complementaire-sante-solidaire.gouv.fr, *Présentation du droit* | CSS : gratuité ou participation maximale de 1 € par jour et par personne, montants selon l'âge | https://www.complementaire-sante-solidaire.gouv.fr/presentation-du-droit | consulté le 17/12/2026 |
+| economie.gouv.fr, *Tour de France des ETI* | 5 400 ETI, 3 millions de salariés, 30 % des investissements, 34 % des exportations ; définition ETI ; catégorie née de la LME d'août 2008 | https://www.economie.gouv.fr/tour-france-eti | page de 2020, consultée le 17/12/2026 |
+| Insee, *ETI en France* (Les entreprises en France) | 5 396 ETI en 2017, 3 037 milliers de salariés, 30,0 % des investissements, 33,8 % du CA à l'export | https://www.insee.fr/fr/statistiques/4255712 | consulté le 17/12/2026 |
+| Insee, Focus Ésane 2024 (via observatoire professionnel) | Ordre de grandeur 2024 : environ 7 146 ETI, 29,3 % des exportations, 26,9 % des investissements — **à reconfirmer sur insee.fr avant toute correction** | insee.fr (référence à confirmer) | 17/12/2026 |
+| Code général des impôts, art. 154 bis, 79 à 81 quater, 50-0 | Déduction Madelin, fiscalité des IJ, régime micro | https://www.legifrance.gouv.fr (CGI) | 17/12/2026 |
+| Loi n° 2019-486 du 22 mai 2019 (Pacte), art. 108 ; impots.gouv.fr | Fermeture des souscriptions Madelin retraite et PERP au 1er octobre 2020, création du PER | https://www.legifrance.gouv.fr ; impots.gouv.fr | 17/12/2026 |
+| Agirc-Arrco, *Alimentation des comptes de points* et *Comprendre ma retraite* | Compte de points unique depuis 2019, conversion à parité, points hors activité | agirc-arrco.fr | consulté le 17/12/2026 |
+
+*Remarque de méthode : les paramètres sociaux 2026 (PASS, taux, montants forfaitaires) ont été vérifiés sur les pages Urssaf et Ameli en vigueur, et non sur des valeurs antérieures. Deux sources commerciales ont été utilisées uniquement pour recouper des valeurs publiées par l'Urssaf ; aucune n'a servi à fonder une obligation.*
+
+### 3.14 Synthèse du lot 02
+
+**Périmètre contrôlé** : 10 pages, 83 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 59 | 71 % |
+| PARTIELLEMENT EXACT | 4 | 5 % |
+| INCORRECT | 7 | 8 % |
+| OBSOLÈTE | 1 | 1 % |
+| À NUANCER | 9 | 11 % |
+| NON VÉRIFIABLE | 3 | 4 % |
+
+**Note moyenne du lot : 81,8/100** (P011 72 · P012 78 · P013 74 · P014 78 · P015 72 · P016 94 · P017 86 · P018 88 · P019 96 · P020 80).
+
+**Ce que le lot révèle**
+
+1. **Une erreur unique, propagée sur cinq pages.** La cotisation « maladie 2 » à 0,30 % jusqu'à 3 PASS est la règle des seules professions libérales CNAVPL. Pour les artisans, commerçants et libéraux non réglementés — le public réel de ces pages — elle est de 0,50 % jusqu'à 5 PASS, soit un plafond de 240 300 € et non 144 180 €. Le site a donc à la fois sous-estimé le taux et sous-estimé de 40 % l'assiette maximale. Une correction unique, appliquée aux cinq pages, suffit à supprimer l'essentiel des anomalies du lot.
+2. **Le même défaut de régime explique l'erreur sur le plafond des IJ** : 1 PASS pour les artisans et commerçants (65,84 € par jour), 3 PASS pour les libéraux (197,51 €). La règle des 3 PASS, présentée comme générale, triple le plafond réel de la majorité des lecteurs.
+3. **Une erreur de statut, plus grave que les erreurs de chiffres** : le gérant majoritaire de SARL est classé parmi les assimilés salariés. C'est l'inverse de la règle. Un dirigeant concerné peut en déduire qu'il bénéficie du maintien de salaire et d'une couverture AT/MP automatique, qu'il n'a pas.
+4. **Les pages les plus fiables sont celles qui refusent les chiffres.** P019 (Madelin) n'affiche aucun plafond et atteint 96/100 ; P016, qui reprend la grille légale du maintien de salaire sans l'interpréter, atteint 94/100. À l'inverse, les pages qui recopient des barèmes atteignent 72 à 80 : le risque n'est pas dans le sujet, il est dans la reprise de paramètres sans vérification de régime.
+5. **Les paramètres récents sont bien maîtrisés.** La réforme de l'assiette (LFSS 2024, décret n° 2024-688, avril 2026), le PASS 2026, la CSG-CRDS à 9,70 %, les allocations familiales à 3,10 %, le versement santé à 22,27 € et la fermeture des contrats Madelin retraite au 1er octobre 2020 sont exacts et datés. Le problème n'est pas la veille documentaire : c'est la distinction entre deux régimes voisins.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P015 | Gérant majoritaire = TNS ; gérant minoritaire ou égalitaire = assimilé salarié | Corrige une erreur de statut qui fausse l'identification du régime de protection |
+| 2 | P012, P013, P014, P015, P020 | Maladie 2 : 0,50 % jusqu'à 5 PASS (SSI) / 0,30 % jusqu'à 3 PASS (CNAVPL) | Corrige le taux et l'assiette sur cinq pages d'un coup |
+| 3 | P013, P014 | Plafond des IJ : 1 PASS (artisans, commerçants) / 3 PASS (libéraux) | Rétablit un plafond d'indemnisation divisé par trois dans l'énoncé actuel |
+| 4 | P011 | 500 → 5 000 salariés | Supprime la répétition de l'erreur de P007 |
+| 5 | P011 | Actualiser et dater les statistiques ETI | Évite de présenter des données de 2019 comme actuelles |
+| 6 | P017 | 22,27 € par mois (et non par an) | Rétablit l'ordre de grandeur du versement santé |
+| 7 | P012, P013, P020 | Barème maladie 1 : 6,5 % au-delà de 3 PASS | Corrige la sortie du barème |
+
+**Suite** : lot 03 — P021 à P030 (épargne, retraite, PER, produits d'épargne). Aucune modification n'a été apportée au site à l'issue de ce lot.
