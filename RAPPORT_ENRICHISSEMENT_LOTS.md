@@ -698,7 +698,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 15 — Hébergement, restauration, formation, associations (P091–P095) : présenté le 18/12/2026
+## Lot 15 — Hébergement, restauration, formation, associations (P091–P095) : VALIDÉ LE 18/12/2026 (PR #35)
 
 **Périmètre** : 5 pages (hub hôtellerie-restauration, hôtel, restaurant, formation, associations), plan §Q, sources R61–R64.
 
@@ -732,3 +732,44 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 5/5 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 15** en double.
 
 **Capture** : section « Trois activités, trois régimes de responsabilité » de P091 (tableau et encadré sources), rendue correctement.
+
+---
+
+## Lot 16 — Services-conseil et e-commerce (P096–P100) : présenté le 18/12/2026
+
+**Périmètre** : 5 pages (hub services-conseil, consultant, freelance informatique, agence de communication, e-commerce), plan §R, sources R65–R68.
+
+**Mots : 3 599 → 6 902 (+92 %)**, 5/5 dans la cible (1 218 à 1 652 mots).
+
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P096 `/metiers/services-conseil/` | 963 | **1 543** | 6 → 7 |
+| P097 consultant | 586 | **1 240** | 6 → 7 |
+| P098 freelance informatique | 559 | **1 249** | 6 → 7 |
+| P099 agence de communication | 543 | **1 218** | 6 → 7 |
+| P100 e-commerce | 948 | **1 652** | 6 → 7 |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P096** : « Trois manières d'engager sa responsabilité quand on vend du conseil » (tableau information précontractuelle 1112-1 / exécution 1231-1 / traitement de données RGPD 28) + « Accéder à un système n'est pas traiter des données ».
+- **P097** : « La lettre de mission, ou la responsabilité mise par écrit » (1231-1, périmètre, livrables, limites, promesse de résultat implicite) + « Ce que le client doit vous dire » (1112-1, contraintes, données, décisions, interlocuteurs).
+- **P098** : « Données d'un client : le contrat qui doit précéder l'accès » (article 28 du RGPD, contenu du contrat, article 32, chaîne de notification) + « Ce qu'un incident révèle du contrat ».
+- **P099** : « Influence commerciale : le contrat écrit et la solidarité » (loi du 9 juin 2023, article 8, mentions, dispense par décret, solidarité) + « Ce que la loi impose de mentionner, et à qui » (article 5, article 4, article 9, ce que la solidarité ne remplace pas).
+- **P100** : « Ce qu'une boutique doit afficher avant la commande » (L221-5, L221-13) + « Les quatorze jours, et leurs cinq exceptions utiles » (tableau L221-18, L221-20, L221-28).
+
+**Correction de gabarit (style.css) — importante**
+En vérifiant la capture de P100, un défaut de mise en page est apparu : les sections `rich-section--copy` plaçaient le titre sur trois lignes de grille, si bien qu'à partir du **quatrième** bloc de contenu le paragraphe suivant basculait dans l'étroite colonne de gauche. Le défaut existait sur les pages enrichies des lots précédents (dès qu'une section comportait plus de deux paragraphes) et sur plusieurs pages d'origine.
+Correctif appliqué, sans toucher au contenu : le titre reste en colonne 1 et **tous les autres enfants de la section** sont contraints en colonne 2 (`.rich-section--copy h2 { grid-column: 1; grid-row: 1; }` et `.rich-section--copy > *:not(h2) { grid-column: 2; }`). Le rendu mobile (`display: block`) est inchangé.
+Vérifications après correctif : P100 (trois paragraphes), P075 (quatre paragraphes) et une section tableau affichent désormais un contenu continu dans la colonne de droite.
+
+**Garde-fous §R tenus**
+- **Aucun montant** : ni amende, ni seuil de rémunération de la loi influenceur, ni franchise.
+- **Rétractation** : quatorze jours réservés aux **consommateurs** ; le tableau rappelle que les exceptions supposent souvent **deux consentements distincts** et qu'une renonciation par avance est nulle.
+- **Influence commerciale** : la **seule** obligation d'assurance du texte (article 9) est réservée aux influenceurs établis **hors UE, EEE et Suisse** ; la solidarité de l'article 8 est présentée comme une répartition de responsabilité, jamais comme une couverture.
+- **RGPD** : le délai de 72 heures de notification est attribué au **responsable de traitement** (article 33) ; le prestataire doit notifier sans délai injustifié.
+- **Conseil** : aucune obligation de résultat généralisée ; la responsabilité se lit dans le périmètre écrit de la mission.
+
+**FAQ** : 6 → 7 sur les cinq pages, HTML et JSON-LD vérifiés ; `details` = 7 partout.
+
+**Contrôles** : 5/5 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 16** en double.
+
+**Captures** : avant/après correctif sur la section « Ce qu'une boutique doit afficher avant la commande » de P100, puis contrôle sur P075 et sur une section tableau.

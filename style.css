@@ -1802,7 +1802,13 @@ h3 {
 }
 
 .rich-section--copy h2 {
-  grid-row: 1 / span 3;
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+}
+
+.rich-section--copy > *:not(h2) {
+  grid-column: 2;
 }
 
 .rich-section--copy .rich-lead {
