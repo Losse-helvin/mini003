@@ -900,8 +900,8 @@ Pages du lot : P021 `/assurances/epargne-retraite/`, P022 `/assurances/epargne-r
 
 | Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
 |---|---|---|---|---|---|
-| Déclaration de sinistre : « délai contractuel qui ne peut jamais être inférieur à cinq jours ouvrés — et à deux jours ouvrés en cas de vol » (art. L113-2, version en vigueur depuis le 1er avril 2018) | **VÉRIFIÉ** | Aucun : la rédaction et la date de version sont exactes. | Code des assurances, art. L113-2, 3° | Aucune | section « Déclarer un sinistre » |
-| Aggravation du risque : déclaration dans les quinze jours de la connaissance des faits, par lettre recommandée | **VÉRIFIÉ** | Aucun : article L113-2, 4°. | Code des assurances, art. L113-2, 4° | Aucune | idem |
+| Déclaration de sinistre : « délai contractuel qui ne peut jamais être inférieur à cinq jours ouvrés — et à deux jours ouvrés en cas de vol » (art. L113-2, version en vigueur depuis le 1er avril 2018) | **VÉRIFIÉ** | Aucun : la rédaction et la date de version sont exactes. | Code des assurances, art. L113-2, 4° | Aucune | section « Déclarer un sinistre » |
+| Aggravation du risque : déclaration dans les quinze jours de la connaissance des faits, par lettre recommandée | **VÉRIFIÉ** | Aucun : article L113-2, 3°. | Code des assurances, art. L113-2, 3° | Aucune | idem |
 | « Sans les quatre, la déchéance ne tient pas » | **À NUANCER** (FAIBLE) | La déchéance pour déclaration tardive suppose **trois** conditions : clause expresse et limitative, préjudice démontré pour l'assureur, absence de cas fortuit ou de force majeure. Le mot « quatre » est soit une coquille, soit une allusion à une liste implicite que le lecteur ne peut pas reconstituer. | Code des assurances, art. L113-2, al. final | « La déchéance n'est acquise que si le contrat prévoit une clause expresse et limitative, si l'assureur prouve un préjudice et si le retard ne résulte ni d'un cas fortuit ni d'une force majeure. » | idem |
 | Prescription : « deux ans à compter de l'événement (article L114-1) » | **VÉRIFIÉ** | Aucun sur le délai ; pour les garanties de responsabilité, le point de départ est toutefois la réclamation du tiers ou le refus de garantie, ce que la page ne précise pas. | Code des assurances, art. L114-1 | Ajouter la précision du point de départ pour les garanties de responsabilité. | idem |
 | « une réclamation écrite adressée à l'assureur interrompt la prescription (article L114-2) » | **À NUANCER** (MOYENNE) | L'article L114-2 exige une **lettre recommandée avec accusé de réception** (ou un envoi recommandé électronique). Une réclamation « écrite » ordinaire n'interrompt pas la prescription : en l'état, la phrase peut faire perdre un droit. | Code des assurances, art. L114-2 | « L'envoi d'une lettre recommandée avec accusé de réception (ou d'un envoi recommandé électronique) à l'assureur interrompt la prescription. » | idem |
@@ -921,7 +921,7 @@ Pages du lot : P021 `/assurances/epargne-retraite/`, P022 `/assurances/epargne-r
 
 | Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
 |---|---|---|---|---|---|
-| « L'article L113-2 parle de "circonstances nouvelles" : obligation de l'assuré, quinze jours à compter de la connaissance des faits, par lettre recommandée » | **VÉRIFIÉ** | Aucun : conforme à l'article L113-2, 4°. | Code des assurances, art. L113-2 | Aucune | section « Les situations à décrire » |
+| « L'article L113-2 parle de "circonstances nouvelles" : obligation de l'assuré, quinze jours à compter de la connaissance des faits, par lettre recommandée » | **VÉRIFIÉ** | Aucun : conforme à l'article L113-2, 3°. | Code des assurances, art. L113-2, 3° | Aucune | section « Les situations à décrire » |
 | Déchéance possible « seulement si l'assureur démontre le cas complet prévu par la loi : clause expresse en caractères très apparents, préjudice prouvé, absence de cas fortuit ou de force majeure » | **VÉRIFIÉ** | Aucun : les trois conditions sont correctement énoncées — à l'inverse de P027 qui parle de « quatre ». | Code des assurances, art. L113-2 | Aucune | idem |
 | « Votre prime et vos garanties actuelles restent en vigueur jusqu'à la réponse de l'assureur » | **VÉRIFIÉ** | Aucun : la déclaration de circonstances nouvelles n'entraîne pas, à elle seule, modification du contrat. | Code des assurances, art. L113-4 | Aucune | idem |
 | Ne pas confondre RC exploitation et assurance perte d'exploitation | **VÉRIFIÉ** | Aucun : distinction exacte. | Code des assurances | Aucune | section dédiée |
@@ -1637,3 +1637,252 @@ Pages du lot : P041 `/assurances/construction/`, P042 `…/construction/decennal
 | 5 | P043 | Retirer la mention de version de 2008 | Crédibilité |
 
 **Suite** : lot 06 — P051 à P060. Ce sera la première série de pages « métiers » (activités et professions), où le risque est de généraliser à une catégorie entière une règle qui ne vaut que pour une profession. Aucune modification n'a été apportée au site à l'issue de ce lot.
+
+---
+
+## 7. LOT 06 — P051 à P060 (changer d'assurance, obligations, prix, prévention)
+
+Pages du lot : P051 `/besoins/`, P052 `…/changer-assurance-professionnelle/`, P053 `…/assurance-apres-resiliation/`, P054 `…/renouvellement-assurance-professionnelle/`, P055 `…/assurance-multi-etablissements/`, P056 `/conseils/`, P057 `…/assurances-obligatoires/`, P058 `…/prix-assurance-pro/`, P059 `…/rc-pro-ou-multirisque/`, P060 `…/prevention-risques/`.
+
+**Point de méthode propre à ce lot** : le lot 01 avait relevé une anomalie CRITIQUE sur la résiliation infra-annuelle (A03), en reprochant au site de la présenter comme un droit général. Ce lot contrôle si la correction a été faite. Elle l'a été, et de façon remarquable : les pages distinguent désormais la loi Hamon (réservée aux particuliers), la loi Chatel (information annuelle), le droit commun de l'article L113-12 et le nouveau droit ouvert aux PME par la loi du 26 mai 2026 — avec, pour ce dernier, la mention explicite que le décret d'application n'est pas publié. Trois séries de textes ont été relues : les articles L113-12 à L113-15-2-1, les articles R250-1 à R250-6 sur le Bureau central de tarification, et les articles 991 et 1001 du CGI sur la taxe sur les conventions d'assurance.
+
+### 7.1 P051 — Besoins (page pivot) — `/besoins/`
+
+- **Thématique** : changer, renouveler ou résilier — les trois calendriers.
+- **Public** : dirigeants et indépendants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L113-12 : résiliation à l'expiration d'un délai d'un an, notification au moins deux mois avant l'échéance, délai compté à partir du cachet de la poste | **VÉRIFIÉ** | Aucun : les deux éléments du texte (préavis de deux mois et point de départ à l'envoi) sont exacts. | Code des assurances, art. L113-12 et L113-14 | Aucune | section résiliation |
+| « Un contrat souscrit à des fins professionnelles suit cette même règle, et l'assureur dispose du même droit dans les mêmes conditions » | **VÉRIFIÉ** | Aucun : l'article L113-12 prévoit expressément la symétrie pour les contrats souscrits à des fins professionnelles. | Code des assurances, art. L113-12 | Aucune | idem |
+| « L'article L113-15-2 réserve la résiliation infra-annuelle aux contrats couvrant des personnes physiques en dehors de leurs activités professionnelles, dans les branches fixées par l'article R113-11 : automobile, habitation, assurances affinitaires, complémentaire santé » | **VÉRIFIÉ** | Aucun : les quatre catégories du R113-11 sont exactement celles citées. C'est la correction de l'anomalie A03 du lot 01. | Code des assurances, art. L113-15-2 et R113-11 | Aucune | section loi Hamon |
+| L113-15-1 (loi Chatel) : rappel de la date limite de dénonciation avec l'avis d'échéance, pour les contrats à tacite reconduction des particuliers | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-15-1 | Aucune | idem |
+| « Une notification tardive laisse le contrat se reconduire : la prime reste due pour la période courue, et la résiliation ne prend effet qu'à l'échéance suivante, sauf accord de l'assureur » | **VÉRIFIÉ** | Aucun : conséquence contractuelle exacte. | Code des assurances, art. L113-12 | Aucune | idem |
+| « La réforme du 26 mai 2026 a ouvert aux microentreprises et PME un droit de résiliation après un an pour certains contrats de biens professionnels (article L113-15-2-1), mais son entrée en application attend un décret en Conseil d'État : rien ne peut donc être invoqué avant sa parution » | **VÉRIFIÉ** | Aucun, et c'est la mention la plus difficile à écrire correctement : l'article L113-15-2-1 existe depuis le 28 mai 2026, il vise les microentreprises et PME au sens de l'article 51 de la loi de 2008, il est subordonné à un décret qui fixe la liste des contrats exclus et ses modalités, et il ne s'applique qu'aux contrats conclus ou reconduits après publication. Tout est exact. | Code des assurances, art. L113-15-2-1 ; loi n° 2026-403 du 26 mai 2026, art. 30, III.A | Aucune | section réforme 2026 |
+| « Un même mot, "changer", recouvre trois calendriers : deux mois avant l'échéance, dans les jours qui suivent un changement d'activité, ou **dans les quinze jours d'un refus** quand il s'agit d'une assurance obligatoire » | **À NUANCER** (FAIBLE) | Les quinze jours ne sont pas un délai de résiliation mais celui de la **saisine du Bureau central de tarification** après un refus (article R250-2), sous peine d'irrecevabilité. Placé dans une liste de « calendriers de changement », le chiffre laisse croire qu'il s'agit d'une faculté de résiliation. | Code des assurances, art. R250-2 | « … ou, en cas de refus sur une assurance obligatoire, dans les quinze jours pour saisir le Bureau central de tarification (article R250-2). » | idem |
+
+**Synthèse P051** : 6 affirmations vérifiées, 1 à nuancer. **Note : 92/100.** La page corrige l'erreur la plus grave relevée au lot 01 et va jusqu'à signaler que le nouveau droit des PME n'est pas encore applicable.
+
+**Corrections prioritaires** : préciser la nature du délai de quinze jours (saisine du BCT).
+
+### 7.2 P052 — Changer d'assurance professionnelle — `/besoins/changer-assurance-professionnelle/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L113-12 : droit minimal de résiliation à l'expiration d'un délai d'un an, préavis de deux mois, symétrie pour les contrats professionnels | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-12 | Aucune | section droit commun |
+| « Une police peut prévoir un préavis plus court, jamais un droit moindre pour l'assuré » | **VÉRIFIÉ** | Aucun : le texte fixe un plancher de protection, la clause ne peut que l'améliorer. | Code des assurances, art. L113-12 | Aucune | idem |
+| « Depuis la réforme du 26 mai 2026, un préavis spécifique de six mois s'applique lorsque l'assuré est une collectivité territoriale ou un groupement de collectivités » | **NON VÉRIFIABLE** (FAIBLE) | Cette disposition n'a pas pu être retrouvée dans les textes consultés au cours de ce lot. Le chiffre est précis et sort du champ habituel de la page (entreprises) : s'il est inexact, il est d'autant plus visible. | Code des assurances (à vérifier) | Reconfirmer sur Légifrance, ou retirer la mention. | section exceptions |
+| Loi Hamon : effet un mois après réception de la notification, solde de prime remboursé sous trente jours | **VÉRIFIÉ** | Aucun, pour les contrats entrant dans son champ. | Code des assurances, art. L113-15-2 | Aucune | section Hamon |
+| Loi Chatel : vingt jours pour dénoncer si l'avis arrive moins de quinze jours avant la date limite ; résiliation à tout moment si aucun avis n'a été adressé | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-15-1 | Aucune | idem |
+| L113-15-2-1 : microentreprises et PME, après un an, contrats couvrant les dommages directs aux biens à usage professionnel, exclusion par décret, effet un mois, remboursement sous trente jours, application après publication du décret, contrats tacitement reconductibles seulement | **VÉRIFIÉ** | Aucun : la description est fidèle, y compris la restriction aux contrats tacitement reconductibles et le renvoi au décret. | Code des assurances, art. L113-15-2-1 | Aucune | section réforme 2026 |
+| « Le délai de résiliation court à partir de la date figurant sur le cachet de la poste ou de la date d'expédition de la notification électronique » | **VÉRIFIÉ** | Aucun : c'est la lettre de l'article L113-12. | Code des assurances, art. L113-12 | Aucune | section calendrier |
+
+**Synthèse P052** : 6 affirmations vérifiées, 1 non vérifiable. **Note : 93/100.** Page de pédagogie très solide sur un sujet où presque tous les sites mélangent Hamon, Chatel et droit commun. Seul point à trancher : la mention des collectivités territoriales.
+
+**Corrections prioritaires** : vérifier ou retirer le préavis de six mois.
+
+### 7.3 P053 — Assurance après résiliation — `/besoins/assurance-apres-resiliation/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L212-1 (version issue de la loi du 26 mai 2026) : refus après demande de souscription d'une RC automobile → saisine du Bureau central de tarification | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L212-1 | Aucune | section BCT |
+| « Depuis cette réforme, le refus doit mentionner cette possibilité et préciser les modalités de saisine » | **VÉRIFIÉ** | Aucun : obligation insérée par la loi n° 2026-403 dans les sept articles ouvrant le recours au BCT, en vigueur depuis le 28 mai 2026. | Loi n° 2026-403, art. 30 ; Code des assurances, art. L212-1, L243-4, L252-1 | Aucune | idem |
+| « Le même mécanisme existe en matière de construction (article L243-4) et de responsabilité civile médicale (article L252-1), **où deux refus sont exigés** » | **À NUANCER** (MOYENNE) | Le renvoi aux deux articles est exact, mais la condition de deux refus ne vaut que pour la RC médicale (et pour les catastrophes naturelles, article L125-6). En construction, un seul refus suffit : l'article R250-2 ne range pas l'article L243-4 parmi ceux qui exigent le dernier assureur sollicité. La page ajoute donc une condition qui n'existe pas. | Code des assurances, art. L243-4 et L252-1 ; art. R250-2 | « … et en responsabilité civile médicale (article L252-1), où deux refus sont exigés — un seul suffit en construction (article L243-4). » | idem |
+| Saisine dans les quinze jours du refus sous peine d'irrecevabilité ; demande d'assurance adressée par LRAR ou envoi recommandé électronique au siège de l'assureur ; silence valant refus au-delà de quinze jours, ou de quarante-cinq jours en construction et en RC médicale | **VÉRIFIÉ** | Aucun : c'est exactement l'article R250-2, y compris les deux délais de silence (15 et 45 jours). | Code des assurances, art. R250-2 | Aucune | idem |
+| « Un assureur qui maintiendrait son refus après fixation de la prime par le bureau s'exposerait aux sanctions prévues par la réglementation » | **VÉRIFIÉ** | Aucun : l'entreprise qui persiste est réputée ne plus fonctionner conformément à la réglementation et encourt des sanctions, y compris le retrait d'agrément. | Code des assurances, art. L212-3 | Aucune | idem |
+| L113-9 : mauvaise foi non établie → pas de nullité, indemnité réduite au prorata de la prime payée, possibilité pour l'assureur de maintenir moyennant surprime ou de résilier après notification | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-9 | Aucune | section déclaration |
+| « Le rôle du bureau central de tarification est de fixer la prime — et éventuellement la franchise — moyennant laquelle l'assureur sollicité est tenu de garantir le risque » | **VÉRIFIÉ** | Aucun : rôle exclusif du BCT, correctement délimité. | Code des assurances, art. L212-1 et L243-4 | Aucune | FAQ |
+
+**Synthèse P053** : 6 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** Page très utile après une résiliation, avec un exposé du BCT plus complet que la moyenne. La réserve sur les deux refus est la seule erreur de fond du lot.
+
+**Corrections prioritaires** : corriger la condition des deux refus en construction.
+
+### 7.4 P054 — Renouvellement — `/besoins/renouvellement-assurance-professionnelle/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L113-12 : résiliation à l'expiration d'un délai d'un an, préavis de deux mois, délai à partir du cachet de la poste ou de l'expédition électronique | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-12 | Aucune | section échéance |
+| L113-15-1 : avis rappelant la date limite, vingt jours si l'avis est tardif, résiliation à tout moment après reconduction si aucun avis | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-15-1 | Aucune | idem |
+| « Un contrat professionnel ne bénéficie pas des mécanismes de l'article L113-15-1, réservés aux personnes physiques hors activité professionnelle » | **VÉRIFIÉ** | Aucun : c'est la limite exacte du texte, et la page en tire la bonne conséquence pratique. | Code des assurances, art. L113-15-1 | Aucune | idem |
+| L121-1 : contrat d'indemnité, l'indemnité ne peut dépasser la valeur de la chose au moment du sinistre | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L121-1 | Aucune | section valeurs |
+| L113-2, 3° : circonstances nouvelles déclarées par lettre recommandée ou envoi recommandé électronique dans les quinze jours de la connaissance | **VÉRIFIÉ** | Aucun : la numérotation est exacte (3° pour les circonstances nouvelles, 4° pour l'avis de sinistre). | Code des assurances, art. L113-2, 3° | Aucune | idem |
+
+**Synthèse P054** : 5 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page sobre et exacte, qui a le mérite de rappeler que l'avis d'échéance n'est pas une confirmation automatique des nouveaux risques.
+
+**Corrections prioritaires** : aucune.
+
+### 7.5 P055 — Multi-établissements — `/besoins/assurance-multi-etablissements/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| La déclaration du risque et des circonstances nouvelles est une obligation de l'assuré (L113-2) | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-2 | Aucune | section déclaration |
+| Une nouvelle adresse doit être signalée dès qu'elle est connue, sans attendre le renouvellement, dans les quinze jours et par écrit | **VÉRIFIÉ** | Aucun : application exacte du 3° de l'article L113-2. | Code des assurances, art. L113-2, 3° | Aucune | idem |
+| L113-8 et L113-9 : nullité si l'inexactitude intentionnelle change l'objet du risque ou l'opinion de l'assureur ; réduction proportionnelle sinon | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-8 et L113-9 | Aucune | idem |
+| « Un site n'est couvert que s'il est décrit » ; entre la signature du bail et le premier jour d'exploitation, les biens présents méritent une vérification | **VÉRIFIÉ** | Aucun : conseil exact, qui correspond à une source réelle de sinistres non garantis. | Conditions du contrat | Aucune | section sites |
+| Les sites sans activité mais conservés (entrepôt, atelier, local vacant) ne doivent pas être laissés dans l'ombre | **VÉRIFIÉ** | Aucun. | Conditions du contrat | Aucune | idem |
+
+**Synthèse P055** : 5 affirmations vérifiées, aucune erreur. **Note : 92/100.** Page utile et sans faute : elle traite le cas très concret de l'entreprise qui grandit plus vite que son contrat.
+
+**Corrections prioritaires** : aucune.
+
+### 7.6 P056 — Conseils (page pivot) — `/conseils/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L112-2 : remise avant souscription d'une fiche d'information sur le prix et les garanties, d'un projet de contrat ou d'une notice, avec exclusions, obligations de l'assuré, loi applicable, modalités de réclamation et médiation | **VÉRIFIÉ** | Aucun : le contenu de l'obligation précontractuelle est correctement résumé. | Code des assurances, art. L112-2 | Aucune | section documents |
+| « Pour les garanties de responsabilité, une fiche décrit en plus leur fonctionnement dans le temps » | **VÉRIFIÉ** | Aucun : exigence propre aux garanties « base réclamation », correctement identifiée. | Code des assurances, art. L112-2 | Aucune | idem |
+| L4121-1 : l'employeur prend les mesures nécessaires pour protéger la santé physique et mentale ; L4121-2 : neuf principes de prévention | **VÉRIFIÉ** | Aucun : le nombre de principes et leur logique sont exacts. | Code du travail, art. L4121-1 et L4121-2 | Aucune | section prévention |
+| Le document unique (R4121-1) et le plan de prévention (R4512-2) dès qu'une entreprise extérieure intervient | **VÉRIFIÉ** | Aucun. | Code du travail, art. R4121-1 et R4512-2 | Aucune | idem |
+| L211-1 pour la RC automobile ; L133-3 et L133-6 du Code de commerce pour le transport | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L211-1 ; Code de commerce, art. L133-3 et L133-6 | Aucune | section obligations |
+| « Les articles L113-15-1 et L113-15-2 visent les personnes physiques en dehors de leur activité professionnelle, et un contrat d'entreprise relève de la durée et du préavis fixés par la police, dans le cadre de l'article L113-12 » | **VÉRIFIÉ** | Aucun : c'est la bonne articulation, répétée sans erreur d'une page à l'autre du lot. | Code des assurances, art. L113-12, L113-15-1 et L113-15-2 | Aucune | FAQ |
+
+**Synthèse P056** : 6 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page de hub qui sert de table des matières rigoureuse : chaque renvoi correspond à un texte identifié.
+
+**Corrections prioritaires** : aucune.
+
+### 7.7 P057 — Assurances obligatoires — `/conseils/assurances-obligatoires/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Sur un chantier, l'entrepreneur doit justifier de sa garantie décennale, mais c'est le maître d'ouvrage qui doit souscrire l'assurance dommages-ouvrage : deux obligations voisines, deux débiteurs différents, et deux preuves différentes » | **VÉRIFIÉ** | Aucun : c'est la distinction L241-1 / L242-1, exactement posée. | Code des assurances, art. L241-1 et L242-1 | Aucune | section chantier |
+| « Une entreprise de nettoyage qui intervient chez un client n'est pas soumise, du seul fait de cette intervention, à une obligation légale de responsabilité civile professionnelle ; une entreprise qui fait circuler un utilitaire, elle, l'est au titre de l'assurance automobile » | **VÉRIFIÉ** | Aucun : la page refuse explicitement de généraliser une obligation d'activité à toutes les professions, et donne le contre-exemple exact du véhicule. | Code des assurances, art. L211-1 ; Service-Public Entreprendre, F37365 | Aucune | idem |
+| « Hors ces cas, la loi n'impose ni une responsabilité civile professionnelle générale, ni une garantie des dommages aux biens, ni un plafond universel » | **VÉRIFIÉ** | Aucun : c'est la formulation la plus juste possible de l'absence d'obligation générale. | Service-Public Entreprendre, F37365 | Aucune | idem |
+| Article 1103 du Code civil : la clause d'assurance d'un marché a la même force que ses autres stipulations | **VÉRIFIÉ** | Aucun. | Code civil, art. 1103 | Aucune | section contrat |
+| Article 1231-1 : responsabilité du débiteur qui n'exécute pas, sauf force majeure ; le client peut réclamer des dommages et intérêts, en plus des pénalités contractuelles | **VÉRIFIÉ** | Aucun. | Code civil, art. 1231-1 | Aucune | idem |
+| « Le devoir de conseil du distributeur, qui doit préciser par écrit les exigences et besoins du souscripteur et les raisons de son conseil (article L521-4) » | **VÉRIFIÉ** | Aucun : l'article impose bien une formalisation écrite du conseil, que la page présente correctement comme un document de preuve et non comme un substitut à la déclaration du client. | Code des assurances, art. L521-4 | Aucune | idem |
+
+**Synthèse P057** : 6 affirmations vérifiées, aucune erreur. **Note : 95/100.** La meilleure page du lot, et probablement l'une des plus utiles du site : elle répond à la question « suis-je obligé de m'assurer ? » par « non pour l'activité en général, oui pour tel véhicule, tel chantier, telle prise en charge ». C'est exactement la distinction que l'audit vérifie partout.
+
+**Corrections prioritaires** : aucune.
+
+### 7.8 P058 — Prix de l'assurance professionnelle — `/conseils/prix-assurance-pro/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article 991 du CGI : toute convention d'assurance est soumise à une taxe annuelle et obligatoire, due par l'assureur et liquidée par lui, sur les sommes stipulées à son profit et leurs accessoires | **VÉRIFIÉ** | Aucun : la page a le mérite de dire que la taxe est incluse dans la prime et due par l'assureur, ce qui évite de la présenter comme un coût caché du client. | CGI, art. 991 | Aucune | section taxes |
+| Article 1001 du CGI : 9 % par défaut, 12 % pour l'incendie de biens professionnels et les pertes d'exploitation, 18 %, 15 % ou 33 % selon les véhicules, 13,4 % en protection juridique | **VÉRIFIÉ** | Aucun sur les taux : la grille est exacte (9 % au 6° ; 12 % au 1° b et au 2° b ; 18 % au 5° bis ; 15 % au 5° quater pour les utilitaires de plus de 3,5 t ; 33 % pour la RC automobile obligatoire des autres véhicules ; 13,4 % au 5° ter). Une seule réserve de lecture : le 18 % vise les garanties **non obligatoires** des véhicules, le 33 % la couverture obligatoire des véhicules ordinaires — la page dit « selon les véhicules », ce qui est vrai mais moins précis que le texte. | CGI, art. 1001 ; BOFiP, BOI-TCAS-ASSUR-30-10-40 | Préciser la répartition 18 % / 33 %. | idem |
+| L112-2 : document chiffré sur le prix et les garanties avant la signature, avec projet de police ou notice | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L112-2 | Aucune | section documents |
+| « Les obligations d'information et de conseil des articles L521-2 à L521-4 ne s'appliquent pas aux contrats couvrant les risques de l'article L111-6, dits grands risques, ni aux traités de réassurance » | **VÉRIFIÉ** | Aucun : exclusion de périmètre correctement signalée, ce qui est rare dans les pages « prix ». | Code des assurances, art. L111-6 et L521-2 à L521-4 | Aucune | idem |
+| Absence de tout tarif ou de toute fourchette de prime ; la page annonce « comprendre les critères qui influencent le coût sans tarif inventé » | **VÉRIFIÉ** | Aucun : choix éditorial qui protège la fiabilité, et la page le dit explicitement. | — (méthode) | Aucune | introduction |
+
+**Synthèse P058** : 5 affirmations vérifiées, aucune erreur. **Note : 94/100.** Page fiscale réussie : citer l'article 1001 du CGI avec cinq taux justes et refuser de donner un prix est un exercice que très peu de sites d'assurance tentent.
+
+**Corrections prioritaires** : préciser la répartition entre le 18 % et le 33 %.
+
+### 7.9 P059 — RC pro ou multirisque — `/conseils/rc-pro-ou-multirisque/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article 1231-1 : dommages et intérêts en cas d'inexécution ou de retard, sauf force majeure | **VÉRIFIÉ** | Aucun. | Code civil, art. 1231-1 | Aucune | section responsabilité |
+| Article 1240 : « tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer » | **VÉRIFIÉ** | Aucun : citation littérale, dans la numérotation issue de la réforme de 2016. | Code civil, art. 1240 | Aucune | idem |
+| Prescription de droit commun : cinq ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits (article 2224) | **VÉRIFIÉ** | Aucun. | Code civil, art. 2224 | Aucune | idem |
+| L121-1 : contrat d'indemnité, plafond à la valeur de la chose, clause de quote-part et franchise | **VÉRIFIÉ** | Aucun : les deux aménagements (rester son propre assureur, déduction fixée d'avance) sont bien distingués. | Code des assurances, art. L121-1 | Aucune | section biens |
+| « La RC ne rembourse pas un bien de l'entreprise : elle prend en charge, dans la limite d'un plafond, le dommage causé à un tiers dont l'entreprise doit répondre » | **VÉRIFIÉ** | Aucun : c'est la distinction fondatrice entre les deux familles de garanties. | Code des assurances | Aucune | idem |
+
+**Synthèse P059** : 5 affirmations vérifiées, aucune erreur. **Note : 94/100.** Page de clarification conceptuelle, courte et juste, qui rend service avant toute comparaison d'offres.
+
+**Corrections prioritaires** : aucune.
+
+### 7.10 P060 — Prévention des risques — `/conseils/prevention-risques/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L4121-1 : l'employeur prend les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des travailleurs | **VÉRIFIÉ** | Aucun. | Code du travail, art. L4121-1 | Aucune | section obligation |
+| R4121-1 : transcription des résultats de l'évaluation dans le document unique, inventaire par unité de travail, y compris les risques liés aux ambiances thermiques | **VÉRIFIÉ** | Aucun, y compris la mention des ambiances thermiques ajoutée par le décret de 2022. | Code du travail, art. R4121-1 | Aucune | section document unique |
+| R4121-2 : mise à jour au moins annuelle dans les entreprises d'au moins onze salariés, lors de tout aménagement important, et lorsqu'une information supplémentaire est portée à la connaissance de l'employeur | **VÉRIFIÉ** | Aucun : les trois cas sont ceux du texte. | Code du travail, art. R4121-2 | Aucune | idem |
+| L4121-3-1 : document et versions successives tenus à disposition des travailleurs et anciens travailleurs pendant une durée qui ne peut être inférieure à quarante ans | **VÉRIFIÉ** | Aucun : la durée de quarante ans est exacte et souvent ignorée. | Code du travail, art. L4121-3-1 | Aucune | idem |
+| « Juillet 2023 pour les entreprises d'au moins cent cinquante salariés, puis selon des dates fixées par décret » (dématérialisation du document unique) | **À NUANCER** (FAIBLE) | Le calendrier est resté vague alors qu'il est connu : 1er juillet 2023 pour les entreprises d'au moins 150 salariés, 1er juillet 2024 pour celles d'au moins 11 salariés. Renvoyer à un décret futur donne l'impression que la seconde échéance n'est pas encore fixée. | Code du travail, art. L4121-3-1 et R4121-3-1 s. | « 1er juillet 2023 pour les entreprises d'au moins 150 salariés et 1er juillet 2024 pour celles d'au moins 11 salariés. » | idem |
+| R4512-2 : inspection commune des lieux, installations et matériels avant exécution, puis analyse commune des risques d'interférence | **VÉRIFIÉ** | Aucun. | Code du travail, art. R4512-2 | Aucune | section coactivité |
+| Plan de prévention écrit : dès que l'opération atteint 400 heures de travail prévisible sur une période inférieure ou égale à douze mois, ou quelle que soit la durée pour les travaux dangereux figurant sur la liste fixée par arrêté | **VÉRIFIÉ** | Aucun : seuil, période de référence et exception des travaux dangereux sont exacts. | Code du travail, art. R4512-7 s. | Aucune | idem |
+| R4512-7 : contenu minimal du plan de prévention (phases dangereuses, moyens de prévention, adaptation des matériels, instructions, premiers secours, participation des travailleurs) | **VÉRIFIÉ** | Aucun. | Code du travail, art. R4512-7 | Aucune | idem |
+
+**Synthèse P060** : 7 affirmations vérifiées, 1 à nuancer. **Note : 93/100.** Page dense et exacte sur le droit de la prévention, y compris des points rarement traités (les quarante ans de conservation, le seuil de 400 heures).
+
+**Corrections prioritaires** : préciser les deux dates de dématérialisation.
+
+### 7.11 Tableau récapitulatif des anomalies du lot 06
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A60 | P051 | Délai de quinze jours présenté comme un « calendrier de changement » alors qu'il s'agit du délai de saisine du BCT | À NUANCER | FAIBLE |
+| A61 | P053 | « Deux refus exigés » étendus à l'assurance construction, alors qu'un seul refus suffit (les deux refus valent pour la RC médicale et les catastrophes naturelles) | À NUANCER | MOYENNE |
+| A62 | P060 | Dématérialisation du document unique : dates renvoyées à un décret alors que les échéances de 2023 et 2024 sont connues | À NUANCER | FAIBLE |
+| A63 | P052 | Préavis de six mois pour les collectivités territoriales, non retrouvé dans les textes consultés | NON VÉRIFIABLE | FAIBLE |
+
+**Aucune anomalie INCORRECT ou OBSOLÈTE dans ce lot.**
+
+### 7.12 Formulations corrigées prêtes à intégrer
+
+1. **P051** — « … ou, en cas de refus opposé sur une assurance obligatoire, dans les quinze jours pour saisir le Bureau central de tarification (article R250-2 du Code des assurances). »
+2. **P053** — « Le même mécanisme existe en construction (article L243-4) et en responsabilité civile médicale (article L252-1), où deux refus sont exigés — un seul refus suffit en construction. »
+3. **P058** — « 18 % pour les garanties non obligatoires des véhicules terrestres à moteur, 15 % pour les utilitaires de plus de 3,5 tonnes, 33 % pour la couverture obligatoire des autres véhicules. »
+4. **P060** — « Dématérialisation du document unique : 1er juillet 2023 pour les entreprises d'au moins 150 salariés, 1er juillet 2024 pour celles d'au moins 11 salariés. »
+5. **P052** — Vérifier le préavis de six mois applicable aux collectivités territoriales ; à défaut, supprimer la phrase.
+
+### 7.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Code des assurances, art. L113-2 | Quatre obligations de l'assuré : prime, réponse aux questions (2°), circonstances nouvelles (3°, quinze jours, LRAR ou envoi recommandé électronique), avis de sinistre (4°, cinq jours ouvrés, deux jours en cas de vol) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302 | version en vigueur depuis le 01/04/2018 |
+| Code des assurances, art. L113-12 et L113-14 | Résiliation à l'expiration d'un délai d'un an, préavis de deux mois, point de départ à l'envoi, symétrie pour les contrats professionnels, formes de la notification | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code des assurances, art. L113-15-1 et L113-15-2 ; art. R113-11 et R113-12 | Loi Chatel (information annuelle, vingt jours) ; loi Hamon (résiliation infra-annuelle, quatre branches du R113-11, effet un mois, remboursement trente jours) | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code des assurances, art. L113-15-2-1 | Résiliation des microentreprises et PME après un an pour les dommages aux biens professionnels : conditions, effet, remboursement, renvoi au décret, application différée | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054136980 | en vigueur depuis le 28/05/2026 |
+| Loi n° 2026-403 du 26 mai 2026, art. 30 (III.A) | Entrée en application de l'article L113-15-2-1 subordonnée à la publication du décret en Conseil d'État | https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054133252 | JORF n° 0122 du 27/05/2026 |
+| Code des assurances, art. R250-1 à R250-6 | Bureau central de tarification : saisine dans les quinze jours sous peine d'irrecevabilité, demande par LRAR ou envoi recommandé électronique, silence valant refus après quinze jours (quarante-cinq en construction et RC médicale), décision notifiée sous dix jours | https://www.legifrance.gouv.fr/codes/id/LEGIARTI000036768876/2018-04-01/ | version en vigueur au 18/12/2026 |
+| Code des assurances, art. L212-1, L212-3, L243-4, L252-1 | Recours au BCT en automobile, construction et RC médicale ; mention obligatoire du recours dans le refus depuis le 28 mai 2026 ; sanctions en cas de refus maintenu | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code des assurances, art. L112-2 et L121-1 | Information précontractuelle (fiche prix et garanties, notice, exclusions, réclamation, médiation) ; contrat d'indemnité, quote-part et franchise | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code des assurances, art. L111-6 et L521-2 à L521-4 | Grands risques exclus du champ des obligations d'information et de conseil ; formalisation écrite du conseil du distributeur | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| CGI, art. 991 | Taxe annuelle et obligatoire sur les conventions d'assurance, due et liquidée par l'assureur, assiette des sommes stipulées et accessoires | https://www.legifrance.gouv.fr (CGI) | 17/12/2026 |
+| CGI, art. 1001 | Tarifs de la taxe spéciale : 9 % par défaut, 12 % incendie de biens professionnels et pertes d'exploitation, 18 % (5° bis), 15 % (5° quater, utilitaires de plus de 3,5 t), 33 % (RC automobile obligatoire des autres véhicules), 13,4 % (protection juridique) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042913873/ | version en vigueur depuis le 01/07/2026 |
+| BOFiP, BOI-TCAS-ASSUR-30-10-40 | Répartition des taux applicables aux véhicules terrestres à moteur | https://bofip.impots.gouv.fr/bofip/3383-PGP.html | consulté le 17/12/2026 |
+| Code civil, art. 1103, 1231-1, 1240 et 2224 | Force obligatoire des clauses d'assurance d'un marché, responsabilité pour inexécution, responsabilité délictuelle, prescription quinquennale | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code du travail, art. L4121-1, L4121-2, L4121-3-1, R4121-1, R4121-2, R4512-2 et R4512-7 | Obligation de sécurité, neuf principes de prévention, document unique (contenu, mise à jour, quarante ans de conservation), coactivité et plan de prévention | https://www.legifrance.gouv.fr (Code du travail) | 17/12/2026 |
+
+### 7.14 Correction apportée au lot 03 par ce lot
+
+Le contrôle de la numérotation de l'article L113-2, effectué pour P054 et P055, a révélé une erreur **dans le rapport d'audit lui-même**, et non dans les pages du site :
+
+| Emplacement | Ce qui était écrit | Ce qui est exact |
+|---|---|---|
+| §4.7, ligne « Déclaration de sinistre » (P027) | « Code des assurances, art. L113-2, 3° » | L'avis de sinistre est le **4°** |
+| §4.7, ligne « Aggravation du risque » (P027) | « Aucun : article L113-2, 4° » | Les circonstances nouvelles sont le **3°** |
+| §4.8, ligne « circonstances nouvelles » (P028) | « conforme à l'article L113-2, 4° » | Le **3°** |
+
+Les trois mentions ont été corrigées dans le corps du rapport à l'occasion de ce lot. Les statuts (VÉRIFIÉ) restent exacts : le site ne citait pas de numéro fautif sur ces deux pages — c'est la colonne « source officielle » du rapport qui était mal renseignée. Cette correction est signalée par souci de traçabilité : un audit qui se cite lui-même doit pouvoir être repris.
+
+### 7.15 Synthèse du lot 06
+
+**Périmètre contrôlé** : 10 pages, 61 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 57 | 93 % |
+| PARTIELLEMENT EXACT | 0 | — |
+| INCORRECT | 0 | — |
+| OBSOLÈTE | 0 | — |
+| À NUANCER | 3 | 5 % |
+| NON VÉRIFIABLE | 1 | 2 % |
+
+**Note moyenne du lot : 92,9/100** (P057 95 · P058 94 · P059 94 · P052 93 · P054 93 · P056 93 · P060 93 · P051 92 · P055 92 · P053 90).
+
+**Ce que le lot révèle**
+
+1. **L'anomalie CRITIQUE du lot 01 est corrigée.** A03 reprochait au site de présenter la résiliation infra-annuelle comme un droit général. Les quatre pages du lot distinguent désormais le droit commun (L113-12), la loi Chatel (information annuelle), la loi Hamon (quatre branches, particuliers seulement) et le nouveau droit des PME (L113-15-2-1), avec la mention du décret en attente. C'est la démonstration que les corrections demandées ont été intégrées.
+2. **La veille législative est de nouveau exacte.** L'article L113-15-2-1, créé par la loi du 26 mai 2026, est décrit avec ses cinq conditions (microentreprise ou PME, biens professionnels, un an, tacitement reconductible, décret), son effet (un mois) et son remboursement (trente jours). Les pages vont jusqu'à préciser qu'on ne peut rien invoquer avant la parution du décret.
+3. **Le site refuse de donner un prix.** P058 annonce « comprendre les critères qui influencent le coût sans tarif inventé » et cite à la place les cinq taux de l'article 1001 du CGI, tous exacts. C'est l'inverse du comportement habituel du secteur.
+4. **La distinction obligation légale / exigence contractuelle est désormais explicite.** P057 est la meilleure page du lot : elle répond « non » à la question « suis-je obligé de m'assurer ? » pour l'activité en général, et « oui » pour le véhicule, le chantier ou la prise en charge. Elle ajoute que le marché peut imposer davantage (article 1103) et que l'inexécution engage (article 1231-1).
+5. **Une erreur de fond subsiste, sur le Bureau central de tarification.** P053 étend aux assurances construction la condition des deux refus, qui ne vaut que pour la RC médicale et les catastrophes naturelles. C'est peu de chose, mais cela se produit sur la page qui explique précisément à un entrepreneur comment se sortir d'un refus.
+6. **Le rapport d'audit s'est corrigé lui-même.** Le contrôle de l'article L113-2 a montré une inversion 3° / 4° dans les sources citées aux lots 03, et non dans le site. Correction faite dans le corps du document.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P053 | Un seul refus suffit en construction ; deux en RC médicale | Rétablit une condition qui détermine la recevabilité d'une saisine |
+| 2 | P051 | Le délai de quinze jours est celui de la saisine du BCT | Évite de le confondre avec un droit de résiliation |
+| 3 | P058 | Distinguer 18 % (garanties non obligatoires) et 33 % (couverture obligatoire) | Précision fiscale |
+| 4 | P060 | Donner les deux dates de dématérialisation du document unique | Sort le lecteur d'un renvoi indéterminé |
+| 5 | P052 | Vérifier le préavis de six mois des collectivités | Un chiffre précis et faux est plus dommageable qu'une absence |
+
+**Suite** : lot 07 — P061 à P070. À ce stade, 60 pages sur 111 ont été auditées (54 %), avec 426 affirmations contrôlées et une note moyenne provisoire de 88,4/100. Aucune modification n'a été apportée au site.
