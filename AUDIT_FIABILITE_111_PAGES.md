@@ -3452,3 +3452,17 @@ Le balayage a surtout montré que le site **nomme** le plus souvent sa condition
 
 ### 21.5 Ce que le balayage apprend
 Le motif n'est pas une maladie du texte : c'est une **économie de mots**. Écrire « dès qu'un sinistre survient » demande quatre mots de moins qu'écrire « en dommages-ouvrage, dès qu'un sinistre survient ». Le contrôle qui marche n'est donc pas stylistique mais mécanique : à chaque « dès que », « tout », « automatiquement », se demander *quel texte, pour quel régime, sous quelle réserve* — et si la réponse manque dans la phrase, la phrase est incomplète.
+
+## 22. LOT 9 — MOYENNE (A36, A38)
+
+| # | Page | Correction appliquée |
+|---|---|---|
+| A36 | P026 `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/` | Le barème 500 000 / 1 000 000 € est désormais rattaché à son texte — **article 238 quindecies du CGI** — et la condition de taille est remise dans son champ : les critères de PME (moins de 250 salariés, CA < 50 M€ ou bilan < 43 M€) **ne visent que le cédant soumis à l'IS**, pas l'entreprise individuelle ni la société de personnes. Ajouts vérifiés : formule de dégressivité, seuils portés à 700 000 / 1 200 000 € pour les jeunes agriculteurs, régime sur option, condition d'absence de contrôle du repreneur. |
+| A38 | P022 `/assurances/epargne-retraite/retraite-dirigeant/` | « Le nombre de trimestres augmente jusqu'aux générations nées en 1967, puis devient constant » était faux depuis la suspension de la réforme : ce sont les générations **1964 à 1965** qui montent (170, puis 171), et la durée est constante à **172 trimestres dès 1966**. La règle est datée : art. 105 de la **loi n° 2025-1403 du 30 décembre 2025** (LFSS 2026), suspension jusqu'au 1er janvier 2028, âge légal figé entre 62 ans 9 mois et 63 ans 9 mois pour 1964-1968, applicable aux pensions prenant effet depuis le 1er septembre 2026. |
+
+### 22.1 Sources
+- **Art. 238 quindecies CGI** (Légifrance, version en vigueur au 16 février 2025) : exonération totale ≤ 500 000 €, partielle entre 500 000 € et 1 000 000 €, taux = (1 000 000 − valeur transmise) / 500 000 ; conditions II (5 ans, cédant IR/OSBL, société IS sous conditions de taille) ; seuils 700 000 / 1 200 000 € pour les jeunes agriculteurs.
+- **Loi n° 2025-1403 du 30 décembre 2025** (LFSS 2026), art. 105 ; circulaire Cnav n° 2026-07 du 5 mars 2026 ; trois décrets du 7 mai 2026. Suspension du 1er septembre 2026 au 1er janvier 2028.
+
+### 22.2 État
+**55 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux). Il ne reste plus aucune anomalie MOYENNE ouverte. Restent 34 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), **30 FAIBLE** — dont A69, bloquée par des données propres à l'exploitant.
