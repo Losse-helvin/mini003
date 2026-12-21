@@ -2262,7 +2262,7 @@ Pages du lot : P071 `/informations/accessibilite/`, P072 `/assistance/`, P073 `�
 
 | # | Page(s) | Anomalie | Statut | Priorité |
 |---|---|---|---|---|
-| A72 | P078 | Article L241-1 attribué au Code de la construction et de l'habitation au lieu du Code des assurances | INCORRECT | MOYENNE |
+| A72 | P078, **P080, P081, P090** | Article L241-1 attribué au Code de la construction et de l'habitation au lieu du Code des assurances — défaut de gabarit recopié sur quatre pages (périmètre étendu et priorité relevée au § 10.15) | INCORRECT | **ÉLEVÉE** |
 | A73 | P074 | « Un site d'information n'a aucune obligation légale de répondre dans un délai déterminé », sans réserver le délai d'un mois du RGPD, contredit par P076 du même site | À NUANCER | MOYENNE |
 | A74 | P071 | Page d'accessibilité sans déclaration d'accessibilité, sans mention d'état et sans indication sur l'assujettissement du site | À NUANCER | FAIBLE |
 
@@ -2326,3 +2326,248 @@ Pages du lot : P071 `/informations/accessibilite/`, P072 `/assistance/`, P073 `�
 | 4 | P079 | Préciser « par an et par lieu » | Précision d'une condition déclarative |
 
 **Suite** : lot 09 — P081 à P090 (suite des pages métiers). À ce stade, 80 pages sur 111 ont été auditées (72 %), avec 518 affirmations contrôlées et une note moyenne provisoire de 87,3/100. Aucune modification n'a été apportée au site.
+
+> **Révision apportée au lot 09** : le balayage des pages métiers effectué au lot 09 a montré que l'affirmation fautive relevée en A72 existe aussi sur P080, où elle n'avait pas été isolée. Le périmètre de l'anomalie est étendu à quatre pages, la note de P080 passe à 88/100 et le total du lot 08 à 47 affirmations (note du lot : 88,8/100). Détail au § 10.15.
+
+## 10. LOT 09 — P081 à P090 (métiers du BTP, commerces, franchise, garage)
+
+Dix pages, 15 322 mots cumulés. C'est le segment le plus dense du site en contenu technique : quatre métiers du bâtiment (P081 à P084), quatre pages de commerce (P085 à P088), une page franchise (P089) et une page garage (P090). Toutes ont été lues intégralement ; les affirmations ont été confrontées au Code civil, au Code des assurances (annexe A243-1), au Code de commerce, au Code de la santé publique et à la réglementation sanitaire européenne et française.
+
+Le lot confirme la tendance du lot 08 — les pages métiers sont le meilleur segment du site — et révèle en même temps deux défauts de gabarit : une erreur de code recopiée sur plusieurs pages, et une règle sanitaire présentée comme générale alors qu'elle ne vise qu'un type d'établissement.
+
+### 10.1 P081 — Plombier-chauffagiste — `/metiers/btp/plombier/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « pour les opérations de construction, la décennale est une obligation (L. 241-1 du **Code de la construction**) » | **INCORRECT** (ÉLEVÉE) | L'article L241-1 est un article du **Code des assurances**. L'obligation est réelle et le numéro exact : seul le code est faux. La page envoie donc le lecteur dans un code où cet article n'existe pas — et c'est le renvoi le plus utile de la page. | Code des assurances, art. L241-1 | « … la décennale est une obligation prévue par le Code des assurances (article L241-1) » | FAQ, « L'obligation d'assurance dépend-elle des travaux réalisés ? » |
+| « un élément d'équipement dissociable — un mitigeur, un ballon, un radiateur — relève de la garantie de bon fonctionnement d'au moins deux ans (article 1792-3) » | **VÉRIFIÉ** | Aucun : « durée minimale de deux ans à compter de la réception ». | Code civil, art. 1792-3 | Aucune | section « Plomberie : l'activité, la technique et le désordre » |
+| « le parfait achèvement couvre, pendant un an à compter de la réception, tous les désordres signalés par réserves ou par notification écrite (article 1792-6) » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792-6 | Aucune | idem |
+| « Deux ans au minimum, bon fonctionnement. […] Le délai ne se prolonge pas parce que le désordre persiste. » | **VÉRIFIÉ** | Aucun : le point de départ est la réception, non la manifestation du désordre ; la précision évite une croyance répandue. | Code civil, art. 1792-3 | Aucune | section « Trois délais » |
+| « Dix ans, décennale. Les dommages qui compromettent la solidité de l'ouvrage ou le rendent impropre à sa destination, y compris lorsqu'ils affectent des éléments d'équipement indissociables » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792 et 1792-2 | Aucune | idem |
+| « La garantie décennale ne s'attache donc pas au métier exercé, mais au périmètre déclaré » (activités des nomenclatures, A243-1) | **VÉRIFIÉ** | Aucun : c'est le mécanisme exact des clauses types, et l'exemple de la pompe à chaleur hors périmètre « plomberie-sanitaire » est juste. | Code des assurances, art. A243-1 et annexes | Aucune | idem |
+
+**Synthèse P081** : 5 affirmations vérifiées, 1 incorrecte. **Note : 84/100.** Le raisonnement technique est le plus fin du lot BTP — il distingue activité déclarée, élément touché et date d'apparition — mais il est conclu par un renvoi de code faux, en bas de page, à l'endroit précis où le lecteur irait vérifier.
+
+**Corrections prioritaires** : remplacer « Code de la construction » par « Code des assurances ».
+
+### 10.2 P082 — Électricien — `/metiers/btp/electricien/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 1792-3 du code civil soumet les autres éléments d'équipement de l'ouvrage à une garantie de bon fonctionnement d'une durée minimale de deux ans à compter de la réception » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792-3 | Aucune | section « Électricité : équipements dissociables » |
+| « l'article 1792-2 étend la présomption de responsabilité décennale aux dommages qui affectent la solidité des éléments d'équipement faisant indissociablement corps avec les ouvrages de viabilité, de fondation, d'ossature, de clos ou de couvert » | **VÉRIFIÉ** | Aucun : la liste des cinq ouvrages est exacte. | Code civil, art. 1792-2 | Aucune | idem |
+| « article A243-1 du code des assurances : la garantie porte sur les activités déclarées, selon les nomenclatures professionnelles » | **VÉRIFIÉ** | Aucun — et cette fois le code cité est le bon, ce qui rend l'erreur de P081 d'autant plus visible. | Code des assurances, art. A243-1 | Aucune | section « activités non déclarées » |
+| Source affichée en fin de section : « code civil, article 1792-2 et article 1792-6 » | **À NUANCER** (FAIBLE) | La section développe **1792-3** (bon fonctionnement), mais la ligne de sources cite 1792-2 et 1792-6 : le renvoi qui porte tout le raisonnement est absent, et 1792-6 n'est pas traité dans cette section. Un lecteur qui vérifie trouve le bon article dans le texte, pas dans les sources. | Code civil, art. 1792-3 | « code civil, articles 1792-2, 1792-3 et 1792-6 » | fin de section |
+| « L'assurance répond aux dommages selon les garanties du contrat ; elle ne certifie pas la conformité technique de l'installation » | **VÉRIFIÉ** | Aucun : distinction obligation réglementaire / couverture d'assurance exactement posée. | — (analyse) | Aucune | FAQ |
+
+**Synthèse P082** : 4 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** La meilleure explication du site sur la garantie biennale — « ce qui peut être déposé ou remplacé sans détériorer le gros œuvre » —, desservie par une ligne de sources mal alignée sur son propre texte.
+
+**Corrections prioritaires** : compléter la ligne de sources avec l'article 1792-3.
+
+### 10.3 P083 — Maçon — `/metiers/btp/macon/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 1792 du code civil pose le principe : le constructeur est présumé responsable des dommages qui compromettent la solidité de l'ouvrage ou qui, l'affectant dans l'un de ses éléments constitutifs ou l'un de ses éléments d'équipement, le rendent impropre à sa destination » | **VÉRIFIÉ** | Aucun : c'est le texte de l'article, y compris la double branche solidité / destination. | Code civil, art. 1792 | Aucune | section « Gros œuvre, solidité » |
+| « L'article 1792-2 étend cette présomption aux dommages affectant la solidité des éléments d'équipement faisant indissociablement corps avec les ouvrages de viabilité, de fondation, d'ossature, de clos ou de couvert » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792-2 | Aucune | idem |
+| Parfait achèvement : un an à compter de la réception, réserves au procès-verbal ou notification écrite, et « à défaut d'accord sur les délais ou d'exécution, les travaux peuvent, après mise en demeure infructueuse, être exécutés aux frais et risques de l'entrepreneur » | **VÉRIFIÉ** | Aucun : le mécanisme de la mise en demeure est exactement décrit. | Code civil, art. 1792-6 | Aucune | idem |
+| « La garantie de bon fonctionnement (article 1792-3) couvre pendant deux ans au minimum les autres éléments d'équipement, dissociables » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792-3 | Aucune | idem |
+| « Les clauses types de l'article A243-1 supposent, pour ces techniques [non courantes], un accord préalable de l'assureur, généralement adossé à un avis technique, à un document technique d'application ou à une appréciation d'expérimentation » | **VÉRIFIÉ** | Aucun : c'est la logique des clauses types, et les justificatifs cités sont ceux qu'elles prévoient. | Code des assurances, art. A243-1 et annexes | Aucune | section « Reprise en sous-œuvre » |
+| « Une activité de structure ou de reprise en sous-œuvre qui n'y figure pas reste hors garantie, quelle que soit la compétence de l'entreprise » | **VÉRIFIÉ** | Aucun : la compétence technique ne crée pas la couverture. | Code des assurances, art. A243-1 | Aucune | idem |
+
+**Synthèse P083** : 6 affirmations vérifiées, aucune erreur. **Note : 94/100.** La page la plus complète du lot sur la garantie décennale : quatre articles du Code civil, tous exacts, et une section sur les techniques non courantes qui pose la bonne question — « mon assureur a-t-il accepté ce procédé, par écrit, avant que je commence ? ».
+
+**Corrections prioritaires** : aucune.
+
+### 10.4 P084 — Peintre en bâtiment — `/metiers/btp/peintre/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 1792-6 du code civil ne hiérarchise pas les lots : la garantie de parfait achèvement oblige l'entrepreneur, pendant un an à compter de la réception, à réparer tous les désordres signalés » | **VÉRIFIÉ** | Aucun : « tous les désordres », sans seuil de gravité, est bien la formule de l'article. | Code civil, art. 1792-6 | Aucune | section « Finitions et ravalement » |
+| « La garantie ne s'étend pas […] aux travaux nécessaires pour remédier aux effets de l'usure normale ou de l'usage » | **VÉRIFIÉ** | Aucun : c'est le dernier alinéa de l'article 1792-6, souvent omis des pages qui parlent du parfait achèvement. | Code civil, art. 1792-6, dernier alinéa | Aucune | idem |
+| « Au-delà de l'année, les désordres qui compromettent la solidité ou rendent l'ouvrage impropre à sa destination relèvent de la décennale ; les autres peuvent engager la responsabilité contractuelle de droit commun » | **VÉRIFIÉ** | Aucun : l'articulation entre régime spécial et droit commun est juste. | Code civil, art. 1792 et 1792-6 | Aucune | idem |
+| « Un défaut d'aspect est-il couvert par le parfait achèvement ? Oui, s'il constitue un désordre signalé dans l'année […] La garantie ne distingue pas selon la gravité et ne se limite pas aux lots techniques » | **VÉRIFIÉ** | Aucun : conséquence exacte du « tous les désordres » de l'article 1792-6, et réponse contre-intuitive mais correcte. | Code civil, art. 1792-6 | Aucune | FAQ |
+| « Un ravalement avec traitement d'étanchéité de façade […] constituent des prestations qui peuvent relever d'activités différentes — et donc de garanties différentes (article A243-1) » | **VÉRIFIÉ** | Aucun : le ravalement et l'ITE ne se déduisent pas de l'activité « peinture ». | Code des assurances, art. A243-1 | Aucune | section ravalement |
+| « un procédé récent, sans document technique de référence, s'analyse comme une technique non courante, qui suppose l'accord préalable de l'assureur » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. A243-1 et annexes | Aucune | idem |
+
+**Synthèse P084** : 6 affirmations vérifiées, aucune erreur. **Note : 94/100.** Page la plus utile du lot pour un métier que le site aurait pu traiter par dédain : elle démontre qu'un lot peinture est exposé au parfait achèvement comme les autres, et elle est la seule du site à citer le dernier alinéa de l'article 1792-6 sur l'usure.
+
+**Corrections prioritaires** : aucune.
+
+### 10.5 P085 — Commerce de proximité — `/metiers/commerces/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Le régime des produits défectueux (articles 1245 et suivants du code civil) désigne d'abord le producteur : fabricant du produit fini, producteur de la matière première, fabricant de la partie composante, […] celui qui se présente comme producteur en apposant sa marque, et l'importateur dans l'Union européenne » | **VÉRIFIÉ** | Aucun : les deux catégories assimilées sont bien celles de l'article 1245-5. | Code civil, art. 1245-5 | Aucune | section « Vendre, c'est aussi répondre du produit » |
+| « le vendeur, le loueur ou tout autre fournisseur professionnel répond dans les mêmes conditions — à moins de désigner son propre fournisseur ou le producteur dans un délai de trois mois à compter de la notification de la demande (article 1245-6) » | **VÉRIFIÉ** | Aucun sur le principe et le délai. L'exception du crédit-bailleur, prévue par l'article, n'est pas mentionnée : sans effet pour un commerçant. | Code civil, art. 1245-6 | Aucune (mention facultative de l'exception du crédit-bailleur) | idem |
+| « les clauses qui écartent ou limitent cette responsabilité sont interdites et réputées non écrites, sauf entre professionnels pour des biens qui ne servent pas à un usage privé (article 1245-14) » | **VÉRIFIÉ** | Aucun : l'exception professionnelle est exactement délimitée. | Code civil, art. 1245-14 | Aucune | idem |
+| « l'action se prescrit par trois ans à compter de la connaissance du dommage, du défaut et de l'identité du producteur, tandis que la responsabilité du producteur s'éteint dix ans après la mise en circulation du produit » | **VÉRIFIÉ** | Aucun : trois ans = prescription (art. 1245-16), dix ans = extinction (art. 1245-15). La page ne croise pas les deux numéros. | Code civil, art. 1245-15 et 1245-16 | Aucune | idem |
+| « règlement (CE) n° 852/2004 (hygiène des denrées) » cité comme base des obligations sanitaires du commerce | **VÉRIFIÉ** | Aucun. | Règlement (CE) n° 852/2004 | Aucune | tableau des cinq risques |
+| « Les pertes de stock après panne, bris de vitrine ou interruption d'activité ne sont pas présumées indemnisées » et « garantie de pertes d'exploitation, souvent optionnelle » | **VÉRIFIÉ** | Aucun : formulation prudente, conforme à la pratique contractuelle, et elle ne promet rien. | Conditions du contrat | Aucune | tableau et « Points de vigilance » |
+
+**Synthèse P085** : 6 affirmations vérifiées, aucune erreur. **Note : 92/100.** Page pivot de commerce qui fait le travail qu'on attend d'elle : elle sépare cinq risques, dont un — le produit défectueux — que la plupart des pages « multirisque » confondent avec le risque « biens ».
+
+**Corrections prioritaires** : aucune.
+
+### 10.6 P086 — Boulangerie-pâtisserie — `/metiers/commerces/boulangerie/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Le règlement (CE) n° 852/2004 fixe les règles générales d'hygiène […] Son annexe II porte sur les locaux, les équipements, l'alimentation en eau, l'hygiène du personnel, le conditionnement et le traitement thermique » | **VÉRIFIÉ** | Aucun : l'annexe II est bien celle des prescriptions générales, chapitre par chapitre. | Règlement (CE) n° 852/2004, annexe II | Aucune | section « Hygiène et chaîne du froid » |
+| « son article 5 impose une ou plusieurs procédures permanentes fondées sur les sept principes HACCP, avec les documents et enregistrements adaptés à la taille et à la nature de l'entreprise » | **VÉRIFIÉ** | Aucun : la proportionnalité à la taille est explicitement prévue par l'article. | Règlement (CE) n° 852/2004, art. 5 | Aucune | idem |
+| « son article 6 impose l'enregistrement de l'établissement auprès de l'autorité compétente » | **VÉRIFIÉ** | Aucun : l'article impose aux exploitants de veiller à ce que l'autorité compétente dispose d'une connaissance des établissements, par notification. | Règlement (CE) n° 852/2004, art. 6 | Aucune | idem |
+| « l'arrêté du 21 décembre 2009 […] fixe les valeurs maximales de conservation — par exemple **−18 °C pour les denrées congelées** » | **À NUANCER** (MOYENNE) | L'annexe I ne fixe pas −18 °C pour toutes les denrées congelées : −18 °C vaut pour les glaces et crèmes glacées, les viandes hachées et préparations de viandes congelées et les produits de la pêche congelés, mais **−12 °C** pour « autres denrées alimentaires congelées ». L'arrêté ne vise en outre que les produits d'origine animale et les denrées qui en contiennent. | Arrêté du 21 décembre 2009, art. 1 et annexe I | « … par exemple −18 °C pour les viandes hachées, les produits de la pêche et les glaces, −12 °C pour les autres denrées congelées » | idem |
+| « +63 °C en liaison chaude » | **VÉRIFIÉ** | Aucun : « température minimale en liaison chaude : plats cuisinés ou repas livrés chauds ou remis au consommateur, +63 °C ». | Arrêté du 21 décembre 2009, annexe I | Aucune | idem |
+| « encadre le refroidissement rapide des préparations : la température à cœur ne doit pas rester entre +63 °C et +10 °C pendant plus de deux heures » | **INCORRECT** (MOYENNE) | La règle existe mot pour mot, mais à l'**annexe IV**, que l'article 6 réserve aux **établissements de restauration collective**. L'annexe V (remise directe) ne contient pas cette prescription. Une boulangerie relève de la remise directe : la page applique à son lecteur une règle écrite pour un autre type d'établissement. Le repère reste une bonne pratique de secteur, mais il n'a pas la base citée. | Arrêté du 21 décembre 2009, art. 6 et annexe IV (et non annexe V) | « … encadre le refroidissement rapide des préparations en restauration collective : la température à cœur ne doit pas rester entre +63 °C et +10 °C plus de deux heures. En remise directe, ce repère relève des guides de bonnes pratiques d'hygiène. » | idem |
+| « dans le régime des produits défectueux, le vendeur professionnel répond comme le producteur s'il ne désigne pas son propre fournisseur dans un délai de trois mois (article 1245-6) » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1245-6 | Aucune | section « rappel de produit » |
+| « l'action se prescrit par trois ans […] la responsabilité du producteur s'éteignant dix ans après la mise en circulation (articles 1245-15 et 1245-16) » | **VÉRIFIÉ** | Aucun : renvoi groupé exact, dans le bon ordre. | Code civil, art. 1245-15 et 1245-16 | Aucune | idem |
+
+**Synthèse P086** : 6 affirmations vérifiées, 1 incorrecte, 1 à nuancer. **Note : 84/100.** Le passage sur le rappel de produit — identification du lot, désignation du fournisseur, preuves internes, délais — est l'un des meilleurs du site. Ce sont les trois lignes de réglementation sanitaire qui coûtent la note : deux chiffres justes encadrent une température généralisée à tort et une règle attribuée au mauvais type d'établissement.
+
+**Corrections prioritaires** : rattacher la règle des deux heures à la restauration collective et distinguer −18 °C / −12 °C.
+
+### 10.7 P087 — Commerce alimentaire — `/metiers/commerces/commerce-alimentaire/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Tableau : « Denrées congelées — **−18 °C au maximum**, en entreposage comme en remise directe — Arrêté du 21 décembre 2009, annexe I » | **À NUANCER** (MOYENNE) | La colonne « denrées congelées » traite comme une seule catégorie ce que l'annexe I distingue : −18 °C pour les glaces et crèmes glacées, les viandes hachées et préparations de viandes congelées, les produits de la pêche congelés ; −12 °C pour les autres denrées congelées. Un épicier qui vend des légumes surgelés lit un plafond qui n'est pas le sien. | Arrêté du 21 décembre 2009, annexe I | « Denrées congelées — −18 °C (glaces, viandes hachées, produits de la pêche) ; −12 °C (autres denrées congelées) » | tableau « Trois températures » |
+| « Plats maintenus chauds — +63 °C au minimum jusqu'au consommateur — Même arrêté, liaison chaude » | **VÉRIFIÉ** | Aucun. | Arrêté du 21 décembre 2009, annexe I | Aucune | idem |
+| « Refroidissement d'une préparation — pas plus de deux heures entre +63 °C et +10 °C, sauf analyse des dangers validée — Même arrêté » | **INCORRECT** (MOYENNE) | Même défaut que P086 : la prescription figure à l'**annexe IV**, applicable aux établissements de restauration collective (article 6). Un commerce alimentaire de remise directe n'entre pas dans ce champ. La table présente en outre trois règles comme un bloc homogène, alors qu'elles viennent de trois annexes différentes. | Arrêté du 21 décembre 2009, art. 6 et annexe IV | Ajouter une colonne « établissement concerné » ou limiter la ligne à la restauration collective | idem |
+| « Procédures permanentes fondées sur les sept principes HACCP, avec enregistrements — Règlement (CE) 852/2004, article 5 » | **VÉRIFIÉ** | Aucun. | Règlement (CE) n° 852/2004, art. 5 | Aucune | idem |
+| « Enregistrement auprès de l'autorité compétente — Règlement (CE) 852/2004, article 6 » | **VÉRIFIÉ** | Aucun. | Règlement (CE) n° 852/2004, art. 6 | Aucune | idem |
+| « le vendeur professionnel répond dans les mêmes conditions, sauf s'il désigne son propre fournisseur ou le producteur dans un délai de trois mois (article 1245-6) » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1245-6 | Aucune | section « Le vendeur face à un produit défectueux » |
+| « Les clauses qui écartent ou limitent cette responsabilité sont interdites et réputées non écrites, sauf entre professionnels pour des biens sans usage privé (article 1245-14) » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1245-14 | Aucune | idem |
+| « trois ans de prescription […] (article 1245-16), dix ans d'extinction après la mise en circulation (article 1245-15) » | **VÉRIFIÉ** | Aucun : c'est le croisement correct, et il est rare — P085 et P086 renvoient groupé, P087 associe chaque numéro à son délai. | Code civil, art. 1245-15 et 1245-16 | Aucune | idem |
+
+**Synthèse P087** : 6 affirmations vérifiées, 1 incorrecte, 1 à nuancer. **Note : 84/100.** Le tableau des températures est bien construit — situation, repère, base — et c'est justement ce qui rend ses deux défauts coûteux : il a l'autorité d'un tableau de référence, y compris là où la base citée ne dit pas ce qu'on lui fait dire.
+
+**Corrections prioritaires** : séparer −18 °C et −12 °C, et rattacher le refroidissement rapide à la restauration collective.
+
+### 10.8 P088 — Commerce de gros et distribution B2B — `/metiers/commerce-de-gros/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Fabricant du produit fini, producteur de la matière première, fabricant de la partie composante, personne qui se présente comme producteur en apposant sa marque, importateur dans l'Union européenne (article 1245-5) » | **VÉRIFIÉ** | Aucun : l'importateur est bien une catégorie assimilée de l'article 1245-5. | Code civil, art. 1245-5 | Aucune | section « La responsabilité remonte la chaîne » |
+| « Si le producteur ne peut être identifié, le vendeur, le loueur ou tout autre fournisseur professionnel répond dans les mêmes conditions, sauf à désigner son propre fournisseur ou le producteur dans un délai de trois mois (article 1245-6) » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1245-6 | Aucune | idem |
+| « Un produit est défectueux lorsqu'il n'offre pas la sécurité à laquelle on peut légitimement s'attendre, compte tenu de sa présentation, de l'usage raisonnablement attendu et du moment de sa mise en circulation (article 1245-3) » et « un produit plus perfectionné mis en vente plus tard ne rend pas l'ancien défectueux » | **VÉRIFIÉ** | Aucun : les deux alinéas de l'article sont repris exactement. | Code civil, art. 1245-3 | Aucune | idem |
+| « l'action en réparation se prescrit par trois ans […] et la responsabilité du producteur est éteinte dix ans après la mise en circulation du produit, sauf faute de sa part (articles 1245-15 et 1245-16) » | **À NUANCER** (FAIBLE) | La réserve de faute est exacte, mais l'article 1245-15 comporte une seconde réserve absente de la page : le délai de dix ans ne court pas si, durant cette période, la victime a engagé une action en justice. Sur une page qui invite le grossiste à conserver ses lots dix ans, l'omission change la durée à retenir en cas de contentieux déjà ouvert. | Code civil, art. 1245-15 | « … éteinte dix ans après la mise en circulation, sauf faute du producteur ou action en justice engagée dans ce délai » | idem |
+| « Le règlement (CE) n° 852/2004 fournit le socle commun : annexe II pour les locaux et les équipements, article 5 pour les procédures permanentes […] article 6 pour l'enregistrement » | **VÉRIFIÉ** | Aucun. | Règlement (CE) n° 852/2004 | Aucune | section « Détail, entreposage, transport » |
+| « Le règlement (CE) n° 853/2004 ajoute des règles spécifiques aux denrées d'origine animale et un régime d'agrément pour certains établissements ; il prévoit, sauf indication contraire, de ne pas s'appliquer au commerce de détail » | **VÉRIFIÉ** | Aucun : c'est l'article 1er, point 5, du règlement, et la page en tire la bonne conséquence — la frontière détail/gros dépend des produits, pas du volume. | Règlement (CE) n° 853/2004, art. 1er, 5 | Aucune | idem |
+| « L'arrêté du 21 décembre 2009 ne vise pas seulement les commerces : il s'applique aux activités de commerce de détail, d'entreposage et de transport de produits d'origine animale et de denrées alimentaires en contenant » | **VÉRIFIÉ** | Aucun : c'est le champ exact de l'article 1er. | Arrêté du 21 décembre 2009, art. 1er | Aucune | idem |
+
+**Synthèse P088** : 6 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** La page la plus juridiquement construite du lot commerces : elle enchaîne producteur, fournisseur par défaut, recours en cascade et défaut apprécié à la mise en circulation, et elle seule explique pourquoi l'agrément 853/2004 sépare le gros du détail.
+
+**Corrections prioritaires** : compléter la réserve de l'article 1245-15.
+
+### 10.9 P089 — Franchisés — `/metiers/franchises/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L330-3 du code de commerce vise toute personne qui met à disposition un nom commercial, une marque ou une enseigne en exigeant un engagement d'exclusivité ou de quasi-exclusivité » | **VÉRIFIÉ** | Aucun : les deux critères cumulatifs sont correctement posés. | Code de commerce, art. L330-3 | Aucune | section « Le DIP » |
+| Contenu du document : ancienneté et expérience, état et perspectives du marché, importance du réseau, durée, conditions de renouvellement, de résiliation et de cession, champ des exclusivités | **VÉRIFIÉ** | Aucun : c'est l'énumération de l'article. | Code de commerce, art. L330-3 | Aucune | idem |
+| « L'article R330-1 détaille le contenu : identité et forme juridique, dirigeants, capital, références de la marque, domiciliations bancaires, historique, état général et local du marché, **comptes annuels des deux derniers exercices annexés**, composition du réseau et nombre d'exploitants sortis l'année précédente, présence éventuelle d'un établissement du réseau dans la zone d'implantation, nature et montant des dépenses et investissements spécifiques » | **VÉRIFIÉ** | Aucun : chaque élément correspond à un point de l'article R330-1, y compris les comptes des deux derniers exercices et la présence dans la zone. | Code de commerce, art. R330-1 | Aucune | idem |
+| « le document et le projet de contrat sont communiqués vingt jours au minimum avant la signature — ou avant le versement d'une somme exigée pour réserver une zone » | **VÉRIFIÉ** | Aucun : les deux points de départ alternatifs sont prévus par l'article L330-3. | Code de commerce, art. L330-3, al. 4 ; art. R330-2 | Aucune | idem |
+| « Le manquement est pénalement sanctionné (contravention de la cinquième classe, article R330-2) » | **VÉRIFIÉ** | Aucun : l'article R330-2 punit des peines d'amende prévues pour les contraventions de la cinquième classe. La page ne chiffre pas l'amende, ce qui évite une erreur de barème. | Code de commerce, art. R330-2 ; code pénal, art. 131-13, 5° | Aucune | idem |
+| « le défaut de DIP n'entraîne pas à lui seul la nullité du contrat. Le franchisé doit établir que le manquement a vicié son consentement, ou demander réparation d'une perte de chance » | **VÉRIFIÉ** | Aucun : c'est la solution constante, et c'est la phrase qui protège le lecteur d'une croyance très répandue. | Code civil, art. 1130 et 1137 | Aucune | idem |
+| « Aucun texte n'impose l'assureur du réseau. Le DIP et le contrat de franchise peuvent recommander un partenaire, parfois fortement ; la souscription reste votre décision » | **VÉRIFIÉ** | Aucun : ni l'article L330-3 ni l'article R330-1 n'imposent d'assureur, et la page ne transforme pas une recommandation de réseau en obligation légale. | Code de commerce, art. L330-3 et R330-1 | Aucune | section « Ce que le DIP ne dit pas » |
+| « La franchise du contrat de franchise est l'engagement commercial lié au réseau ; la franchise d'assurance est la part restée à votre charge en cas de sinistre. Deux notions homonymes sans rapport » | **VÉRIFIÉ** | Aucun : la distinction est exacte, et elle est utile sur une page qui emploie les deux mots dans le même paragraphe. | — (définition contractuelle) | Aucune | FAQ |
+
+**Synthèse P089** : 8 affirmations vérifiées, aucune erreur. **Note : 92/100.** La page la mieux documentée du lot sur un sujet non assurantiel : le DIP est décrit article par article, la sanction est donnée sans barème risqué, et la portée réelle du document — « il protège celui qui le lit avant de signer, pas celui qui invoque après coup son absence » — est énoncée sans détour.
+
+**Corrections prioritaires** : aucune.
+
+### 10.10 P090 — Garages et professionnels de l'automobile — `/metiers/garages-automobile/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 1915 du code civil définit le dépôt comme l'acte par lequel on reçoit la chose d'autrui à charge de la garder et de la restituer en nature » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1915 | Aucune | section « Véhicules confiés » |
+| « L'article 1927 précise la mesure de cette garde : le dépositaire doit apporter les mêmes soins qu'il apporte dans la garde des choses qui lui appartiennent, exigence renforcée lorsque la garde est rémunérée » | **VÉRIFIÉ** | Aucun : le renvoi implicite à l'article 1928 (régime plus rigoureux si un salaire a été stipulé) est exact, et l'article figure bien dans la liste des sources. | Code civil, art. 1927 et 1928 | Aucune | idem |
+| « L'article 1932 ajoute l'obligation de rendre identiquement la chose reçue : les détériorations qui ne sont pas survenues par le fait du dépositaire sont à la charge du déposant » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1932 | Aucune | idem |
+| « l'article 1929 prévoit que le dépositaire n'est tenu d'aucun accident de force majeure, sauf s'il a été mis en demeure de restituer la chose » | **VÉRIFIÉ** | Aucun : c'est la lettre de l'article. | Code civil, art. 1929 | Aucune | idem |
+| « la charge de la preuve pèse sur le professionnel. Lorsqu'un véhicule est détérioré ou volé pendant qu'il lui est confié, il lui appartient d'établir qu'il y est étranger » | **VÉRIFIÉ** | Aucun : conséquence classique du dépôt, et la page en tire une conclusion opérationnelle juste (état des lieux, clés, local fermé) plutôt qu'une promesse de couverture. | Code civil, art. 1927 et 1932 | Aucune | idem |
+| « La garantie décennale vise les opérations de construction (L. 241-1 du **Code de la construction**) : elle s'applique le cas échéant aux travaux de bâtiment du garage, pas aux réparations de véhicules » | **INCORRECT** (ÉLEVÉE) | La conclusion est bonne — la décennale ne couvre pas la réparation automobile — mais le renvoi est faux : l'article L241-1 est au Code des assurances. Même défaut que sur P078, P080 et P081. | Code des assurances, art. L241-1 | « … (article L241-1 du Code des assurances) » | FAQ |
+| « Les véhicules en circulation, y compris en essai, relèvent d'une assurance responsabilité civile automatique dans le cadre légal » | **VÉRIFIÉ** | Aucun : l'obligation d'assurance du véhicule à moteur en circulation s'applique aussi aux essais ; la page renvoie ensuite au contrat pour les véhicules clients. | Code des assurances, art. L211-1 ; code de la route, art. L324-2 | Aucune | FAQ |
+
+**Synthèse P090** : 5 affirmations vérifiées, 1 incorrecte. **Note : 88/100.** L'analyse du dépôt — quatre articles du Code civil, tous exacts, et le renversement de charge de la preuve expliqué par ses conséquences pratiques — est ce que l'audit a lu de plus solide sur les biens confiés depuis P045. Une seule ligne appelle une correction, et c'est la même que sur trois autres pages.
+
+**Corrections prioritaires** : remplacer « Code de la construction » par « Code des assurances ».
+
+### 10.11 Tableau récapitulatif des anomalies du lot 09
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A75 | P078, P080, P081, P090 | Article L241-1 (et L242-1 sur P080) attribué au Code de la construction et de l'habitation au lieu du Code des assurances — **défaut de gabarit recopié sur quatre pages** | INCORRECT | ÉLEVÉE |
+| A76 | P086, P087 | Règle du refroidissement rapide (pas plus de deux heures entre +63 °C et +10 °C) présentée comme applicable au commerce de détail et à la boulangerie, alors qu'elle figure à l'annexe IV de l'arrêté du 21 décembre 2009, réservée à la restauration collective | INCORRECT | MOYENNE |
+| A77 | P086, P087 | « −18 °C pour les denrées congelées » généralisé : l'annexe I prévoit −12 °C pour les « autres denrées alimentaires congelées » | À NUANCER | MOYENNE |
+| A78 | P082 | Ligne de sources citant les articles 1792-2 et 1792-6 alors que la section développe l'article 1792-3 | À NUANCER | FAIBLE |
+| A79 | P088 | Extinction décennale de l'article 1245-15 citée sans la seconde réserve : l'action en justice engagée dans le délai | À NUANCER | FAIBLE |
+
+### 10.12 Formulations corrigées prêtes à intégrer
+
+1. **P081** — « Oui : pour les opérations de construction, la décennale est une obligation prévue par le Code des assurances (article L241-1), tandis que d'autres interventions relèvent d'engagements contractuels ou de besoins à examiner. »
+2. **P090** — « La garantie décennale vise les opérations de construction (article L241-1 du Code des assurances) : elle s'applique le cas échéant aux travaux de bâtiment du garage, pas aux réparations de véhicules. »
+3. **P086** — « L'arrêté du 21 décembre 2009 fixe les valeurs maximales de conservation des produits d'origine animale et des denrées qui en contiennent — par exemple −18 °C pour les viandes hachées, les produits de la pêche et les glaces, −12 °C pour les autres denrées congelées, +63 °C en liaison chaude. Il encadre aussi le refroidissement rapide en restauration collective : la température à cœur ne doit pas rester entre +63 °C et +10 °C plus de deux heures, sauf analyse des dangers validée. En remise directe, ce repère relève des guides de bonnes pratiques d'hygiène. »
+4. **P087** — tableau : « Denrées congelées — −18 °C (glaces et crèmes glacées, viandes hachées, produits de la pêche congelés) ; −12 °C (autres denrées congelées) — annexe I » ; ligne refroidissement : « Restauration collective uniquement — pas plus de deux heures entre +63 °C et +10 °C — annexe IV ».
+5. **P082** — « Sources officielles : Légifrance — code civil, articles 1792-2, 1792-3 et 1792-6 (version en vigueur au 18 décembre 2026). »
+6. **P088** — « … la responsabilité du producteur est éteinte dix ans après la mise en circulation du produit, sauf faute de sa part ou action en justice engagée durant ce délai (articles 1245-15 et 1245-16). »
+
+### 10.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Code des assurances, art. L241-1 et L242-1 | Assurance obligatoire de responsabilité décennale du constructeur et assurance dommages-ouvrage du maître d'ouvrage | https://www.legifrance.gouv.fr (Code des assurances, partie législative, livre II, titre IV) | 17/12/2026 |
+| Code civil, art. 1792, 1792-2, 1792-3 et 1792-6 | Présomption de responsabilité décennale, éléments d'équipement indissociables, garantie biennale, parfait achèvement et exclusion de l'usure | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443552 | version en vigueur |
+| Code des assurances, art. A243-1 et annexes I et II | Clauses types, activités déclarées selon les nomenclatures, techniques courantes et non courantes, accord préalable de l'assureur | https://www.legifrance.gouv.fr (Code des assurances, partie Arrêtés) | 17/12/2026 |
+| Code civil, art. 1245, 1245-3, 1245-5, 1245-6, 1245-14, 1245-15 et 1245-16 | Régime des produits défectueux : producteur et assimilés, défaut, désignation du fournisseur sous trois mois, clauses limitatives, prescription de trois ans, extinction de dix ans | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000032021486 | version en vigueur depuis le 01/10/2016 |
+| Directive (UE) 2024/2853 (veille) | Nouvelle responsabilité du fait des produits : délais de trois et dix ans, porté à vingt-cinq ans en cas de latence corporelle ; transposition attendue au 9 décembre 2026, non intervenue à la date de l'audit | https://eur-lex.europa.eu | texte publié au JOUE du 18/11/2024 |
+| Règlement (CE) n° 852/2004, art. 5 et 6 et annexe II | Procédures permanentes fondées sur les sept principes HACCP, enregistrement des établissements, prescriptions générales d'hygiène | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0852 | version consolidée |
+| Règlement (CE) n° 853/2004, art. 1er, point 5 | Règles spécifiques aux denrées d'origine animale, agrément des établissements, exclusion du commerce de détail sauf dispositions contraires | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0853 | version consolidée |
+| Arrêté du 21 décembre 2009 (NOR AGRG0927709A), art. 1er à 8 et annexes I, IV, V et VII | Champ d'application ; températures maximales des denrées congelées (−18 °C / −12 °C) et réfrigérées ; +63 °C en liaison chaude ; refroidissement rapide (annexe IV, restauration collective) ; dispositions de remise directe (annexe V) ; viande hachée (annexe VII) | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021573483 ; JORF n° 0303 du 31/12/2009 | en vigueur au 21/12/2026 |
+| Code civil, art. 1915, 1927, 1928, 1929 et 1932 | Contrat de dépôt : définition, soins du dépositaire, régime renforcé en cas de salaire, force majeure et mise en demeure de restituer, restitution en l'état | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code de commerce, art. L330-3 | Document d'information précontractuelle : périmètre, contenu, délai de vingt jours, versement préalable | https://www.legifrance.gouv.fr (Code de commerce) | 17/12/2026 |
+| Code de commerce, art. R330-1 | Contenu détaillé du DIP : identité, historique, comptes annuels des deux derniers exercices, composition du réseau, investissements spécifiques | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006133258 | 17/12/2026 |
+| Code de commerce, art. R330-2 et code pénal, art. 131-13, 5° | Sanction du défaut de communication du DIP et du projet de contrat : contravention de la cinquième classe | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006266481 | en vigueur depuis le 27/03/2007 |
+| Code des assurances, art. L211-1 ; code de la route, art. L324-2 | Obligation d'assurance des véhicules à moteur en circulation, y compris lors d'essais ; sanction de l'absence d'assurance | https://www.legifrance.gouv.fr | 17/12/2026 |
+
+### 10.14 Ce que le lot révèle
+
+1. **Le défaut du lot 08 n'était pas isolé.** Le lot 08 avait relevé l'article L241-1 attribué au Code de la construction sur P078. Un balayage de toutes les pages métiers montre que la même phrase figure sur **P080 (BTP), P081 (plombier) et P090 (garages)** — et que P080 attribue de surcroît l'article L242-1 au même code. Ce n'est donc pas une étourderie de rédaction, c'est un **défaut de gabarit** : la formule a été recopiée quatre fois. La correction est mécanique, mais elle doit être faite partout à la fois, sinon elle reviendra.
+2. **La réglementation sanitaire est le point faible du segment commerces.** Les pages boulangerie et commerce alimentaire manipulent correctement le droit européen (852/2004, 853/2004) et le droit de la consommation, puis se trompent sur l'annexe de l'arrêté de 2009. Le mécanisme de l'erreur est intéressant : la règle des deux heures est vraie, connue, et appliquée par tous les guides de bonnes pratiques — mais elle est écrite à l'annexe IV, qui ne vise que la restauration collective. Citer un texte exact à un mauvais destinataire produit une affirmation fausse avec une apparence d'exactitude.
+3. **Les quatre pages BTP sont les meilleures du site sur la garantie décennale.** P083 et P084 citent six fois le Code civil sans se tromper, y compris le dernier alinéa de l'article 1792-6 sur l'usure et l'usage, que presque aucune source commerciale ne reprend. P084 répond même « oui » à la question de savoir si un défaut d'aspect relève du parfait achèvement — réponse contre-intuitive, et exacte.
+4. **Deux pages refusent de créer une obligation qui n'existe pas.** P089 rappelle qu'aucun texte n'impose l'assureur du réseau, malgré les recommandations du franchiseur. P082 rappelle que l'assurance ne certifie pas la conformité technique de l'installation. Ce réflexe — distinguer l'obligation réglementaire de la couverture — est la qualité la plus constante du segment métiers depuis le lot 08.
+5. **Le croisement de numéros est maîtrisé là où il compte.** P087 associe correctement chaque délai des produits défectueux à son article (trois ans = 1245-16, dix ans = 1245-15), là où P085 et P086 renvoient groupé. C'est un détail, mais c'est le genre de détail qui produit des erreurs en série quand il n'est pas vérifié — comme le montre l'affaire du L241-1.
+
+### 10.15 Synthèse du lot 09
+
+**Périmètre contrôlé** : 10 pages, 67 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 59 | 88 % |
+| PARTIELLEMENT EXACT | 0 | — |
+| INCORRECT | 4 | 6 % |
+| OBSOLÈTE | 0 | — |
+| À NUANCER | 4 | 6 % |
+| NON VÉRIFIABLE | 0 | — |
+
+**Note moyenne du lot : 89,2/100** (P083 94 · P084 94 · P085 92 · P089 92 · P082 90 · P088 90 · P090 88 · P081 84 · P086 84 · P087 84).
+
+**Autocorrection du lot 08.** En balayant les pages métiers pour retrouver l'erreur de P078, l'audit a constaté que **P080 (BTP)**, auditée au lot 08, contient la même affirmation fautive : « Le Code de la construction impose au professionnel d'être couvert et de justifier de son assurance à l'ouverture du chantier (L. 241-1) », et attribue l'article L242-1 au même code. Cette affirmation n'avait pas été isolée au lot 08, où les cinq affirmations retenues sur P080 étaient toutes exactes. Trois rectifications en découlent :
+
+- l'anomalie **A72** du lot 08 est requalifiée de MOYENNE en **ÉLEVÉE** et son périmètre est étendu à **quatre pages** (elle est reprise en A75 dans le tableau du lot 09) ;
+- la note de **P080** passe de 93 à **88/100** (6 affirmations, 5 vérifiées, 1 incorrecte) et le total du lot 08 de 46 à **47 affirmations** ;
+- la note moyenne du lot 08 passe de 89,3 à **88,8/100**.
+
+**Cumul après neuf lots** : 90 pages sur 111 (81 %), **586 affirmations** contrôlées (518 + 47 − 46 + 67), note moyenne provisoire **87,5/100**.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P078, P080, P081, P090 | Remplacer « Code de la construction » par « Code des assurances » pour L241-1 et L242-1 | Supprime un renvoi faux répété sur quatre pages et rend la correction traçable dans le gabarit |
+| 2 | P086, P087 | Rattacher la règle des deux heures à l'annexe IV (restauration collective) | Empêche d'appliquer à un commerce une prescription d'un autre type d'établissement |
+| 3 | P086, P087 | Distinguer −18 °C et −12 °C pour les denrées congelées | Aligne le tableau sur l'annexe I |
+| 4 | P082 | Ajouter l'article 1792-3 à la ligne de sources | Met les sources en accord avec le raisonnement de la section |
+| 5 | P088 | Ajouter la réserve de l'action en justice à l'article 1245-15 | Rend le repère de conservation des lots exact |
+
+**Suite** : lot 10 — P091 à P100 (hôtellerie-restauration, formation, associations, services et conseil). Aucune modification n'a été apportée au site.
