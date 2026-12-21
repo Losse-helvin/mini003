@@ -3295,3 +3295,58 @@ Ces quatre pages doivent être remplies par le responsable du site, à partir de
 3. **Lot « balayage des 41 anomalies faibles »** : corrections de renvois, par lots de dix pages, avec recomptage automatique après chaque lot.
 
 Aucune de ces étapes ne sera engagée sans accord : la validation donnée le 17 décembre 2026 portait sur les corrections décrites au § 12, et l'exécution s'est arrêtée exactement à cette frontière.
+
+## 15. LOT 2 DES CORRECTIONS — PARAMÈTRES SOCIAUX ET FISCAUX
+
+### 15.1 Les six anomalies corrigées
+
+| # | Page(s) | Correction appliquée | Commit |
+|---|---|---|---|
+| A17 | P012 `/assurances/sante-prevoyance/`, P013 `/sante-independants/`, P014 `/prevoyance-independants/`, P020 `/assurances/protection-sociale/` | Cotisation « maladie 2 — indemnités journalières » : le taux de 0,30 % jusqu'à 3 PASS était présenté comme la règle de **tous** les indépendants. Remplacé par les deux régimes réels : **0,50 % jusqu'à 5 PASS (240 300 €)** pour les artisans et commerçants ; **0,30 % jusqu'à 3 PASS (144 180 €)** pour les professions libérales réglementées. | `2ae2f38` |
+| A18 | P013, P014 | Plafond de calcul des indemnités journalières : « revenu plafonné à trois fois le plafond » → **un plafond** pour les artisans et commerçants (indemnité maximale d'environ 65,84 € par jour, soit 48 060 € / 730), trois plafonds pour les professions libérales réglementées. | `2ae2f38` |
+| A19 | P015 `/assurances/sante-prevoyance/prevoyance-dirigeant/` | Le **gérant majoritaire de SARL** était rangé parmi les dirigeants assimilés salariés. Il est travailleur non salarié ; la catégorie assimilée-salarié vise le président de SAS et le gérant **minoritaire ou égalitaire** de SARL. | `2ae2f38` |
+| A32 | P023 `/assurances/epargne-retraite/per-individuel/` | Transfert d'un contrat d'assurance-vie vers un PER présenté comme possible « selon les conditions du contrat ». La possibilité ouverte par la loi Pacte est arrivée à échéance au **31 décembre 2022** : la page l'indique désormais explicitement. | `2ae2f38` |
+| A33 | P026 `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/`, P029 `/retraite-dirigeant/` | Abattement de 500 000 € « doublé à 600 000 € » pour une cession échelonnée : le 600 000 € de l'article 150-0 D ter, II bis, est réservé aux cessions réalisées **au profit de jeunes agriculteurs** bénéficiaires des aides à l'installation (art. 73 B du CGI) ; le contrat de cessions échelonnées ne dispense pas de cette condition de bénéficiaire (II bis, B, 6°). | `2ae2f38` |
+| A03 | P010 `/entreprises/tpe-pme/` | Résiliation infra-annuelle étendue à « tout contrat » : elle ne couvre que les contrats d'assurance de **dommages aux biens professionnels** (art. L113-15-2 du code des assurances), et prend effet **un mois** après la notification. | `2ae2f38` |
+
+### 15.2 Sources utilisées pour ce lot
+
+| Source | Objet de la vérification | Référence | Date |
+|---|---|---|---|
+| Urssaf — taux de cotisations des professions libérales réglementées (Cipav et hors Cipav) | Maladie 2 à 0,30 % dans la limite de 3 PASS (144 180 €) ; assiette maximale de 3 PASS ; cotisation maximale de 433 € | https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-plr-cipav.html | mis à jour le 27/02/2026 |
+| Barèmes des travailleurs indépendants (artisans, commerçants, libéraux non réglementés) | Maladie 2 à **0,50 %** dans la limite de **5 PASS (240 300 €)** ; cotisation minimale sur 40 % du PASS (19 224 €), soit 96 € | https://www.urssaf.fr (barèmes SSI) ; réforme de l'assiette : loi n° 2023-1250 du 26/12/2023, décret n° 2024-688 du 05/07/2024 | barèmes 2026 |
+| PASS 2026 | 48 060 € (4 005 € par mois) ; 1 PASS / 730 = 65,84 € par jour | Urssaf / Sécurité sociale | 2026 |
+| Code général des impôts, art. 150-0 D ter, II bis A et B | Abattement porté à 600 000 € pour les cessions au profit de jeunes agriculteurs (art. 73 B), y compris en cas de cessions échelonnées, la condition de bénéficiaire restant exigée (B, 6°) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051216284 | modifié par la loi n° 2025-127 du 14/02/2025, art. 70 |
+| impots.gouv.fr — fiche « Dirigeant d'une société soumise à l'IS, cession de parts et départ à la retraite » | Prolongation jusqu'au 31/12/2031 ; 600 000 € réservé aux cessions au profit de jeunes agriculteurs, applicable aux cessions depuis le 01/01/2025 | https://www.impots.gouv.fr/professionnel/questions/dirigeant-de-societe-je-cede-mes-parts-pour-partir-en-retraite-puis-je | consulté le 17/12/2026 |
+| Code des assurances, art. L113-15-2 | Résiliation infra-annuelle des contrats de dommages aux biens professionnels (≤ 10 salariés, CA ou bilan ≤ 2 M€), après un an, effet un mois après notification | https://www.legifrance.gouv.fr (code des assurances) | 17/12/2026 |
+| Article 73 B du CGI | Aides à l'installation des jeunes agriculteurs, condition du taux majoré | https://www.legifrance.gouv.fr (CGI) | 17/12/2026 |
+
+### 15.3 État du corpus après deux lots de corrections
+
+| Indicateur | Initial | Après lot 1 | Après lot 2 |
+|---|---|---|---|
+| Anomalies corrigées | 0 | 15 | **21** |
+| Fichiers HTML modifiés | 0 | 17 | **26** |
+| Anomalies CRITIQUE restantes | 2 | 1 | **1** (A64) |
+| Anomalies ÉLEVÉE restantes | 13 | 9 | **3** (A65, A66, A67) |
+| Anomalies MOYENNE restantes | 29 | 23 | **23** |
+| Anomalies FAIBLE restantes | 45 | 41 | **41** |
+| Anomalies au statut INCORRECT restantes | 13 | 6 | **2** (A64, A76) |
+| Total restant | 89 | 74 | **68** |
+
+Les trois anomalies élevées qui subsistent (A65, A66, A67) sont toutes des pages institutionnelles **bloquées** : elles demandent des informations que seul l'exploitant du site détient (§ 14.4). Le travail restant est donc intégralement composé d'anomalies MOYENNE (23) et FAIBLE (41), corrigeables sans données externes.
+
+### 15.4 Effet de fond du lot 2
+
+Ce lot corrige la catégorie d'erreurs la plus dangereuse du site : **un taux unique appliqué à des populations qui n'ont pas le même régime**. Les quatre pages concernées par A17 décrivaient la cotisation « maladie 2 » des indépendants à 0,30 % jusqu'à 3 PASS, ce qui est le barème des professions libérales réglementées, et non celui des artisans et commerçants (0,50 % jusqu'à 5 PASS). Un artisan qui budgétait sa cotisation sur cette base sous-estimait sa charge de plusieurs centaines d'euros et surestimait son plafond d'indemnité journalière d'un facteur trois. C'est exactement le garde-fou posé au début de l'audit : ne jamais généraliser une règle d'une catégorie professionnelle à tous les indépendants.
+
+A33 relève du même mécanisme, sur le terrain fiscal : une condition de **bénéficiaire** (l'acquéreur doit être un jeune agriculteur) avait été transformée en condition de **forme** (cession échelonnée). La page promettait donc un abattement majoré à des dirigeants qui n'y ont pas droit.
+
+### 15.5 Suite
+
+Lots suivants, par ordre de rentabilité décroissante :
+
+1. **Balayage des 41 anomalies FAIBLE** — imprécisions de renvoi, omissions secondaires, formulations approximatives ; par lots de dix pages, avec recomptage après chaque lot.
+2. **Balayage des 23 anomalies MOYENNE** — même méthode, en commençant par les lots 01 à 03, dont les pages sont les plus lues.
+3. **A76** (statut INCORRECT, lot 09) à traiter dans le lot MOYENNE correspondant.
+4. **A64 à A67** : en attente des informations du responsable du site.
