@@ -3535,3 +3535,34 @@ Une déclaration d'accessibilité suppose trois éléments que le site ne peut p
 ### 27.2 État final de ce cycle
 - **73 anomalies corrigées sur 89**, 1 close sans objet (A09).
 - **15 restantes** : 5 bloquées par les données de l'exploitant (A64, A65, A66, A67, A69 — 7 pages), 1 partielle (A74), 5 invérifiables en l'état (A27, A43, A54, A59, A89), 4 demandant un complément d'instruction (A12, A16, A44, A57).
+
+## 28. LOT 15 — DÉBLOCAGE A64 ET A65 PAR LES SOURCES DE L'ÉDITEUR
+
+Les deux pages publiques de l'éditeur ont été ouvertes et lues : `comparateurpro.fr/mentions-legales/` et `…/mentions-legales/politique-de-confidentialite-donnees-personnelles.html` (politique mise à jour du 18 novembre 2026). Les informations d'identification ne sont donc plus « à valider » : elles sont **connues, datées et reprises**.
+
+### 28.1 Données reprises
+- **Éditeur** : Hellodevis, SAS au capital de 30 000 €, siège 5 avenue de la République, 75011 Paris, **RCS Paris B 798 043 634**.
+- **Hébergeur** : **OVH**, ZI Les Huttes, route de la Ferme Masson, 59820 Gravelines, 03 20 19 20 00 ; données hébergées en France, sans export hors Union européenne.
+- **Directeur de la publication** : non nommé sur les pages de l'éditeur. La page reprend donc la règle légale applicable à une personne morale — le représentant légal, sauf désignation d'une autre personne — plutôt que d'inventer un nom.
+- **Contacts** : contact@comparateurpro.fr, dpo@comparateurpro.fr, 07 56 98 60 82.
+- **Responsable des traitements** : Pierre Bénateau.
+- **Finalités et bases légales** : mise en relation et transmission de la demande (consentement) ; affectation automatique à des fournisseurs (intérêt légitime) ; confirmation téléphonique et rendez-vous (consentement) ; audiences publicitaires personnalisées et similaires (intérêt légitime) ; vérification anti-robot via Twilio (intérêt légitime).
+- **Durées** : demandes de devis **6 mois**, puis anonymisation par hachage, données anonymisées conservées **3 ans** pour la conformité.
+- **Droits** : accès, rectification, effacement, opposition, limitation, portabilité, retrait du consentement — réponse sous un mois ; réclamation CNIL, 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07.
+
+### 28.2 Pages corrigées
+
+| Page | Ce qui change |
+|---|---|
+| P068 `/informations/mentions-legales/` | Le bloc « **Validation requise** » (« ne pas publier cette page comme définitive ») est remplacé par le bloc d'identification réel. Titre et meta description alignés : ils annonçaient encore des « informations à valider ». |
+| P069 `/informations/confidentialite/` | Le bloc « **Information à valider avant publication** » devient « Responsable de traitement, finalités et durées », avec les éléments vérifiables ci-dessus. Le titre de page ne porte plus la mention « Données à valider ». |
+| P064 `/informations/qui-sommes-nous/` | « Informations à compléter avant publication » remplacé par l'identité de l'éditeur et les contacts. |
+| P063 `/informations/` | La section « Ce que ces pages ne peuvent pas encore affirmer » distingue désormais ce qui est vérifié (identité, cadre des données) de ce qui reste ouvert (traceurs, partenaires, accessibilité). |
+
+### 28.3 Ce qui reste bloqué, et pourquoi
+- **A66** (traceurs) : la politique de l'éditeur mentionne un suivi par Google Analytics et des modules publicitaires, mais **l'inventaire réel** dépend des scripts effectivement déployés sur ce site, qui n'en charge aucun. Écrire une liste de cookies supposerait décrire une installation qui n'existe pas.
+- **A67** (partenaires et rémunération) : les pages de l'éditeur ne publient **aucune liste de partenaires** ni le mode de commissionnement. Rien à reprendre.
+- **A69** (médiation) : les coordonnées publiées ne comportent **pas** de dispositif de médiation de la consommation. Le champ reste donc vide plutôt que rempli par un nom plausible.
+- **A74** (accessibilité) : aucun état de conformité n'est publié par l'éditeur.
+
+**État après quinze lots** : **A64 et A65 corrigées — 75 anomalies corrigées sur 89**, 1 close sans objet. Restent 13 : A66, A67, A69, A74 (partielle), A12, A16, A27, A43, A44, A54, A57, A59, A89.
