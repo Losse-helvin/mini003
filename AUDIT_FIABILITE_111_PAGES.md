@@ -749,3 +749,318 @@ Pages du lot : P011 `/entreprises/eti-grandes-entreprises/`, P012 `/assurances/s
 | 7 | P012, P013, P020 | Barème maladie 1 : 6,5 % au-delà de 3 PASS | Corrige la sortie du barème |
 
 **Suite** : lot 03 — P021 à P030 (épargne, retraite, PER, produits d'épargne). Aucune modification n'a été apportée au site à l'issue de ce lot.
+
+---
+
+## 4. LOT 03 — P021 à P030 (épargne, retraite, patrimoine, RC professionnelle)
+
+Pages du lot : P021 `/assurances/epargne-retraite/`, P022 `/assurances/epargne-retraite/retraite-dirigeant/`, P023 `/assurances/epargne-retraite/per-individuel/`, P024 `/assurances/epargne-retraite/retraite-collective/`, P025 `/assurances/epargne-retraite/epargne-salariale/`, P026 `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/`, P027 `/assurances/rc-pro/`, P028 `/assurances/rc-pro/rc-exploitation/`, P029 `/assurances/rc-pro/rc-dirigeants/`, P030 `/assurances/rc-pro/rc-medicale/`.
+
+**Point de méthode propre à ce lot** : deux blocs très différents. Le bloc épargne-retraite repose sur des règles fiscales récentes, dont la loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026) qui a modifié le PER au 1er janvier 2026 : ces règles ont été vérifiées à la source, y compris la doctrine publiée le 10 août 2026. Le bloc RC repose sur le Code des assurances et le Code de la santé publique, vérifiés article par article.
+
+### 4.1 P021 — Épargne, retraite et patrimoine — `/assurances/epargne-retraite/`
+
+- **Thématique** : page pivot (PER, épargne salariale, retraite du dirigeant), mécanisme de déduction du PER.
+- **Public** : dirigeants, indépendants, employeurs.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| PER créé par la loi Pacte, « ouvert à tous : aucune condition de situation professionnelle ni d'âge » | **VÉRIFIÉ** | Aucun : le PER est ouvert à toute personne physique, quel que soit son statut. | Loi n° 2019-486 du 22 mai 2019 ; impots.gouv.fr | Aucune | section « PER individuel » |
+| Déduction des versements : « un dixième du PASS ou un dixième des revenus d'activité borné à huit fois ce plafond, le plus élevé s'appliquant, diminué de l'épargne retraite professionnelle déjà constituée » | **VÉRIFIÉ** | Aucun : c'est exactement la mécanique de l'article 163 quatervicies du CGI. | CGI, art. 163 quatervicies ; BOFiP, BOI-IR-BASE-20-50-20 | Aucune | section « Déduction » |
+| « la fraction de limite non utilisée est reportable pendant cinq ans… le délai passant de trois à cinq ans par l'article 10 de la loi n° 2026-103 du 19 février 2026 » | **VÉRIFIÉ** | Aucun. L'article 10 de la loi de finances pour 2026 remplace « trois » par « cinq » au b du 2 du I de l'article 163 quatervicies, à compter de l'imposition des revenus 2026. | Loi n° 2026-103 du 19 février 2026, art. 10 ; BOFiP, BOI-IR-BASE-20-50-30 du 10 août 2026 | Aucune | idem |
+| « tout titulaire ayant atteint 70 ans ne peut plus déduire ses versements depuis le 1er janvier 2026 (article 9 de la même loi) » | **VÉRIFIÉ** | Aucun : règle codifiée au dernier alinéa de l'article 163 quinvicies du CGI, l'âge s'appréciant à la date de chaque versement. | Loi n° 2026-103, art. 9 ; BOFiP du 10 août 2026 | Aucune (préciser que l'âge s'apprécie à la date du versement) | idem |
+| Garanties déductibles (décès, invalidité, perte d'autonomie) ; prévoyance complémentaire, perte d'emploi et valeur de rachat exclues | **VÉRIFIÉ** | Aucun : cette distinction est celle de l'article 154 bis et de la doctrine. | CGI, art. 154 bis ; BOFiP | Aucune | idem |
+| « En cas de décès, les sommes bénéficient d'un abattement successoral de 152 500 € par bénéficiaire » | **À NUANCER** (MOYENNE) | L'abattement de 152 500 € par bénéficiaire (art. 990 I du CGI) ne joue que pour la part du PER souscrite sous forme **assurantielle** et pour les primes versées avant 70 ans. Un PER bancaire (compte-titres) relève des règles successorales de droit commun, sans cet abattement. Écrit sans réserve, le chiffre laisse croire à un avantage universel. | CGI, art. 990 I et 757 B ; CMF, art. L224-1 s. | « Pour un PER souscrit sous forme assurantielle, les capitaux correspondant à des primes versées avant 70 ans bénéficient d'un abattement de 152 500 € par bénéficiaire ; pour un PER bancaire, les règles successorales de droit commun s'appliquent. » | section « PER individuel » |
+| PEE : sommes indisponibles cinq ans, avec une liste de déblocages (mariage, naissance, divorce, résidence principale, surendettement, chômage, invalidité) | **PARTIELLEMENT EXACT** (FAIBLE) | La liste est exacte mais incomplète : le décès et la création ou reprise d'entreprise figurent aussi parmi les cas légaux de déblocage anticipé. | Code du travail, art. L3332-25 et R3324-22 | Compléter la liste par « décès » et « création ou reprise d'entreprise ». | section « PEE et Perco » |
+| « La mise en place d'un PEE ou d'un **Perco** relève d'un accord collectif » | **OBSOLÈTE** (MOYENNE) | Aucun Perco ne peut plus être mis en place depuis le 1er octobre 2020 : il a été remplacé par le PER d'entreprise collectif. Les plans existants continuent de vivre, mais la page présente le Perco comme un dispositif courant, ce qui induit en erreur un employeur qui voudrait en créer un. | Loi n° 2019-486, art. 71 s. ; Service-Public Entreprendre, fiche Perco | « Le Perco ne peut plus être mis en place depuis le 1er octobre 2020 : les plans existants continuent de fonctionner et peuvent être transférés vers un PER d'entreprise collectif. » | section « PEE et Perco » |
+| Sortie du PEE et du Perco, transfert vers un PER, sortie en rente ou en capital « si l'accord collectif le prévoit » | **VÉRIFIÉ** | Aucun sur le principe de la sortie et du transfert. | Loi n° 2019-486 ; Code du travail, art. L3332-25 | Aucune | idem |
+| Service « Mes contrats épargne retraite » du compte retraite, sur **info-retraite.gouv.fr** | **À NUANCER** (FAIBLE) | Le service existe bien, mais le domaine public du groupement d'intérêt public est **info-retraite.fr** ; l'adresse « info-retraite.gouv.fr » n'est pas le point d'entrée officiel. Une adresse inexacte annule l'utilité du conseil. | GIP Info Retraite (info-retraite.fr) | Remplacer par « info-retraite.fr ». | mention du service |
+| « Rien n'interdit de détenir plusieurs PER » et la limite se calcule pour l'ensemble des versements du foyer | **VÉRIFIÉ** | Aucun : la limite est individuelle mais s'applique à l'ensemble des versements déductibles de la personne, et l'épargne retraite professionnelle vient en diminution. | CGI, art. 163 quatervicies ; BOFiP, BOI-IR-BASE-20-50-20 | Aucune | idem |
+
+**Synthèse P021** : 7 affirmations vérifiées, 1 partiellement exacte, 2 à nuancer, 1 obsolète. **Note : 84/100.** La partie fiscale est d'une précision rare — les articles 9 et 10 de la loi de finances pour 2026 sont cités au bon numéro et avec la bonne date d'effet. Les faiblesses portent sur l'environnement du produit : Perco présenté comme actuel, abattement successoral généralisé, adresse du service public erronée.
+
+**Corrections prioritaires** : (1) Perco : plus de création possible depuis le 1er octobre 2020 ; (2) 152 500 € réservé aux PER assurantiels ; (3) info-retraite.fr.
+
+### 4.2 P022 — Retraite du dirigeant — `/assurances/epargne-retraite/retraite-dirigeant/`
+
+- **Thématique** : droits obligatoires, lecture de carrière, cession au départ à la retraite.
+- **Public** : dirigeants et indépendants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Taux plein avant l'âge du taux plein automatique : c'est la durée d'assurance totale, tous régimes confondus, qui compte | **VÉRIFIÉ** | Aucun sur le principe. | CSS, art. L351-1 ; info-retraite.fr | Aucune | section « Lire sa carrière » |
+| « Le nombre de trimestres exigé dépend de la date de naissance — il augmente pour les générations nées jusqu'en 1967, puis devient constant » | **À NUANCER** (MOYENNE) | Deux difficultés. D'une part la génération charnière de la trajectoire antérieure était 1965 (172 trimestres), pas 1967. D'autre part la réforme de 2023 a été suspendue par la loi de financement de la sécurité sociale pour 2026 : la règle applicable en 2026 doit être reconfrontée au texte en vigueur avant d'être publiée en dur. | CSS, art. L161-17-3 ; LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025) ; info-retraite.fr | « Le nombre de trimestres exigé dépend de votre génération et des réformes successives : vérifiez votre durée d'assurance requise sur info-retraite.fr, la réforme de 2023 ayant été suspendue par la loi de financement de la sécurité sociale pour 2026. » | phrase sur les trimestres |
+| Cession de titres d'une société à l'IS : abattement fixe de 500 000 € (art. 150-0 D ter), conditions cumulatives (PME européenne, 5 ans d'activité, 5 ans de direction, 25 % des droits, titres détenus 1 an, cessation de fonctions dans les 24 mois) | **VÉRIFIÉ** | Aucun : la liste des conditions est exacte, y compris le seuil de 25 % et le délai de deux ans. | CGI, art. 150-0 D ter ; impots.gouv.fr, fiche « Dirigeant d'une société soumise à l'IS… » (26 octobre 2026) | Aucune | section « Céder au départ à la retraite » |
+| Abattement « prolongé jusqu'au 31 décembre 2031 » | **VÉRIFIÉ** | Aucun : article 70 de la loi de finances pour 2025. | Loi de finances pour 2025, art. 70 ; impots.gouv.fr | Aucune | idem |
+| Formulaire 2074 DIR | **VÉRIFIÉ** | Aucun. | impots.gouv.fr | Aucune | idem |
+| « Mon compte retraite (**info-retraite.gouv.fr**)… agrège le relevé de carrière de tous les régimes et liste les contrats détenus (PER, Perco, Perp) » | **À NUANCER** (FAIBLE) | Le service et son contenu sont exacts ; seule l'adresse est erronée (le domaine officiel est info-retraite.fr). | GIP Info Retraite | Remplacer par « info-retraite.fr ». | section « Estimer sans se tromper » |
+| Relevés d'indemnités journalières : ils valident des trimestres et doivent être conservés | **VÉRIFIÉ** | Aucun. | CSS, art. L351-1 s. ; ameli.fr | Aucune | idem |
+| « Un dirigeant salarié relève des régimes des salariés, dont la retraite complémentaire Agirc-Arrco, obligatoire dans le secteur privé ; un indépendant relève de son propre régime » | **VÉRIFIÉ** | Aucun. | Agirc-Arrco ; Service-Public Entreprendre | Aucune | FAQ |
+| « la CNAVPL et les caisses de régime professionnel… (Agirc-Arrco pour les salariés et assimilés, CIPAV ou équivalents selon la profession) » | **À NUANCER** (FAIBLE) | La CIPAV a été intégrée au régime des travailleurs indépendants : la présenter comme une caisse « ou équivalent » à côté de la CNAVPL est daté. | Urssaf / SSI (réorganisation des caisses) | Supprimer la mention de la CIPAV ou la présenter comme un régime en cours de rattachement. | section « Lire sa carrière » |
+
+**Synthèse P022** : 6 affirmations vérifiées, 3 à nuancer. **Note : 88/100.** Page prudente et bien structurée, dont le seul point de fond à reprendre est la règle de durée d'assurance, rendue incertaine par la suspension de la réforme de 2023.
+
+**Corrections prioritaires** : (1) durée d'assurance à reconfronter ; (2) info-retraite.fr ; (3) mention de la CIPAV.
+
+### 4.3 P023 — PER individuel — `/assurances/epargne-retraite/per-individuel/`
+
+- **Thématique** : comparaison des PER, frais, supports, transferts, fiscalité d'entrée et de sortie.
+- **Public** : épargnants et dirigeants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Limite de déduction : « 10 % du PASS, ou 10 % des revenus d'activité retenus dans la limite de huit fois ce plafond », diminuée de l'épargne retraite professionnelle | **VÉRIFIÉ** | Aucun. | CGI, art. 163 quatervicies ; BOFiP, BOI-IR-BASE-20-50-20 et BOI-IR-BASE-20-50-10 | Aucune | section « La limite de déduction » |
+| Report de la fraction inutilisée porté de trois à cinq ans (loi n° 2026-103, art. 10, imposition des revenus 2026) | **VÉRIFIÉ** | Aucun, y compris la date d'effet. | Loi n° 2026-103 du 19 février 2026, art. 10 ; BOFiP du 10 août 2026 | Aucune | idem |
+| Versements non déductibles à partir de 70 ans depuis le 1er janvier 2026 (art. 9), l'âge s'appréciant à la date du versement | **VÉRIFIÉ** | Aucun. | Loi n° 2026-103, art. 9 ; BOFiP du 10 août 2026 | Aucune | idem |
+| Garanties déductibles limitées (décès, invalidité, perte d'autonomie) | **VÉRIFIÉ** | Aucun. | CGI, art. 154 bis ; BOFiP | Aucune | idem |
+| Transfert d'épargne salariale, de Perp ou d'anciens contrats d'entreprise vers un PER, avec conservation du traitement fiscal d'origine | **VÉRIFIÉ** | Aucun : le transfert est neutre fiscalement et les sommes gardent leur compartiment d'origine. | Loi n° 2019-486 ; CMF, art. L224-6 s. | Aucune | section « Transférer plutôt que cumuler » |
+| « Un contrat d'assurance-vie peut également être transféré [vers un PER] selon les conditions du contrat et du dispositif » | **INCORRECT** (ÉLEVÉE) | Le transfert direct d'une assurance-vie vers un PER **n'existe plus depuis le 1er janvier 2023** : le mécanisme transitoire ouvert par la loi Pacte (rachat avec abattement doublé en cas de réinvestissement) a pris fin le 31 décembre 2022. Il n'existe aujourd'hui que le rachat, imposé selon les règles propres à l'assurance-vie, suivi d'un versement volontaire sur le PER. La page laisse croire à un transfert neutre qui n'existe pas. | Loi n° 2019-486, art. 72 (dispositif temporaire) ; CMF, art. L224-6 | « Le transfert direct d'une assurance-vie vers un PER n'est plus possible depuis le 1er janvier 2023. Seul un rachat, suivi d'un versement volontaire sur le PER, permet de réaffecter l'épargne — avec la fiscalité propre au rachat et sans conserver l'antériorité fiscale du contrat. » | section « Transférer plutôt que cumuler » et FAQ |
+| « le PER individuel a pris le relais du PERP et du contrat Madelin, retirés de la vente le 1er octobre 2020 » | **VÉRIFIÉ** | Aucun. | Loi n° 2019-486, art. 108 | Aucune | FAQ |
+| « Les performances passées ou exemples commerciaux ne garantissent aucun rendement futur » ; risque de perte en capital | **VÉRIFIÉ** | Aucun : mention conforme aux obligations d'information et à la position de l'AMF. | AMF ; Code monétaire et financier | Aucune | section « Points de vigilance » |
+| Frais de transfert : « certains les facturent, d'autres les offrent, les conventions de transfert le précisent » | **À NUANCER** (FAIBLE) | Depuis le décret n° 2024-682 du 4 juillet 2024, les frais de transfert sont **plafonnés à 1 % des droits acquis** et deviennent nuls au-delà de dix ans. La page omet ce plafond légal, qui protège pourtant le lecteur. | CMF, art. D224-18 ; décret n° 2024-682 du 4 juillet 2024 | Ajouter : « ces frais sont plafonnés à 1 % des droits acquis et nuls au-delà de dix ans ». | idem |
+
+**Synthèse P023** : 7 affirmations vérifiées, 1 incorrecte, 1 à nuancer. **Note : 82/100.** Sur la fiscalité du PER, la page est à jour et exacte, y compris les deux articles de la loi de finances pour 2026. L'erreur sur l'assurance-vie est le point noir : elle survit dans trois passages (deux sections et la FAQ) et concerne une opération que des lecteurs pourraient croire possible.
+
+**Corrections prioritaires** : (1) suppression du transfert assurance-vie ; (2) ajout du plafond de 1 % des frais de transfert.
+
+### 4.4 P024 — Retraite collective — `/assurances/epargne-retraite/retraite-collective/`
+
+- **Thématique** : PER collectif, PER obligatoire, ancien Perco, participation et intéressement.
+- **Public** : employeurs, DRH, représentants du personnel.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| PER d'entreprise collectif « en principe facultatif » pour le salarié, avec possibilité d'adhésion automatique prévue par le règlement | **VÉRIFIÉ** | Aucun : l'adhésion est facultative, sauf clause d'adhésion par défaut prévue par l'accord. | CMF, art. L224-2 s. ; Service-Public Entreprendre | Aucune | introduction |
+| PER obligatoire (PERO) : catégories définies, adhésion obligatoire | **VÉRIFIÉ** | Aucun sur le fond ; l'acronyme officiel est **PERO**, et « PEREC » employé plus bas n'est pas la terminologie administrative. | CMF, art. L224-2 ; Service-Public Entreprendre | Harmoniser sur « PER obligatoire (PERO) ». | section « Trois régimes » |
+| Anciens Perco : dispositif distinct, toujours en vigueur pour les plans en place | **VÉRIFIÉ** | Aucun : c'est la formulation correcte, à l'inverse de P021. | Service-Public Entreprendre, fiche Perco | Aucune | section « Ancien PERCO » |
+| Participation : obligatoire dans les entreprises d'au moins 50 salariés, appréciation sur cinq années | **VÉRIFIÉ** | Aucun : 50 salariés pendant cinq exercices civils consécutifs. | Code du travail, art. L3322-1 | Aucune | section « participation » |
+| Participation placée dans un plan « sous 15 jours » et exonérée d'impôt sur le revenu dans les limites du texte | **VÉRIFIÉ** | Aucun : délai de 15 jours pour demander le versement immédiat, à défaut placement dans le plan. | Code du travail, art. L3324-6 et L3324-10 | Aucune | idem |
+| Intéressement : facultatif, par accord ou décision unilatérale, plafonné globalement à 20 % de la masse salariale et par salarié au montant annuel publié | **VÉRIFIÉ** | Aucun : plafond global de 20 % du total des salaires, plafond individuel annuel fixé par décret. | Code du travail, art. L3314-4 et L3314-8 ; Service-Public Entreprendre | Aucune | idem |
+| Silence du salarié dans le délai de 15 jours : placement automatique dans le plan | **VÉRIFIÉ** | Aucun. | Code du travail, art. L3324-12 | Aucune | idem |
+| Forfait social : « taux standard de 20 %, taux réduits de 8 %, 10 % ou 16 % selon la nature des versements (16 % pour les alimentant un Perco) » | **À NUANCER** (FAIBLE) | Le taux standard de 20 % est exact ; la grille des taux réduits a été réformée plusieurs fois et le rattachement du taux de 16 % au Perco n'a pas pu être confirmé sur une source officielle dans ce lot. À vérifier sur la fiche forfait social de l'Urssaf avant publication. | Urssaf, fiche « Forfait social » (à vérifier) | Vérifier la grille, ou renvoyer à la fiche Urssaf sans citer de taux. | idem |
+| Agirc-Arrco : affiliation obligatoire, point unique depuis 2019, valeur d'achat fixée par le conseil d'administration avec effet au 1er janvier suivant | **VÉRIFIÉ** | Aucun. | Agirc-Arrco, réglementation | Aucune | section retraite |
+
+**Synthèse P024** : 8 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** Page la mieux construite du lot sur les dispositifs collectifs : elle distingue correctement PER collectif, PER obligatoire et Perco historique, là où P021 les confond.
+
+**Corrections prioritaires** : (1) acronyme PERO ; (2) grille du forfait social à vérifier.
+
+### 4.5 P025 — Épargne salariale — `/assurances/epargne-retraite/epargne-salariale/`
+
+- **Thématique** : participation, intéressement, PEE, partage de la valeur, sources de vérification.
+- **Public** : employeurs de TPE/PME.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Participation : obligatoire à partir de 50 salariés, facultative en deçà | **VÉRIFIÉ** | Aucun. | Code du travail, art. L3322-1 | Aucune | FAQ |
+| Intéressement : prime liée aux résultats, par accord ou décision unilatérale | **VÉRIFIÉ** | Aucun. | Code du travail, art. L3312-1 s. ; economie.gouv.fr | Aucune | idem |
+| À défaut de demande de versement immédiat, les sommes sont placées dans un plan et deviennent indisponibles (cinq ans, ou jusqu'à la retraite) | **VÉRIFIÉ** | Aucun. | Code du travail, art. L3324-12 et L3332-25 | Aucune | idem |
+| Dispositif de partage de la valeur : depuis le 1er janvier 2025, entreprises de 11 à 49 salariés réalisant un bénéfice net d'au moins 1 % du chiffre d'affaires pendant trois exercices consécutifs | **VÉRIFIÉ** | Aucun : dispositif expérimental issu de la loi du 29 novembre 2023. | Loi n° 2023-1107 du 29 novembre 2023, art. 6 ; economie.gouv.fr | Aucune | encadré |
+| Prime de partage de la valeur : dérogation pour les entreprises de moins de 50 salariés dont les salariés perçoivent moins de trois SMIC, primes versées jusqu'au 31 décembre 2026 | **VÉRIFIÉ** | Aucun : régime d'exonération temporaire conforme au texte. | Loi n° 2023-1107 ; Urssaf, fiche prime de partage de la valeur | Aucune | idem |
+| « Mon compte retraite (info-retraite.gouv.fr) » | **À NUANCER** (FAIBLE) | Adresse erronée : le service officiel est sur info-retraite.fr. | GIP Info Retraite | Remplacer par « info-retraite.fr ». | section sources |
+| Source « Service-Public, fiche F35063, vérifiée le 01/09/2023 » | **À NUANCER** (FAIBLE) | Fiche citée avec une date de vérification de plus de trois ans, alors que la page traite de droits évolutifs (retraite, épargne salariale). | Service-Public Entreprendre | Re-vérifier la fiche et actualiser la date. | mentions de source |
+| « Les primes et leurs plafonds (participation, intéressement, prime de partage de la valeur) se discutent ensuite » ; renvoi aux comptes officiels (Agirc-Arrco, compte ameli, règlement du plan) | **VÉRIFIÉ** | Aucun : la méthode de vérification proposée est exacte. | Agirc-Arrco ; ameli.fr ; Service-Public Entreprendre | Aucune | section sources |
+
+**Synthèse P025** : 6 affirmations vérifiées, 2 à nuancer. **Note : 89/100.** Bonne page opérationnelle ; les deux réserves sont documentaires (adresse et fraîcheur d'une fiche), non substantielles.
+
+**Corrections prioritaires** : info-retraite.fr ; actualiser la fiche F35063.
+
+### 4.6 P026 — Gestion de patrimoine des dirigeants — `/assurances/epargne-retraite/gestion-patrimoine-dirigeants/`
+
+- **Thématique** : cession au départ à la retraite, abattements, fiscalité des plus-values, méthode de vérification.
+- **Public** : dirigeants cédants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| PME européenne : moins de 250 salariés et chiffre d'affaires inférieur à 50 M€ **ou** bilan inférieur à 43 M€ | **VÉRIFIÉ** | Aucun : les deux seuils sont exacts, y compris les 43 M€ — ce que P007 rate encore. | CGI, art. 150-0 D ter ; impots.gouv.fr (26 octobre 2026) | Aucune | section « Céder pour partir » |
+| Société : implantation UE/EEE, activité éligible exercée cinq ans sans interruption, soumise à l'IS | **VÉRIFIÉ** | Aucun. | CGI, art. 150-0 D ter | Aucune | idem |
+| Dirigeant : cinq ans de direction continue, 25 % au moins des droits de vote ou des bénéfices, titres détenus depuis douze mois, cession de la totalité des titres | **VÉRIFIÉ** | Aucun sur les conditions ; préciser que la cession de plus de 50 % des droits suffit lorsque le cédant en détient davantage serait plus exact. | CGI, art. 150-0 D ter, II, 1° | Ajouter la précision des 50 %. | idem |
+| Cessation de toute fonction et retraite dans les 24 mois précédant ou suivant la cession | **VÉRIFIÉ** | Aucun. | CGI, art. 150-0 D ter | Aucune | idem |
+| Formulaire 2074 DIR ; abattement appliqué sur le gain net pour l'impôt seul, prélèvements sociaux calculés sur le gain avant abattement | **VÉRIFIÉ** | Aucun : point souvent faux, ici exact. | CGI, art. 150-0 D ter ; impots.gouv.fr | Aucune | idem |
+| Abattement de 500 000 € maintenu pour les cessions jusqu'au 31 décembre 2031 (loi de finances pour 2025) | **VÉRIFIÉ** | Aucun : article 70 de la loi de finances pour 2025. | Loi de finances pour 2025, art. 70 ; impots.gouv.fr | Aucune | idem |
+| « **et doublé à 600 000 €** lorsque la cession s'échelonne sur trois ans dans les conditions prévues par le texte » | **INCORRECT** (ÉLEVÉE) | Le passage à 600 000 € ne récompense pas l'échelonnement : il est réservé aux cessions réalisées au profit de **jeunes agriculteurs** bénéficiaires des aides à l'installation (art. 150-0 D ter, II bis). L'échelonnement n'est qu'une modalité d'application de ce dispositif agricole. En l'état, la phrase promet un avantage fiscal qui n'existe pas pour un dirigeant ordinaire. | CGI, art. 150-0 D ter, II bis ; impots.gouv.fr, fiche du 26 octobre 2026 | « L'abattement est porté à 600 000 € lorsque la cession est réalisée au profit de jeunes agriculteurs bénéficiant des aides à l'installation, y compris dans le cadre d'un contrat de cession échelonnée. » | section « Céder pour partir » |
+| Entreprise individuelle à l'IR : article 151 septies A, cinq ans d'activité, cessation et retraite dans les deux années, pas plus de 50 % du cessionnaire | **VÉRIFIÉ** | Aucun : les quatre conditions sont exactes. | CGI, art. 151 septies A ; impots.gouv.fr (13 octobre 2026) | Aucune | idem |
+| « Exonération totale jusqu'à 500 000 € et partielle entre 500 000 € et 1 000 000 €, sous conditions de taille (moins de 250 salariés, seuils de CA et bilan) et d'ancienneté d'activité (cinq ans) » | **À NUANCER** (MOYENNE) | Le barème 500 000 / 1 000 000 € est exact, mais il relève de l'**article 238 quindecies** (transmission d'une entreprise individuelle ou d'une branche complète d'activité), qui n'exige pas de condition de taille — celle-ci appartient à l'article 151 septies A. L'article 151 septies B, cité nulle part, traite des immeubles. En l'état, trois régimes sont mélangés. | CGI, art. 238 quindecies et 151 septies A et B ; BOFiP, BOI-BIC-PVMV-40-20-50 | « Pour la cession d'une entreprise individuelle ou d'une branche complète d'activité, l'article 238 quindecies du CGI exonère totalement la plus-value jusqu'à 500 000 € et partiellement jusqu'à 1 000 000 €, après cinq ans d'activité. » | idem |
+| PFU : 12,8 % d'impôt et 18,6 % de prélèvements sociaux pour les cessions réalisées depuis le 1er janvier 2025 (17,2 % auparavant) | **VÉRIFIÉ** | Aucun sur les taux : la hausse de CSG de 1,4 point (LFSS 2026, art. 12) porte les prélèvements sociaux de 17,2 % à 18,6 %, et s'applique aux revenus du patrimoine de 2025. La page ne cite toutefois pas la source de cette hausse, ce qui la rend difficile à vérifier pour le lecteur. | LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025), art. 12 ; impots.gouv.fr | Ajouter la référence de la LFSS 2026 et rappeler que l'assurance-vie, le PEL et le CEL restent à 17,2 %. | idem |
+
+**Synthèse P026** : 8 affirmations vérifiées, 1 incorrecte, 1 à nuancer. **Note : 84/100.** C'est la page la plus technique du lot et elle est globalement exacte, y compris sur des subtilités (prélèvements sociaux avant abattement, seuil de bilan à 43 M€). Le passage sur les 600 000 € est en revanche une erreur d'attribution qui peut faire échouer une stratégie de cession.
+
+**Corrections prioritaires** : (1) 600 000 € = jeunes agriculteurs, pas échelonnement ; (2) identifier 238 quindecies et retirer la condition de taille ; (3) citer la LFSS 2026 pour les 18,6 %.
+
+### 4.7 P027 — RC Pro (page pivot) — `/assurances/rc-pro/`
+
+- **Thématique** : périmètre de la RC professionnelle, déclaration de sinistre, prescription, trois RC distinctes.
+- **Public** : tout professionnel.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Déclaration de sinistre : « délai contractuel qui ne peut jamais être inférieur à cinq jours ouvrés — et à deux jours ouvrés en cas de vol » (art. L113-2, version en vigueur depuis le 1er avril 2018) | **VÉRIFIÉ** | Aucun : la rédaction et la date de version sont exactes. | Code des assurances, art. L113-2, 3° | Aucune | section « Déclarer un sinistre » |
+| Aggravation du risque : déclaration dans les quinze jours de la connaissance des faits, par lettre recommandée | **VÉRIFIÉ** | Aucun : article L113-2, 4°. | Code des assurances, art. L113-2, 4° | Aucune | idem |
+| « Sans les quatre, la déchéance ne tient pas » | **À NUANCER** (FAIBLE) | La déchéance pour déclaration tardive suppose **trois** conditions : clause expresse et limitative, préjudice démontré pour l'assureur, absence de cas fortuit ou de force majeure. Le mot « quatre » est soit une coquille, soit une allusion à une liste implicite que le lecteur ne peut pas reconstituer. | Code des assurances, art. L113-2, al. final | « La déchéance n'est acquise que si le contrat prévoit une clause expresse et limitative, si l'assureur prouve un préjudice et si le retard ne résulte ni d'un cas fortuit ni d'une force majeure. » | idem |
+| Prescription : « deux ans à compter de l'événement (article L114-1) » | **VÉRIFIÉ** | Aucun sur le délai ; pour les garanties de responsabilité, le point de départ est toutefois la réclamation du tiers ou le refus de garantie, ce que la page ne précise pas. | Code des assurances, art. L114-1 | Ajouter la précision du point de départ pour les garanties de responsabilité. | idem |
+| « une réclamation écrite adressée à l'assureur interrompt la prescription (article L114-2) » | **À NUANCER** (MOYENNE) | L'article L114-2 exige une **lettre recommandée avec accusé de réception** (ou un envoi recommandé électronique). Une réclamation « écrite » ordinaire n'interrompt pas la prescription : en l'état, la phrase peut faire perdre un droit. | Code des assurances, art. L114-2 | « L'envoi d'une lettre recommandée avec accusé de réception (ou d'un envoi recommandé électronique) à l'assureur interrompt la prescription. » | idem |
+| RC médicale : obligation propre aux professionnels et établissements de santé, sanctionnée par des mesures disciplinaires (art. L1142-2 et L1142-25 du Code de la santé publique) | **VÉRIFIÉ** | Aucun : les deux articles sont correctement mobilisés. | Code de la santé publique, art. L1142-2 et L1142-25 | Aucune | section « Trois garanties » |
+| Distinction RC exploitation / RC des dirigeants / RC médicale, et refus de comparer des garanties de nature différente | **VÉRIFIÉ** | Aucun : la distinction est pertinente et correctement expliquée. | Code des assurances ; Code de commerce (responsabilité des mandataires) | Aucune | idem |
+| Source « fiche R33756, Déclarer le sinistre à son assureur » | **NON VÉRIFIABLE** (FAIBLE) | Le numéro de fiche n'a pas pu être contrôlé dans ce lot, alors que la page s'appuie dessus pour recommander une déclaration écrite. | Service-Public Entreprendre | Vérifier le numéro de fiche ou citer la fiche par son titre seul. | mentions de source |
+
+**Synthèse P027** : 5 affirmations vérifiées, 2 à nuancer, 1 non vérifiable. **Note : 88/100.** Page juridiquement solide, dont la seule faiblesse sérieuse est la formulation de l'interruption de prescription — un point où l'imprécision a un coût direct pour l'assuré.
+
+**Corrections prioritaires** : (1) LRAR pour l'interruption de prescription ; (2) reformuler les conditions de déchéance ; (3) point de départ de la prescription en RC.
+
+### 4.8 P028 — RC exploitation — `/assurances/rc-pro/rc-exploitation/`
+
+- **Thématique** : circonstances nouvelles, dossier de sinistre, distinction avec la perte d'exploitation.
+- **Public** : artisans, commerçants, prestataires.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L113-2 parle de "circonstances nouvelles" : obligation de l'assuré, quinze jours à compter de la connaissance des faits, par lettre recommandée » | **VÉRIFIÉ** | Aucun : conforme à l'article L113-2, 4°. | Code des assurances, art. L113-2 | Aucune | section « Les situations à décrire » |
+| Déchéance possible « seulement si l'assureur démontre le cas complet prévu par la loi : clause expresse en caractères très apparents, préjudice prouvé, absence de cas fortuit ou de force majeure » | **VÉRIFIÉ** | Aucun : les trois conditions sont correctement énoncées — à l'inverse de P027 qui parle de « quatre ». | Code des assurances, art. L113-2 | Aucune | idem |
+| « Votre prime et vos garanties actuelles restent en vigueur jusqu'à la réponse de l'assureur » | **VÉRIFIÉ** | Aucun : la déclaration de circonstances nouvelles n'entraîne pas, à elle seule, modification du contrat. | Code des assurances, art. L113-4 | Aucune | idem |
+| Ne pas confondre RC exploitation et assurance perte d'exploitation | **VÉRIFIÉ** | Aucun : distinction exacte. | Code des assurances | Aucune | section dédiée |
+| Déclaration de préférence écrite, pour prouver la date et satisfaire au calendrier | **VÉRIFIÉ** | Aucun sur le conseil pratique ; la référence de fiche (R33756) reste non contrôlée. | Service-Public Entreprendre | Aucune correction de fond | section « Après le sinistre » |
+| Source « Service-Public Entreprendre — assurances selon l'activité (vérifiée le 22 septembre 2023) » | **À NUANCER** (FAIBLE) | Fiche citée avec une date de vérification de plus de trois ans. | Service-Public Entreprendre | Actualiser la date ou la fiche. | mentions de source |
+
+**Synthèse P028** : 5 affirmations vérifiées, 1 à nuancer (référence de fiche non contrôlée). **Note : 90/100.** Page précise sur un point difficile — les conditions de la déchéance — et cohérente avec le Code des assurances.
+
+**Corrections prioritaires** : actualiser la date de la fiche source.
+
+### 4.9 P029 — RC des dirigeants — `/assurances/rc-pro/rc-dirigeants/`
+
+- **Thématique** : responsabilité personnelle du mandataire, périmètre, comparaison avec la RC exploitation.
+- **Public** : dirigeants de sociétés.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « La protection joue pour le mandataire en nom propre, là où la société est la première à être attaquée » | **VÉRIFIÉ** | Aucun : la RC des dirigeants couvre la responsabilité personnelle du mandataire, distincte de celle de la société. | Code de commerce, art. L223-22 (SARL) et L225-251 (SA) | Aucune | section principale |
+| « Les fautes de gestion peuvent engager la responsabilité des mandataires selon le droit des sociétés » | **VÉRIFIÉ** | Aucun sur le principe ; la page ne cite pas les articles du Code de commerce, ce qui affaiblit la démonstration sans la fausser. | Code de commerce, art. L223-22 et L225-251 | Ajouter les deux références. | FAQ |
+| La RC des dirigeants ne couvre ni les biens de la société, ni les dettes sociales, ni les actes de gestion personnelle | **VÉRIFIÉ** | Aucun : les exclusions décrites correspondent à la nature du produit. | Code des assurances ; droit des sociétés | Aucune | FAQ |
+| La RC exploitation et la RC des dirigeants peuvent être combinées, à condition de vérifier qu'il s'agit de deux garanties distinctes avec des plafonds séparés | **VÉRIFIÉ** | Aucun : conseil de lecture pertinent et exact. | — (analyse contractuelle) | Aucune | section « À distinguer » |
+| Absence de montants, de plafonds ou de références chiffrées | **À NUANCER** (FAIBLE) | Choix éditorial cohérent avec la fiabilité, mais la page reste très générale : elle ne dit pas quel texte définit la responsabilité du dirigeant, ni ce que couvre précisément une clause de « défense ». | Code de commerce | Ajouter les articles L223-22 et L225-251 en référence. | ensemble de la page |
+
+**Synthèse P029** : 4 affirmations vérifiées, 1 à nuancer. **Note : 92/100.** Aucune erreur détectée : la page est un guide de lecture, sans affirmation chiffrée, ce qui limite mécaniquement le risque. Elle gagnerait à citer les textes du droit des sociétés.
+
+**Corrections prioritaires** : citer les articles L223-22 et L225-251 du Code de commerce.
+
+### 4.10 P030 — RC médicale — `/assurances/rc-pro/rc-medicale/`
+
+- **Thématique** : obligation d'assurance des professionnels de santé, base réclamation, garantie subséquente.
+- **Public** : professionnels de santé libéraux, établissements.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article L1142-2 du Code de la santé publique : obligation d'assurance pour les professionnels de santé libéraux, les établissements et les producteurs de produits de santé | **VÉRIFIÉ** | Aucun. | Code de la santé publique, art. L1142-2 | Aucune | section principale |
+| « Les contrats peuvent prévoir des plafonds de garantie, dont les minima sont fixés par décret en Conseil d'État… aucun montant n'est cité sur cette page » | **VÉRIFIÉ** | Aucun : la prudence est ici une qualité — les minima réglementaires varient selon la profession et sont révisés, et la page renvoie au texte plutôt qu'à un chiffre recopié. | Code de la santé publique, art. L1142-2 et R1142-4 s. | Aucune | idem |
+| Manquement à l'obligation d'assurance : sanctions disciplinaires (art. L1142-25) | **VÉRIFIÉ** | Aucun. | Code de la santé publique, art. L1142-25 | Aucune | idem |
+| Base réclamation : l'assureur en cours au moment de la première réclamation prend le sinistre en charge, quelle que soit la date des faits | **VÉRIFIÉ** | Aucun : principe posé par l'article L251-2 pour les contrats de RC médicale. | Code des assurances, art. L251-2 | Aucune (citer la version en vigueur de l'article) | section « Base réclamation » |
+| Garantie subséquente : l'ancien assureur continue de couvrir les réclamations futures pendant au moins cinq ans après la résiliation | **VÉRIFIÉ** | Aucun : durée minimale légale de cinq ans. | Code des assurances, art. L251-2 | Aucune | idem |
+| « Un fait est réputé connu de l'assureur dès qu'il est informé du dommage et d'un fait susceptible d'engager sa responsabilité » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L251-2 | Aucune | idem |
+| Salariés couverts « dans la limite de leur mission » (art. L1142-2) | **VÉRIFIÉ** | Aucun : l'obligation couvre les dommages causés par les personnels dans l'exercice de leurs missions. | Code de la santé publique, art. L1142-2 | Aucune | FAQ |
+
+**Synthèse P030** : 7 affirmations vérifiées, aucune erreur. **Note : 95/100.** La meilleure page du lot : elle identifie correctement les trois textes applicables, refuse de citer des minima chiffrés qui varient par profession, et explique la base réclamation sans la confondre avec la garantie subséquente.
+
+**Corrections prioritaires** : aucune.
+
+### 4.11 Tableau récapitulatif des anomalies du lot 03
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A32 | P023 | Transfert d'un contrat d'assurance-vie vers un PER présenté comme possible, alors qu'il est fermé depuis le 1er janvier 2023 | INCORRECT | **ÉLEVÉE** |
+| A33 | P026 | Abattement « doublé à 600 000 € » pour une cession échelonnée, alors que ce montant est réservé aux cessions au profit de jeunes agriculteurs | INCORRECT | **ÉLEVÉE** |
+| A34 | P021 | Perco présenté comme un dispositif courant, alors qu'aucun Perco ne peut être créé depuis le 1er octobre 2020 | OBSOLÈTE | MOYENNE |
+| A35 | P021 | Abattement successoral de 152 500 € présenté sans distinguer PER assurantiel et PER bancaire | À NUANCER | MOYENNE |
+| A36 | P026 | Barème 500 000 / 1 000 000 € attribué sans viser l'article 238 quindecies et assorti d'une condition de taille qui ne lui appartient pas | À NUANCER | MOYENNE |
+| A37 | P027 | Interruption de la prescription par une simple « réclamation écrite », alors que l'article L114-2 exige une LRAR ou un envoi recommandé électronique | À NUANCER | MOYENNE |
+| A38 | P022 | Durée d'assurance « augmentant jusqu'en 1967 », règle à reconfronter depuis la suspension de la réforme de 2023 par la LFSS 2026 | À NUANCER | MOYENNE |
+| A39 | P024 | Grille des taux réduits de forfait social (8 %, 10 %, 16 %, « 16 % pour un Perco ») non confirmée | À NUANCER | FAIBLE |
+| A40 | P024 | Acronyme « PEREC » employé pour le PER obligatoire, dont le sigle usuel est PERO | À NUANCER | FAIBLE |
+| A41 | P027 | « Sans les quatre, la déchéance ne tient pas » alors que trois conditions sont requises | À NUANCER | FAIBLE |
+| A42 | P021, P022, P025 | Adresse « info-retraite.gouv.fr » au lieu du domaine officiel info-retraite.fr | À NUANCER | FAIBLE |
+| A43 | P027, P028 | Fiche Service-Public R33756 citée sans contrôle possible | NON VÉRIFIABLE | FAIBLE |
+| A44 | P021 | Liste des cas de déblocage du PEE incomplète (décès, création ou reprise d'entreprise) | PARTIELLEMENT EXACT | FAIBLE |
+| A45 | P022, P025 | Fiche F35063 « vérifiée le 01/09/2023 » citée en décembre 2026 | À NUANCER | FAIBLE |
+| A46 | P022 | CIPAV présentée comme une caisse encore distincte des régimes des indépendants | À NUANCER | FAIBLE |
+
+### 4.12 Formulations corrigées prêtes à intégrer
+
+1. **P023 (assurance-vie)** — « Le transfert direct d'une assurance-vie vers un PER n'est plus possible depuis le 1er janvier 2023. Seul un rachat, suivi d'un versement volontaire sur le PER, permet de réaffecter l'épargne : le rachat est imposé selon les règles propres à l'assurance-vie et l'antériorité fiscale du contrat n'est pas conservée. »
+2. **P023 (frais de transfert)** — « Les frais de transfert sont plafonnés à 1 % des droits acquis et deviennent nuls au-delà de dix ans (article D224-18 du Code monétaire et financier). »
+3. **P026 (600 000 €)** — « L'abattement est porté à 600 000 € lorsque la cession est réalisée au profit de jeunes agriculteurs bénéficiant des aides à l'installation (article 150-0 D ter, II bis), y compris dans le cadre d'un contrat de cession échelonnée. »
+4. **P026 (500 000 / 1 000 000 €)** — « Pour la cession d'une entreprise individuelle ou d'une branche complète d'activité, l'article 238 quindecies du CGI exonère totalement la plus-value jusqu'à 500 000 € et partiellement jusqu'à 1 000 000 €, après cinq ans d'activité. »
+5. **P026 (taux)** — « Le PFU est de 12,8 % au titre de l'impôt sur le revenu et de 18,6 % au titre des prélèvements sociaux depuis les revenus de 2025 (loi de financement de la sécurité sociale pour 2026, article 12) ; l'assurance-vie, le PEL et le CEL restent à 17,2 %. »
+6. **P021 (Perco)** — « Le Perco ne peut plus être mis en place depuis le 1er octobre 2020 : les plans existants continuent de fonctionner et peuvent être transférés vers un PER d'entreprise collectif. »
+7. **P021 (décès)** — « Pour un PER souscrit sous forme assurantielle, les capitaux correspondant à des primes versées avant 70 ans bénéficient d'un abattement de 152 500 € par bénéficiaire (article 990 I du CGI) ; pour un PER bancaire, les règles successorales de droit commun s'appliquent. »
+8. **P027 (prescription)** — « L'envoi d'une lettre recommandée avec accusé de réception, ou d'un envoi recommandé électronique, à l'assureur interrompt la prescription (article L114-2 du Code des assurances). »
+9. **P027 (déchéance)** — « La déchéance pour déclaration tardive n'est acquise que si le contrat comporte une clause expresse et limitative, si l'assureur prouve un préjudice et si le retard ne résulte ni d'un cas fortuit ni d'une force majeure. »
+10. **P022 (durée d'assurance)** — « Le nombre de trimestres exigé dépend de votre génération et des réformes successives. Vérifiez votre durée d'assurance requise sur info-retraite.fr : la réforme de 2023 a été suspendue par la loi de financement de la sécurité sociale pour 2026. »
+
+### 4.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 9 et 10 | Fin de la déductibilité des versements PER à 70 ans ; report du plafond de 3 à 5 ans | https://www.legifrance.gouv.fr (JORF) ; reprise détaillée par la doctrine publiée le 10 août 2026 | 19/02/2026 |
+| BOFiP, BOI-IR-BASE-20-50-30 | Modalités du plafond de déduction de l'épargne retraite, report des reliquats, articulation avec les articles 9 et 10 de la LF 2026 | https://bofip.impots.gouv.fr/bofip/1117-PGP.html/identifiant=BOI-IR-BASE-20-50-30-20260810 | 10/08/2026 |
+| BOFiP, BOI-IR-BASE-20-50-20 et BOI-IR-BASE-20-50-10 | Limite de déduction du PER, coordination avec l'épargne retraite professionnelle | bofip.impots.gouv.fr | consulté le 17/12/2026 |
+| CGI, art. 163 quatervicies, 163 quinvicies, 154 bis, 990 I, 150-0 D ter, 151 septies A, 238 quindecies | Plafonds et conditions de déduction, abattement successoral, abattement pour départ à la retraite, exonérations de plus-values | https://www.legifrance.gouv.fr (CGI) | 17/12/2026 |
+| impots.gouv.fr, « Dirigeant d'une société soumise à l'impôt sur les sociétés, je cède mes parts pour partir à la retraite » | Conditions de l'abattement fixe de 500 000 €, prolongation jusqu'en 2031 (art. 70 LF 2025), abattement porté à 600 000 € pour les jeunes agriculteurs | https://www.impots.gouv.fr/professionnel/questions/dirigeant-de-societe-je-cede-mes-parts-pour-partir-en-retraite-puis-je | 26/10/2026 |
+| impots.gouv.fr, « Je cesse mon activité, ai-je droit à une exonération en cas de plus-value professionnelle ? » | Articles 151 septies, 151 septies A, 238 quindecies : seuils de 500 000 et 1 000 000 €, conditions | https://www.impots.gouv.fr/professionnel/questions/ai-je-droit-une-exoneration-en-cas-de-plus-value | 13/10/2026 |
+| BOFiP, BOI-BIC-PVMV-40-20-50 | Exonération des plus-values de transmission d'une entreprise individuelle ou d'une branche complète d'activité | https://bofip.impots.gouv.fr/bofip/6156-PGP.html/identifiant=BOI-BIC-PVMV-40-20-50-20250723 | 23/07/2025 |
+| impots.gouv.fr, « J'ai réalisé une plus-value mobilière, comment est-elle imposée ? » | PFU à 12,8 % et prélèvements sociaux à 18,6 % (31,4 % au total) | https://www.impots.gouv.fr/particulier/questions/jai-realise-une-plus-value-mobiliere-comment-est-elle-imposee | consulté le 17/12/2026 |
+| LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025), art. 12 | Hausse de la CSG sur les revenus du capital de 9,2 % à 10,6 %, prélèvements sociaux portés à 18,6 % | Journal officiel du 31 décembre 2025 ; analyse juridique publiée le 4 février 2026 | 31/12/2025 |
+| Code monétaire et financier, art. L224-1 s., L224-6, D224-18 ; loi n° 2019-486 (Pacte), art. 71, 72, 108 | PER, transferts autorisés, fin du transfert assurance-vie au 1er janvier 2023, plafond de 1 % des frais de transfert, fin de commercialisation des Perp et Madelin retraite | https://www.legifrance.gouv.fr (CMF) | 17/12/2026 |
+| Code du travail, art. L3312-1 s., L3314-4, L3314-8, L3322-1, L3324-6, L3324-10, L3324-12, L3332-25, R3324-22 | Participation, intéressement, PEE, délais de 15 jours, cas de déblocage anticipé | https://www.legifrance.gouv.fr (Code du travail) | 17/12/2026 |
+| Loi n° 2023-1107 du 29 novembre 2023, art. 6 ; Urssaf, fiche prime de partage de la valeur | Dispositif de partage de la valeur pour les entreprises de 11 à 49 salariés ; régime temporaire de la PPV | https://www.legifrance.gouv.fr ; urssaf.fr | 17/12/2026 |
+| Code des assurances, art. L113-2, L113-4, L114-1, L114-2, L251-2 | Déclaration de sinistre, circonstances nouvelles, déchéance, prescription, base réclamation et garantie subséquente en RC médicale | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code de la santé publique, art. L1142-2, L1142-25 et R1142-4 s. | Obligation d'assurance des professionnels et établissements de santé, minima réglementaires, sanctions disciplinaires | https://www.legifrance.gouv.fr (CSP) | 17/12/2026 |
+| Code de commerce, art. L223-22 et L225-251 | Responsabilité des gérants de SARL et des administrateurs de SA | https://www.legifrance.gouv.fr (Code de commerce) | 17/12/2026 |
+| GIP Info Retraite (info-retraite.fr) | Service « Mes contrats épargne retraite », relevé de carrière tous régimes | https://www.info-retraite.fr | 17/12/2026 |
+| Agirc-Arrco, *Comprendre ma retraite* et *Alimentation des comptes de points* | Point unique depuis 2019, valeur d'achat du point, affiliation obligatoire | agirc-arrco.fr | 17/12/2026 |
+
+*Remarque de méthode : les règles issues de la loi de finances pour 2026 ont été vérifiées à la fois sur le texte (articles 9 et 10) et sur la doctrine publiée le 10 août 2026. Cette vérification lève, par ricochet, la réserve émise au lot 02 sur la référence BOFiP BOI-IR-BASE-20-50-20 citée par P018 : la date et l'identifiant sont cohérents avec la doctrine en vigueur.*
+
+### 4.14 Synthèse du lot 03
+
+**Périmètre contrôlé** : 10 pages, 82 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 63 | 77 % |
+| PARTIELLEMENT EXACT | 1 | 1 % |
+| INCORRECT | 2 | 2 % |
+| OBSOLÈTE | 1 | 1 % |
+| À NUANCER | 14 | 17 % |
+| NON VÉRIFIABLE | 1 | 1 % |
+
+**Note moyenne du lot : 88,2/100** (P030 95 · P029 92 · P024 90 · P028 90 · P025 89 · P022 88 · P027 88 · P021 84 · P026 84 · P023 82).
+
+**Ce que le lot révèle**
+
+1. **La veille fiscale est réelle et récente.** Les deux articles de la loi de finances pour 2026 qui modifient le PER — fin de la déductibilité après 70 ans (art. 9) et report du plafond porté de trois à cinq ans (art. 10) — sont cités au bon numéro, avec la bonne date d'effet et la bonne articulation avec la doctrine. C'est un niveau de précision que peu de sites grand public atteignent sur un texte promulgué deux mois avant la rédaction.
+2. **Les erreurs restent des erreurs d'attribution.** Le « 600 000 € pour cession échelonnée » (P026) et le « transfert assurance-vie vers PER » (P023) ont la même forme : une règle réelle, rattachée au mauvais cas. Dans les deux cas, le lecteur qui agit sur la foi de la page engage une opération qui ne produira pas l'effet annoncé — c'est plus grave qu'une coquille, plus bénin qu'une invention.
+3. **Le bloc RC est le plus fiable du site à ce stade.** Quatre pages sur quatre sans erreur de fond, avec une correcte maîtrise de l'article L113-2, des trois conditions de la déchéance et de la base réclamation. P030 atteint 95/100 en refusant de citer des minima chiffrés dont elle sait qu'ils varient par profession.
+4. **Deux résidus de fin de cycle.** Le Perco (P021) et la CIPAV (P022) sont présentés comme des dispositifs courants alors qu'ils appartiennent au paysage d'avant 2020-2023. Ce sont des marqueurs de rédaction : ils indiquent les pages rédigées à partir de sources plus anciennes que les autres.
+5. **Une imprécision à conséquence juridique directe.** « Une réclamation écrite interrompt la prescription » (P027) : l'article L114-2 exige une lettre recommandée avec accusé de réception. Un lecteur qui suit la page au pied de la lettre peut perdre son droit d'agir. C'est, avec A32 et A33, la correction la plus urgente du lot.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P023 | Supprimer le transfert assurance-vie vers PER, fermé depuis le 1er janvier 2023 | Évite une opération présentée comme neutre et qui ne l'est pas |
+| 2 | P027 | LRAR ou envoi recommandé électronique pour interrompre la prescription | Empêche la perte d'un droit par application littérale de la page |
+| 3 | P026 | 600 000 € réservé aux cessions au profit de jeunes agriculteurs | Corrige une promesse fiscale inexistante |
+| 4 | P021 | Perco : plus de création possible depuis le 1er octobre 2020 | Aligne la page sur le droit en vigueur |
+| 5 | P021 | 152 500 € limité aux PER assurantiels et aux primes versées avant 70 ans | Évite une généralisation abusive de l'abattement |
+| 6 | P026 | Identifier l'article 238 quindecies et retirer la condition de taille | Clarifie trois régimes mélangés |
+| 7 | P022 | Durée d'assurance à reconfronter (suspension de la réforme de 2023) | Évite une règle de retraite obsolète |
+| 8 | P021, P022, P025 | info-retraite.fr | Rend les renvois utilisables |
+
+**Suite** : lot 04 — P031 à P040 (cyber, multirisque professionnelle et début de la série des risques d'exploitation). Aucune modification n'a été apportée au site à l'issue de ce lot.
