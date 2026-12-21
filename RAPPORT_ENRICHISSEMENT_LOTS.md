@@ -698,7 +698,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 15 — Hébergement, restauration, formation, associations (P091–P095) : présenté le 18/12/2026
+## Lot 15 — Hébergement, restauration, formation, associations (P091–P095) : VALIDÉ LE 18/12/2026 (PR #35)
 
 **Périmètre** : 5 pages (hub hôtellerie-restauration, hôtel, restaurant, formation, associations), plan §Q, sources R61–R64.
 
