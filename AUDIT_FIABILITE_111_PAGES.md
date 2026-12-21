@@ -3476,3 +3476,16 @@ Le motif n'est pas une maladie du texte : c'est une **économie de mots**. Écri
 | A71 | P065 `/informations/fonctionnement/` | Le renvoi à l'article L112-2 pour la **formation du contrat** est corrigé : la proposition d'assurance n'engage personne, seul le contrat, la police ou la note de couverture délivrée forme le lien — L112-2 pour la note de couverture, **article 1103 du code civil** pour la force obligatoire du contrat formé. |
 
 **État après dix lots** : **58 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux B01, B02). Restent 31 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67), A69, et 26 FAIBLE — dont plusieurs mentions de version (A53, A58, A59, A63) et renvois d'articles (A89) qui demandent l'ouverture du texte officiel, ainsi que des sources non recoupables en l'état (A27, A28, A43, A45, A54).
+
+## 24. LOT 11 — FAIBLE : mentions de version et préavis (A53, A58, A63)
+
+| # | Page | Correction appliquée |
+|---|---|---|
+| A53 | P037 `/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels/` | La mention « article L113-8, **en vigueur depuis le 08/01/1981** » n'a pas pu être rattachée à un texte identifié : elle est remplacée par la formulation contrôlée « dans sa version applicable au 17 décembre 2026 ». L'article cité, lui, est exact (fausse déclaration, L113-8). |
+| A58 | P043 `/assurances/construction/dommages-ouvrage/` | La ligne de sources attribuait l'article L242-1 à « la loi n° 2008-735 du 28 juillet 2008 », attribution non retrouvée : elle est retirée, la version datée (« en vigueur au 17 décembre 2026 ») reste seule. |
+| A63 | P052 `/besoins/changer-assurance-professionnelle/` | Le préavis de six mois pour les collectivités territoriales, que l'audit n'avait pas retrouvé, est **confirmé et sourcé** : article **L113-12** du code des assurances, modifié par l'**article 30 de la loi n° 2026-403 du 26 mai 2026** (loi de simplification de la vie économique), applicable depuis le 28 mai 2026 — l'assureur notifie la résiliation au moins six mois avant l'échéance. Ajout de la limite de champ : les universités, centres hospitaliers et établissements publics de l'État **ne bénéficient pas** de ce régime et restent au préavis de droit commun (deux mois). |
+
+### 24.1 Leçon de méthode
+Deux anomalies FAIBLE sur trois se corrigent en **retirant une précision invérifiable** plutôt qu'en ajoutant une source : un millésime de version et un numéro de loi étaient plausibles, donc invisibles à la relecture, mais aucun des deux ne se retrouvait dans le texte. La troisième s'est révélée être une **erreur de l'audit**, pas du site : la réforme existe, elle est même plus précise que la page ne le disait.
+
+**État après onze lots** : **61 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux B01, B02) ; une anomalie (A63) reclassée de FAIBLE à VÉRIFIÉ. Restent 28 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67), A69, et 23 FAIBLE.
