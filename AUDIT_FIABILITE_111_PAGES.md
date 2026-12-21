@@ -3350,3 +3350,12 @@ Lots suivants, par ordre de rentabilité décroissante :
 2. **Balayage des 23 anomalies MOYENNE** — même méthode, en commençant par les lots 01 à 03, dont les pages sont les plus lues.
 3. **A76** (statut INCORRECT, lot 09) à traiter dans le lot MOYENNE correspondant.
 4. **A64 à A67** : en attente des informations du responsable du site.
+
+## 16. LOT 3 DES CORRECTIONS — CHAÎNE DU FROID (A76, A77)
+
+| # | Page(s) | Correction appliquée | Commit |
+|---|---|---|---|
+| A76 | P086 `/metiers/commerces/boulangerie/`, P087 `/metiers/commerces/commerce-alimentaire/` | La règle du refroidissement rapide (« pas plus de deux heures entre +63 °C et +10 °C ») était présentée comme applicable au commerce de détail. Elle figure à l'**annexe IV** de l'arrêté du 21 décembre 2009, qui vise la **restauration collective**. Les deux pages la rattachent désormais à son annexe et précisent qu'elle n'est pas opposable telle quelle à une boulangerie ou à un commerce de détail, dont le refroidissement relève de l'analyse des dangers du plan de maîtrise sanitaire. | `9f8af9d` |
+| A77 | P086, P087 | « −18 °C pour les denrées congelées » était donné comme la règle unique. L'annexe I fixe **−12 °C** pour les denrées alimentaires congelées et réserve **−18 °C** aux catégories qu'elle vise spécifiquement : les deux pages distinguent désormais les deux seuils. | `9f8af9d` |
+
+**État après trois lots** : 23 anomalies corrigées sur 89 ; restent 66 anomalies — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65, A66, A67, bloquées), 21 MOYENNE, 41 FAIBLE. Aucune anomalie au statut INCORRECT ne subsiste hormis **A64**.
