@@ -776,7 +776,7 @@ Vérifications après correctif : P100 (trois paragraphes), P075 (quatre paragra
 
 ---
 
-## Lot 17 — Santé libérale, professions du chiffre, immobilier (P101–P105) : présenté le 18/12/2026
+## Lot 17 — Santé libérale, professions du chiffre, immobilier (P101–P105) : VALIDÉ LE 18/12/2026 (PR #37)
 
 **Périmètre.** Cinq pages, 4 200 → 8 373 mots (+99 %), toutes dans la cible de 1 200 à 1 800 mots. Sources R69 à R72, quatre textes officiels consultés sur Légifrance.
 
@@ -804,3 +804,36 @@ Vérifications après correctif : P100 (trois paragraphes), P075 (quatre paragra
 - Capture Playwright des trois tableaux (`/tmp/lot17-hoguet.png`, `/tmp/lot17-regimes.png`, `/tmp/lot17-syndics.png`) : rendu conforme au gabarit validé au lot 16, y compris la règle `rich-section--copy` corrigée.
 
 **Garde-fous respectés.** Aucun montant cité — ni plafond, ni plancher de garantie, ni franchise, ni amende : les textes qui en prévoient renvoient au décret, et la page le dit. Aucune contamination entre régimes : L1142-2 ne vise pas les experts-comptables, l’ordonnance de 1945 ne vise pas les agents immobiliers, la loi Hoguet ne vise pas les professions de santé, et la garantie financière n’est pas présentée comme exigée des professions du chiffre. L’ONIAM est décrit comme un fonds d’indemnisation, le BCT comme un organisme de tarification : ni l’un ni l’autre n’est un assureur. Le syndic bénévole n’est soumis à aucune obligation d’assurance.
+
+---
+
+## Lot 18 — Industrie, agriculture, transport, propreté, sécurité (P106–P111) : présenté le 18/12/2026
+
+**Périmètre.** Six pages, 5 452 → 10 225 mots (+87 %), toutes dans la cible de 1 200 à 1 800 mots. Sources R73 à R78. Dernier lot de la campagne : les 111 pages sont désormais traitées.
+
+| Page | Path | Avant | Après | Sections ajoutées |
+|---|---|---|---|---|
+| P106 | `/metiers/industrie/` | 910 | 1 655 | Ce que la garantie financière ICPE couvre, et ce qu’elle ne couvre pas · Trois obligations qui ne se remplacent pas |
+| P107 | `/metiers/agriculture/` | 993 | 1 797 | Les trois étages de la couverture climatique · L’assurance récolte ne protège pas l’exploitation |
+| P108 | `/metiers/transport-logistique/` | 978 | 1 765 | Le voiturier est garant : ce que dit L133-1 · Licence, capacité financière, attestation : trois documents, trois fonctions |
+| P109 | `.../taxi-vtc/` | 612 | 1 477 | Deux assurances qui se cumulent · Taxi et VTC : deux titres d’exercice |
+| P110 | `/metiers/nettoyage/` | 996 | 1 794 | Ce que la loi n’impose pas, et ce qu’elle impose quand même · Sous-traitance et déclaration : deux endroits où la garantie se perd |
+| P111 | `/metiers/securite/` | 963 | 1 737 | L’assurance, avant l’entrée en fonction · Autorisation, carte, mentions : la chaîne des contrôles |
+
+**Apports de fond.**
+- **P106** : la garantie financière des installations classées est un provisionnement pour le site — surveillance, mise en sécurité, interventions, réhabilitation — et l’article L516-1 précise qu’elle **ne couvre pas les indemnisations dues aux tiers**. Périmètre en liste fermée (R516-1), formes admises limitativement énumérées (R516-2), durée minimale de trois ans, montant fixé par l’arrêté d’autorisation. Le tableau sépare prévention, garantie de remise en état et responsabilité, et rappelle que l’arrêt d’exploitation relève d’une garantie distincte.
+- **P107** : les trois étages de la réforme de 2022, la condition des **dix-sept aléas** (un monorisque grêle n’est pas éligible), les seuils de 20 %, la subvention de 70 % de la part éligible, les seuils de l’ISN (50 % et 30 %) et le partage 90 %/10 % pour les assurés. Seconde section : ce que l’assurance récolte ne couvre pas — bâtiments, matériel, cheptel, responsabilité — et la distinction entre pertes de récolte et pertes de fonds.
+- **P108** : la présomption de responsabilité du voiturier (L133-1), ses deux exonérations, la nullité des clauses contraires, la protestation motivée sous trois jours, la prescription annuelle et la faute inexcusable (L133-8) ; puis les trois pièces — licence, capacité financière, attestation — et le fait que l’assurance automobile ne couvre ni la marchandise ni le retard.
+- **P109** : L3120-4 impose une responsabilité civile professionnelle qui **se cumule** avec l’assurance automobile ; la mention expresse du transport à titre onéreux (R211-14-0-1) est une condition du justificatif, et l’attestation de RC professionnelle accompagne l’inscription au registre. Le tableau oppose autorisation de stationnement et inscription au registre, maraude et réservation préalable ; l’intermédiaire est responsable de plein droit envers le client.
+- **P110** : aucune disposition propre à la propreté n’impose la RC professionnelle — l’exigence est contractuelle — mais les obligations de prévention (L4121-1 du code du travail, R4323-58 pour le travail en hauteur, fiches de données de sécurité) conditionnent la garantie. Seconde section : sous-traitance (loi du 31 décembre 1975), activités non déclarées, et **distinction L113-8 / L113-9**.
+- **P111** : l’assurance est due **avant l’entrée en fonction** (L612-5 du code de la sécurité intérieure), contrôlée par le CNAPS à la concordance entre autorisation et contrat ; chaîne des contrôles — autorisation par établissement (L612-9), carte professionnelle (L612-20), mentions obligatoires (L612-14 et L612-15), encadrement de la sous-traitance (L612-5-1, loi du 25 mai 2021). L’obligation pèse sur l’entreprise, pas sur l’agent.
+
+**Contrôles.**
+- Équilibre des balises : **111/111 pages**, 0 déséquilibre — après correction d’un `</detail>` tronqué introduit par l’insertion de la FAQ de P106 (détecté par le contrôle, corrigé immédiatement).
+- Liens internes : **13 967 liens, 0 mort** ; liens externes ajoutés vers Légifrance, le ministère de l’Agriculture, l’INPI et le décret n° 2014-1725.
+- H1, `title` et `meta description` inchangés sur les six pages (comparaison avec `git show HEAD:`).
+- FAQ : **6 → 7** partout, `details` = 7 et JSON-LD = 7 sur les six pages ; les quatre doublons de questions recensés sont préexistants et hors lot.
+- Bigrammes de douze mots : **0 groupe du lot 18** en double, hors en-tête, navigation, pied de page et « Pages complémentaires ».
+- Captures Playwright des trois tableaux (`/tmp/lot18-icpe.png`, `/tmp/lot18-recolte.png`, `/tmp/lot18-cnaps.png`) : rendu conforme au gabarit validé.
+
+**Garde-fous respectés.** Aucun montant cité : ni seuil de capacité financière, ni plafond d’indemnisation, ni amende, ni franchise. Les pourcentages du dispositif récolte sont ceux de la source officielle et sont présentés comme des paramètres du régime. Aucune confusion entre garantie financière ICPE et assurance de responsabilité, entre assurance récolte et assurance de l’exploitation, entre assurance du véhicule et responsabilité du transporteur, entre RC professionnelle VTC et RC automobile, entre autorisation CNAPS et attestation, ni entre L113-8 et L113-9. La propreté ne se voit attribuer aucune obligation légale d’assurance qui n’existe pas : l’exigence y est décrite comme contractuelle.
