@@ -156,7 +156,7 @@ Date du jour : **17/12/2026**.
 | 13 | P077–P084 | ✅ FAIT (R53–R56 : A243-1 activité déclarée et nomenclatures, CSP R1311-1 à R1311-5 + arrêtés des 23/12/2008 et 5/03/2024 (tatouage, maquillage permanent, perçage), code civil 1792-2/1792-3/1792-6 (trois garanties de construction), loi 46-1173 art. 3 contrôle effectif et qualification) — PR #33 |
 | 14 | P085–P090 | ✅ FAIT (R57–R60 : règlement (CE) 852/2004 + arrêté du 21/12/2009 (hygiène et chaîne du froid), code civil 1245 à 1245-17 (produits défectueux), code de commerce L330-3/R330-1 (DIP franchise, vingt jours), code civil 1915/1927/1932 (garde du véhicule confié)) — PR #34 |
 | 15 | P091–P095 | ✅ FAIT (R61–R64 : L233-4 code rural + décret 2011-731 et arrêté du 12/02/2024 (formation hygiène restauration), code civil 1952-1954 (dépôt hôtelier), code du sport L321-1 à L321-9 (associations sportives), code du travail L6316-1/R6316-1 (qualité en formation)) — PR #35 |
-| 16 | P096–P100 | ✅ FAIT (R65–R68 : code de la consommation L221-5/L221-13/L221-18/L221-20/L221-28 (vente à distance), loi 2023-451 (influence commerciale), RGPD art. 28 et 32 (sous-traitance et sécurité), code civil 1112-1 et 1231-1 (information et responsabilité contractuelle)) — en attente d’accord |
+| 16 | P096–P100 | ✅ FAIT (R65–R68 : code de la consommation L221-5/L221-13/L221-18/L221-20/L221-28 (vente à distance), loi 2023-451 (influence commerciale), RGPD art. 28 et 32 (sous-traitance et sécurité), code civil 1112-1 et 1231-1 (information et responsabilité contractuelle)) — en attente de validation |
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
 
 ---

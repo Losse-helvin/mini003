@@ -2,7 +2,7 @@
 
 Mission : enrichir les 111 pages en connaissances réelles (recherche avant rédaction),
 par lots de 5 à 10 pages, validation obligatoire entre chaque lot.
-Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — **LOT 09 VALIDÉ ET FUSIONNÉ** (P051–P055, besoins, 3 355 → 6 690 mots, +99 %, PR #29) — **LOT 10 VALIDÉ ET FUSIONNÉ** (P056–P062, conseils, 5 067 → 10 951 mots, +116 %, PR #30) — **LOT 11 VALIDÉ ET FUSIONNÉ** (P063–P071, informations, 5 441 → 11 798 mots, +117 %, PR #31) — **LOT 12 VALIDÉ ET FUSIONNÉ** (P072–P076, assistance, 2 487 → 6 192 mots, +149 %, PR #32). — **LOT 13 VALIDÉ ET FUSIONNÉ** (P077–P084, métiers, 6 287 → 10 904 mots, +73 %, PR #33). — **LOT 14 VALIDÉ ET FUSIONNÉ** (P085–P090, commerces, franchises, garages, 5 503 → 9 357 mots, +70 %, PR #34). — **LOT 15 VALIDÉ ET FUSIONNÉ** (P091–P095, hébergement, restauration, formation, associations, 3 922 → 7 289 mots, +86 %, PR #35).
+Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 au 18/12/2026) — **LOT 06 VALIDÉ ET FUSIONNÉ** (P032–P040, 9 pages, 7 377 → 12 889 mots, +75 %, PR #26) — **LOT 07 VALIDÉ ET FUSIONNÉ** (P041–P045, 4 101 → 7 177 mots, +75 %, PR #27) — **LOT 08 VALIDÉ ET FUSIONNÉ** (P046–P050, 3 680 → 6 860 mots, +86 %, PR #28) — **LOT 09 VALIDÉ ET FUSIONNÉ** (P051–P055, besoins, 3 355 → 6 690 mots, +99 %, PR #29) — **LOT 10 VALIDÉ ET FUSIONNÉ** (P056–P062, conseils, 5 067 → 10 951 mots, +116 %, PR #30) — **LOT 11 VALIDÉ ET FUSIONNÉ** (P063–P071, informations, 5 441 → 11 798 mots, +117 %, PR #31) — **LOT 12 VALIDÉ ET FUSIONNÉ** (P072–P076, assistance, 2 487 → 6 192 mots, +149 %, PR #32). — **LOT 13 VALIDÉ ET FUSIONNÉ** (P077–P084, métiers, 6 287 → 10 904 mots, +73 %, PR #33). — **LOT 14 VALIDÉ ET FUSIONNÉ** (P085–P090, commerces, franchises, garages, 5 503 → 9 357 mots, +70 %, PR #34). — **LOT 15 VALIDÉ ET FUSIONNÉ** (P091–P095, hébergement, restauration, formation, associations, 3 922 → 7 289 mots, +86 %, PR #35). — **LOT 16 PRÉSENTÉ** (P096–P100, services-conseil et e-commerce, 3 599 → 6 902 mots, +92 %).
 
 | # | Page | Sujet | Thème | Mots (avant) | H2 | FAQ | Lot enrich. | Statut |
 |---|------|-------|-------|--------------|----|-----|-------------|--------|
@@ -95,7 +95,7 @@ Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 a
 | P086 | `/metiers/commerces/boulangerie/` | Assurances par métier | 14 | 732 | 13 | 6 | 14 | VALIDÉ — lot 14 (PR #34) |
 | P087 | `/metiers/commerces/commerce-alimentaire/` | Assurances par métier | 14 | 752 | 13 | 6 | 14 | VALIDÉ — lot 14 (PR #34) |
 | P085 | `/metiers/commerces/` | Assurances par métier | 14 | 1205 | 13 | 6 | 14 | VALIDÉ — lot 14 (PR #34) |
-| P100 | `/metiers/e-commerce/` | Assurances par métier | 16 | 976 | 13 | 6 | 16 | EN ATTENTE |
+| P100 | `/metiers/e-commerce/` | Assurances par métier | 16 | 976 | 13 | 6 | 16 | PRÉSENTÉ |
 | P094 | `/metiers/formation/` | Assurances par métier | 15 | 1010 | 13 | 6 | 15 | VALIDÉ — lot 15 (PR #35) |
 | P089 | `/metiers/franchises/` | Assurances par métier | 14 | 1089 | 13 | 6 | 14 | VALIDÉ — lot 14 (PR #34) |
 | P090 | `/metiers/garages-automobile/` | Assurances par métier | 14 | 1001 | 13 | 6 | 14 | VALIDÉ — lot 14 (PR #34) |
@@ -111,10 +111,10 @@ Statut global : **LOTS 01 À 05 VALIDÉS ET FUSIONNÉS** (PR #19 à #25, du 17 a
 | P101 | `/metiers/sante-professions-liberales/` | Assurances par métier | 17 | 1062 | 13 | 6 | 17 | EN ATTENTE |
 | P102 | `/metiers/sante-professions-liberales/professionnels-sante/` | Assurances par métier | 17 | 725 | 14 | 6 | 17 | EN ATTENTE |
 | P111 | `/metiers/securite/` | Assurances par métier | 18 | 963 | 13 | 6 | 18 | EN ATTENTE |
-| P098 | `/metiers/services-conseil/agence-communication/` | Assurances par métier | 16 | 560 | 10 | 6 | 16 | EN ATTENTE |
-| P097 | `/metiers/services-conseil/consultant/` | Assurances par métier | 16 | 603 | 10 | 6 | 16 | EN ATTENTE |
-| P099 | `/metiers/services-conseil/freelance-informatique/` | Assurances par métier | 16 | 572 | 10 | 6 | 16 | EN ATTENTE |
-| P096 | `/metiers/services-conseil/` | Assurances par métier | 16 | 993 | 10 | 6 | 16 | EN ATTENTE |
+| P098 | `/metiers/services-conseil/agence-communication/` | Assurances par métier | 16 | 560 | 10 | 6 | 16 | PRÉSENTÉ |
+| P097 | `/metiers/services-conseil/consultant/` | Assurances par métier | 16 | 603 | 10 | 6 | 16 | PRÉSENTÉ |
+| P099 | `/metiers/services-conseil/freelance-informatique/` | Assurances par métier | 16 | 572 | 10 | 6 | 16 | PRÉSENTÉ |
+| P096 | `/metiers/services-conseil/` | Assurances par métier | 16 | 993 | 10 | 6 | 16 | PRÉSENTÉ |
 | P108 | `/metiers/transport-logistique/` | Assurances par métier | 18 | 978 | 13 | 6 | 18 | EN ATTENTE |
 | P109 | `/metiers/transport-logistique/taxi-vtc/` | Assurances par métier | 18 | 612 | 13 | 6 | 18 | EN ATTENTE |
 
