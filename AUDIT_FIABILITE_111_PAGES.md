@@ -2113,3 +2113,216 @@ Pages du lot : P061 `/conseils/faq/`, P062 `/conseils/glossaire/`, P063 `/inform
 **À signaler explicitement à l'éditeur** : la qualification du service au regard de la distribution d'assurance n'est documentée nulle part. L'audit ne la tranche pas — il constate qu'aucune des dix pages ne mentionne d'immatriculation ORIAS, alors que le service indique pouvoir transmettre des demandes à des assureurs partenaires. Cette question dépasse l'audit de fiabilité et relève d'un avis juridique.
 
 **Suite** : lot 08 — P071 à P080. À ce stade, 70 pages sur 111 ont été auditées (63 %), avec 472 affirmations contrôlées et une note moyenne provisoire de 87,0/100. Aucune modification n'a été apportée au site.
+
+---
+
+## 9. LOT 08 — P071 à P080 (accessibilité, assistance, premiers métiers)
+
+Pages du lot : P071 `/informations/accessibilite/`, P072 `/assistance/`, P073 `…/assistance/qui-contacter-sinistre/`, P074 `…/assistance/suivi-demande/`, P075 `…/assistance/attestations-contrats/`, P076 `…/assistance/nous-contacter/`, P077 `/metiers/`, P078 `…/metiers/artisanat/`, P079 `…/metiers/artisanat/coiffure-esthetique/`, P080 `…/metiers/btp/`.
+
+**Point de méthode propre à ce lot** : deux familles très différentes. Les pages d'assistance (P072 à P076) sont des pages de service remplies de méthode et presque vides d'affirmations vérifiables — sauf sur les délais, où elles recoupent le droit du contrat. Les pages métiers (P077 à P080) sont, elles, denses et précises : ce sont les premières du site qui entrent dans le droit sectoriel (loi de 1946 sur la coiffure, articles R1311-1 s. du Code de la santé publique sur le tatouage, clauses types de l'article A243-1). Une seule erreur de fond a été relevée dans tout le lot, et elle porte sur un renvoi de code.
+
+### 9.1 P071 — Accessibilité — `/informations/accessibilite/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article 47 de la loi n° 2005-102 : personnes publiques, organismes chargés d'une mission d'intérêt général, entreprises dont le chiffre d'affaires dépasse 250 millions d'euros | **VÉRIFIÉ** | Aucun : le seuil de 250 M€ et le périmètre des organismes sont exacts. | Loi n° 2005-102 du 11 février 2005, art. 47 ; décret n° 2019-768 | Aucune | section périmètre |
+| Article 47-1 : sanctions prononcées par l'Arcom, jusqu'à 25 000 € pour les obligations d'affichage et d'information, 50 000 € pour les obligations techniques | **VÉRIFIÉ** | Aucun : c'est exactement la répartition retenue par l'article 47-1 (50 000 € pour l'obligation d'accessibilité du I, 25 000 € pour les obligations des III et IV) et reprise par l'Arcom dans sa présentation. | Loi n° 2005-102, art. 47-1, II ; ordonnance n° 2023-859 du 6 septembre 2023 ; Arcom | Aucune | idem |
+| Directive (UE) 2019/882 : certains services, notamment le commerce en ligne, sont concernés au-delà de dix salariés et de deux millions d'euros de chiffre d'affaires | **VÉRIFIÉ** | Aucun : l'exemption des microentreprises de services (moins de dix salariés et chiffre d'affaires annuel inférieur ou égal à 2 M€) est bien celle du texte européen. | Directive (UE) 2019/882, art. 4 ; transposition française | Aucune | section européen |
+| « Un régime européen distinct s'applique depuis le 28 juin 2025 à certains services » | **VÉRIFIÉ** | Aucun : c'est la date d'application de la directive accessibilité. | Directive (UE) 2019/882, art. 31 | Aucune | idem |
+| « Une dérogation pour charge disproportionnée n'exempte pas de publier une déclaration : elle doit être justifiée, datée, et accompagnée, lorsque c'est possible, d'une alternative accessible » | **VÉRIFIÉ** | Aucun : conforme à la logique du RGAA et de la directive. | RGAA ; directive (UE) 2019/882 | Aucune | section dérogations |
+| « Ce site décrit ce cadre sans revendiquer de statut : la question de savoir si l'éditeur entre dans l'une de ces catégories relève de sa situation propre » — aucune déclaration d'accessibilité, aucune mention en page d'accueil | **À NUANCER** (FAIBLE) | La prudence est louable, mais elle produit le même effet qu'ailleurs dans le lot 07 : une page qui explique une obligation d'affichage sans afficher quoi que ce soit. Un visiteur ne peut pas savoir si le site est assujetti, ni dans quel état d'accessibilité il se trouve. | Loi n° 2005-102, art. 47, III et IV | Publier une mention d'état (« non conforme » est une mention légale) ou indiquer explicitement que le site n'est pas assujetti, avec le motif. | encadré |
+
+**Synthèse P071** : 5 affirmations vérifiées, 1 à nuancer. **Note : 88/100.** Page de vulgarisation exacte, y compris sur le régime européen et ses seuils. Il lui manque l'application à elle-même.
+
+**Corrections prioritaires** : publier un état d'accessibilité ou motiver la non-assujettissement.
+
+### 9.2 P072 — Assistance (page pivot) — `/assistance/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Un sinistre, une attestation à produire, une demande sans nouvelle : trois situations très différentes, trois interlocuteurs différents » | **VÉRIFIÉ** | Aucun : la distinction oriente correctement vers l'assureur, l'intermédiaire ou le service. | — (organisation du service) | Aucune | introduction |
+| « Le médiateur est désigné par un dispositif encadré, sa saisine suppose une réclamation préalable et sa réponse ne lie pas les parties » | **VÉRIFIÉ** | Aucun : trois caractéristiques exactes de la médiation. | Code de la consommation, art. L612-1 et L612-3 | Aucune | section voies de recours |
+| « Repérer si l'on se trouve dans un délai encadré — une déclaration de sinistre, une demande de données, une saisine du bureau central de tarification — ou dans une situation sans délai légal » | **VÉRIFIÉ** | Aucun : les trois exemples cités sont bien des délais encadrés, et la page ne promet aucun délai pour le reste. | Code des assurances, art. L113-2 et R250-2 ; RGPD, art. 12 | Aucune | idem |
+
+**Synthèse P072** : 3 affirmations vérifiées, aucune erreur. **Note : 90/100.** Page d'aiguillage courte et juste, qui ne promet rien qu'elle ne puisse tenir.
+
+**Corrections prioritaires** : aucune.
+
+### 9.3 P073 — Qui contacter en cas de sinistre — `/assistance/qui-contacter-sinistre/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L113-2, 4° : l'assuré doit donner avis à l'assureur « dès qu'il en a eu connaissance et au plus tard dans le délai fixé par le contrat » | **VÉRIFIÉ** | Aucun : citation exacte, numérotation comprise. | Code des assurances, art. L113-2, 4° | Aucune | section délais |
+| « Le délai minimal de cinq jours ouvrés court à partir de la connaissance du sinistre » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L113-2, 4° | Aucune | idem |
+| « La question posée n'est pas seulement "était-ce dans le délai ?" mais "quel préjudice ce retard a-t-il causé ?" » | **VÉRIFIÉ** | Aucun : la déchéance suppose une clause et un préjudice établi par l'assureur. | Code des assurances, art. L113-2, dernier alinéa | Aucune | idem |
+| « La désignation d'un expert constitue, avec l'envoi d'une lettre recommandée, une cause d'interruption de la prescription (article L114-2) : elle remet le compteur à zéro » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L114-2 | Aucune | idem |
+| Prescription de deux ans à compter de l'événement ; la négociation informelle ne la suspend pas | **VÉRIFIÉ** | Aucun : avertissement exact. | Code des assurances, art. L114-1 | Aucune | section prescription |
+| Réclamation écrite auprès de l'assureur, puis médiation si la réponse est insatisfaisante ou si le silence atteint deux mois | **VÉRIFIÉ** | Aucun. | Code de la consommation, art. L612-1 | Aucune | idem |
+
+**Synthèse P073** : 6 affirmations vérifiées, aucune erreur. **Note : 93/100.** La meilleure page d'assistance du lot : elle dit qu'un avis immédiat et incomplet vaut mieux qu'une déclaration parfaite envoyée trop tard, ce qui est exactement la bonne pratique.
+
+**Corrections prioritaires** : aucune.
+
+### 9.4 P074 — Suivi d'une demande — `/assistance/suivi-demande/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Un site d'information n'a aucune obligation légale de répondre dans un délai déterminé » | **À NUANCER** (MOYENNE) | Vrai pour une demande commerciale, faux pour une demande d'exercice de droits : le responsable de traitement doit répondre dans un mois (RGPD, art. 12). Or la page P076 du même lot l'indique correctement, et la présente page ne réserve que deux exceptions (BCT et médiation). Un lecteur qui envoie une demande d'effacement peut croire qu'aucun délai ne court. | RGPD, art. 12 ; Code des assurances, art. R250-2 ; Code de la consommation, art. L612-1 | Ajouter la troisième exception : « sauf demande d'exercice de droits sur vos données, à laquelle le responsable doit répondre dans un mois ». | section délais |
+| « Deux exceptions existent : le silence de l'assureur pendant quinze jours vaut refus devant le bureau central de tarification, et un silence de deux mois après une réclamation écrite ouvre la médiation » | **VÉRIFIÉ** | Aucun sur les deux mécanismes eux-mêmes (voir le point ci-dessus pour l'exception manquante). | Code des assurances, art. R250-2 ; Code de la consommation, art. L612-1 | Aucune | idem |
+| « Aucun numéro ni délai n'est inventé sur cette page » | **VÉRIFIÉ** | Aucun : la page tient sa promesse, ce qui est vérifiable à la lecture. | — (méthode) | Aucune | mentions |
+
+**Synthèse P074** : 2 affirmations vérifiées, 1 à nuancer. **Note : 80/100.** Page utile mais affaiblie par une affirmation trop absolue, contredite par une autre page du même site.
+
+**Corrections prioritaires** : ajouter le délai d'un mois du RGPD.
+
+### 9.5 P075 — Attestations et contrats — `/assistance/attestations-contrats/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L'attestation remise à chaque échéance vaut pour les chantiers ouverts pendant sa période de validité, dans les limites qu'elle indique : activités déclarées, coût maximal des opérations, techniques courantes, étendue géographique | **VÉRIFIÉ** | Aucun : ce sont les mentions du modèle d'attestation fixé par arrêté, et la page a raison d'insister sur la comparaison et pas seulement sur la production du document. | Code des assurances, art. L243-2 et arrêté fixant le modèle d'attestation | Aucune | section attestation |
+| « Elle prouve l'existence d'une couverture et son périmètre déclaré ; elle ne crée aucune garantie qui ne serait pas dans la police » | **VÉRIFIÉ** | Aucun : formule exacte, qui évite l'erreur la plus fréquente sur ce document. | Code des assurances, art. L243-2 | Aucune | idem |
+| « Lorsqu'un acte transfère la propriété ou la jouissance dans les dix ans, l'attestation doit être jointe et l'assurance souscrite mentionnée (article L243-2) » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L243-2 | Aucune | idem |
+| « En cas de mise en relation sans souscription, aucun contrat ni justificatif d'assurance n'est créé par le service » | **VÉRIFIÉ** | Aucun : la limite du service est clairement posée. | — (description du service) | Aucune | section service |
+
+**Synthèse P075** : 4 affirmations vérifiées, aucune erreur. **Note : 92/100.** Page courte et exacte sur un document dont le contenu est rarement expliqué.
+
+**Corrections prioritaires** : aucune.
+
+### 9.6 P076 — Nous contacter — `/assistance/nous-contacter/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Les documents contractuels désignent eux-mêmes l'interlocuteur compétent : l'article L112-2 impose d'y indiquer les modalités de réclamation et le recours à la médiation » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L112-2 | Aucune | section rôle |
+| « Le service ne peut ni lire un dossier d'assurance, ni intervenir dans une instruction, ni connaître les décisions d'un assureur » | **VÉRIFIÉ** | Aucun : limitation de rôle clairement énoncée, ce qui est rare. | — (description du service) | Aucune | idem |
+| « La demande doit être adressée au responsable de traitement, qui doit y répondre dans un mois, avec une prolongation possible de deux mois dûment motivée (RGPD, article 12) » | **VÉRIFIÉ** | Aucun. | RGPD, art. 12 | Aucune | section données |
+| « Le droit d'effacement de l'article 17 connaît des exceptions légales, notamment les durées de conservation imposées » | **VÉRIFIÉ** | Aucun. | RGPD, art. 17 | Aucune | idem |
+| « En cas de réponse insatisfaisante ou d'absence de réponse, la réclamation auprès de la CNIL reste ouverte (article 77) » | **VÉRIFIÉ** | Aucun. | RGPD, art. 77 | Aucune | idem |
+
+**Synthèse P076** : 5 affirmations vérifiées, aucune erreur. **Note : 90/100.** Page de contact qui décrit correctement les droits du lecteur, y compris le délai de réponse — ce qui rend l'affirmation de P074 d'autant plus surprenante.
+
+**Corrections prioritaires** : aucune.
+
+### 9.7 P077 — Métiers (page pivot) — `/metiers/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article A243-1 du Code des assurances impose aux contrats de responsabilité décennale de comporter les clauses types figurant aux annexes de cet article, et aucune clause contraire ne peut en réduire la portée » | **VÉRIFIÉ** | Aucun : l'article A243-1 renvoie aux annexes I et II (clauses types) et les clauses contraires sont inopposables. | Code des assurances, art. A243-1 | Aucune | section décennale |
+| « Le code APE est une classification statistique ; il ne décrit ni les techniques mises en œuvre, ni les lieux d'exercice, ni les prestations accessoires » | **VÉRIFIÉ** | Aucun : distinction exacte, et c'est la première cause de déclaration inexacte. | Insee, nomenclature d'activités françaises | Aucune | section activité |
+| « Une activité accessoire — la vente d'un produit, une formation, un dépannage pour le compte d'un tiers — n'est pas couverte parce qu'elle "va de soi" dans le métier » | **VÉRIFIÉ** | Aucun. | Conditions du contrat | Aucune | idem |
+| « La sous-traitance se déclare dans les deux sens : ce que l'entreprise fait exécuter par d'autres et ce qu'elle exécute pour le compte d'autres » | **VÉRIFIÉ** | Aucun : point de déclaration souvent oublié, correctement identifié. | Conditions du contrat | Aucune | idem |
+
+**Synthèse P077** : 4 affirmations vérifiées, aucune erreur. **Note : 92/100.** Page pivot réussie : elle explique pourquoi deux entreprises du même code APE peuvent relever de contrats sans rapport.
+
+**Corrections prioritaires** : aucune.
+
+### 9.8 P078 — Artisanat — `/metiers/artisanat/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Pour les opérations de construction, la garantie décennale est une obligation prévue par le **Code de la construction** (L. 241-1) » | **INCORRECT** (MOYENNE) | L'article L241-1 est un article du **Code des assurances**, pas du Code de la construction et de l'habitation. L'obligation elle-même est réelle et le numéro est bon : seul le code est faux. Sur une page qui renvoie des artisans à la lecture d'un texte, l'erreur envoie le lecteur dans un code où l'article n'existe pas. | Code des assurances, art. L241-1 | « … la garantie décennale est une obligation prévue par le Code des assurances (article L241-1). » | FAQ, dernière question |
+| « Un décret en Conseil d'État fixe les diplômes et titres qui justifient cette qualification » (artisanat) | **VÉRIFIÉ** | Aucun sur le mécanisme : la qualification professionnelle exigée pour l'immatriculation au répertoire des métiers est définie par décret en Conseil d'État. | Loi n° 96-603 du 5 juillet 1996, art. 16 ; décret n° 98-246 | Aucune | section qualification |
+| « Une qualification reconnue ne garantit aucune couverture : elle indique seulement que l'activité est exercée dans les règles » | **VÉRIFIÉ** | Aucun : la distinction entre autorisation d'exercer et couverture d'assurance est exactement posée. | — (analyse) | Aucune | idem |
+| « Les objets confiés pour réparation peuvent relever de conditions particulières » | **VÉRIFIÉ** | Aucun. | Conditions du contrat | Aucune | FAQ |
+
+**Synthèse P078** : 3 affirmations vérifiées, 1 incorrecte. **Note : 80/100.** Page solide sur la qualification et les biens confiés, mais son renvoi de code est faux — et c'est précisément le genre de détail qu'un artisan viendra vérifier.
+
+**Corrections prioritaires** : remplacer « Code de la construction » par « Code des assurances ».
+
+### 9.9 P079 — Coiffure et esthétique — `/metiers/artisanat/coiffure-esthetique/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Loi du 23 mai 1946, article 3 : l'entreprise et chacun de ses établissements doivent être placés sous le contrôle effectif et permanent d'une personne professionnellement qualifiée, y compris pour l'activité au domicile des particuliers | **VÉRIFIÉ** | Aucun : c'est la règle d'accès à la profession de coiffeur, et la page l'applique correctement au domicile. | Loi n° 46-1173 du 23 mai 1946, art. 3 | Aucune | section coiffure |
+| Tatouage par effraction cutanée, maquillage permanent et perçage corporel : déclaration d'activité à l'ARS préalablement au démarrage (article R1311-2), déclaration de cessation, hygiène et salubrité, formation obligatoire (article R1311-3) | **VÉRIFIÉ** | Aucun : les deux articles et les trois obligations sont exacts. | Code de la santé publique, art. R1311-1 à R1311-5 | Aucune | section sanitaire |
+| « L'arrêté du 5 mars 2024 modifié a transformé l'attestation d'hygiène en certification délivrée par l'ARS, valable cinq ans, après une formation d'au moins vingt-et-une heures, renouvelée par une réactualisation des connaissances » | **VÉRIFIÉ** | Aucun : formation de 21 heures sur trois jours dont 7 heures de pratique, certification délivrée par l'ARS après jury, validité de cinq ans, renouvellement par mise à jour d'au moins sept heures. Tout est exact. | Arrêté du 5 mars 2024 (NOR TSSP2406705A), art. 1 et 2 ; JORF du 13 mars 2024 | Aucune | idem |
+| « Le dossier de déclaration adressé à l'ARS ne comporte pas d'attestation d'assurance » | **VÉRIFIÉ** | Aucun : la déclaration est accompagnée de la certification d'hygiène, pas d'une attestation d'assurance. | Code de la santé publique, art. R1311-2 ; ARS | Aucune | idem |
+| « Les professionnels du tatouage ou du perçage ne figurent pas parmi les personnes visées par l'obligation d'assurance de l'article L1142-2 du Code de la santé publique, qui concerne les professionnels de santé » | **VÉRIFIÉ** | Aucun, et c'est une nuance de grande valeur : elle empêche de faire croire à une obligation d'assurance qui n'existe pas pour ce métier. | Code de la santé publique, art. L1142-2 | Aucune | idem |
+| « L'activité ponctuelle sur un lieu est déclarée selon des modalités allégées, pour une durée n'excédant pas cinq jours ouvrés par an sur ce lieu » | **VÉRIFIÉ** | Aucun : la distinction entre activité permanente et activité ponctuelle (au plus cinq jours ouvrés par an et par lieu) est celle des ARS. | Code de la santé publique, art. R1311-2 ; doctrine des ARS | Aucune (préciser « par lieu ») | section convention |
+
+**Synthèse P079** : 6 affirmations vérifiées, aucune erreur. **Note : 95/100.** La meilleure page métier de l'audit à ce stade. Elle distingue deux régimes — la coiffure et les techniques invasives —, cite les bons articles, donne les bons chiffres (21 heures, cinq ans, cinq jours ouvrés) et refuse de créer une obligation d'assurance qui n'existe pas.
+
+**Corrections prioritaires** : aucune.
+
+### 9.10 P080 — BTP — `/metiers/btp/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article A243-1 : clauses types obligatoires, « aucune clause qui en altérerait la portée autrement que dans un sens plus favorable à l'assuré » | **VÉRIFIÉ** | Aucun : la formulation ajoute correctement la seule dérogation admise. | Code des assurances, art. A243-1 | Aucune | section décennale |
+| « La réception est l'acte par lequel le maître de l'ouvrage accepte l'ouvrage, avec ou sans réserves » et c'est elle qui déclenche les trois délais | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792 s. | Aucune | idem |
+| « Le parfait achèvement ne couvre ni l'usure normale ni les effets de l'usage, mais il porte sur tous les désordres signalés dans l'année, qu'ils aient été réservés à la réception ou notifiés ensuite par écrit » | **VÉRIFIÉ** | Aucun : c'est la portée exacte de l'article 1792-6. | Code civil, art. 1792-6 | Aucune | idem |
+| Bon fonctionnement deux ans, décennale dix ans, à compter de la même réception | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792-2, 1792-3 et 1792 | Aucune | idem |
+| « Contrôlez l'identité du sous-traitant, la période de garantie, les activités et opérations couvertes, ainsi que l'attestation d'assurance décennale quand les travaux entrent dans son champ » | **VÉRIFIÉ** | Aucun : conseil conforme à l'article L243-2 et à la pratique des chantiers. | Code des assurances, art. L241-1 et L243-2 | Aucune | section sous-traitance |
+
+**Synthèse P080** : 5 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page BTP dense et exacte : elle traite le parfait achèvement mieux que la page construction du lot 05 sur un point précis (la couverture des désordres non réservés).
+
+**Corrections prioritaires** : aucune.
+
+### 9.11 Tableau récapitulatif des anomalies du lot 08
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A72 | P078 | Article L241-1 attribué au Code de la construction et de l'habitation au lieu du Code des assurances | INCORRECT | MOYENNE |
+| A73 | P074 | « Un site d'information n'a aucune obligation légale de répondre dans un délai déterminé », sans réserver le délai d'un mois du RGPD, contredit par P076 du même site | À NUANCER | MOYENNE |
+| A74 | P071 | Page d'accessibilité sans déclaration d'accessibilité, sans mention d'état et sans indication sur l'assujettissement du site | À NUANCER | FAIBLE |
+
+### 9.12 Formulations corrigées prêtes à intégrer
+
+1. **P078** — « Pour les opérations de construction, la garantie décennale est une obligation prévue par le Code des assurances (article L241-1). »
+2. **P074** — « Trois exceptions existent : le silence de l'assureur pendant quinze jours vaut refus devant le bureau central de tarification, un silence de deux mois après une réclamation écrite ouvre la médiation, et une demande d'exercice de droits sur vos données doit recevoir une réponse dans un mois. »
+3. **P071** — « Accessibilité : non conforme » (mention légale) ou « Ce site n'est pas soumis à l'obligation d'accessibilité prévue à l'article 47 de la loi du 11 février 2005, son chiffre d'affaires étant inférieur au seuil de 250 millions d'euros » — à confirmer par l'éditeur.
+4. **P079** — « … pour une durée n'excédant pas cinq jours ouvrés par an et par lieu. »
+
+### 9.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Loi n° 2005-102 du 11 février 2005, art. 47 et 47-1 | Périmètre de l'obligation d'accessibilité, seuil de 250 M€, sanctions de l'Arcom (50 000 € pour l'obligation d'accessibilité, 25 000 € pour les obligations d'information) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048050174 ; https://www.arcom.fr | version en vigueur depuis le 08/09/2023 |
+| Ordonnance n° 2023-859 du 6 septembre 2023 | Création de l'article 47-1 et rôle de l'Arcom | JORF du 7 septembre 2023 | 07/09/2023 |
+| Directive (UE) 2019/882 | Accessibilité des produits et services : exemption des microentreprises (moins de dix salariés, 2 M€ de chiffre d'affaires), application au 28 juin 2025 | https://eur-lex.europa.eu | 17/12/2026 |
+| Code des assurances, art. L113-2, 4°, et L114-1, L114-2 | Avis de sinistre (délai minimal de cinq jours ouvrés), prescription biennale, interruption par désignation d'expert ou lettre recommandée | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code de la consommation, art. L612-1 et L612-3 | Réclamation préalable, délai de deux mois, médiation gratuite et non contraignante | https://www.legifrance.gouv.fr (Code de la consommation) | 17/12/2026 |
+| Code des assurances, art. L243-2 et arrêté fixant le modèle d'attestation | Mentions de l'attestation d'assurance décennale, actes de transfert | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code des assurances, art. A243-1 | Clauses types des contrats de responsabilité décennale | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Loi n° 96-603 du 5 juillet 1996, art. 16 ; décret n° 98-246 | Qualification professionnelle exigée pour l'immatriculation au répertoire des métiers | https://www.legifrance.gouv.fr | 17/12/2026 |
+| Loi n° 46-1173 du 23 mai 1946, art. 3 | Contrôle effectif et permanent d'un établissement de coiffure par une personne qualifiée | https://www.legifrance.gouv.fr | 17/12/2026 |
+| Code de la santé publique, art. R1311-1 à R1311-5 | Tatouage par effraction cutanée, maquillage permanent et perçage corporel : déclaration à l'ARS, hygiène et salubrité, formation | https://www.legifrance.gouv.fr (CSP) | 17/12/2026 |
+| Arrêté du 5 mars 2024 (NOR TSSP2406705A) | Formation de 21 heures, certification délivrée par l'ARS, validité de cinq ans, renouvellement | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049268085 ; JORF n° 0061 du 13 mars 2024 | 13/03/2024 |
+| ARS (Île-de-France, Auvergne-Rhône-Alpes, La Réunion) | Activité permanente ou ponctuelle (cinq jours ouvrés par an et par lieu), déclaration préalable, contenu du dossier | ars.sante.fr | consulté le 17/12/2026 |
+| Code civil, art. 1792, 1792-2, 1792-3 et 1792-6 | Réception, parfait achèvement, bon fonctionnement, garantie décennale | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code de la santé publique, art. L1142-2 | Obligation d'assurance des professionnels de santé (périmètre excluant les tatoueurs et perceurs) | https://www.legifrance.gouv.fr (CSP) | 17/12/2026 |
+| RGPD, art. 12, 17 et 77 | Délai de réponse d'un mois, droit d'effacement et ses exceptions, réclamation auprès de l'autorité de contrôle | https://eur-lex.europa.eu | 17/12/2026 |
+
+### 9.14 Synthèse du lot 08
+
+**Périmètre contrôlé** : 10 pages, 46 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 43 | 93 % |
+| PARTIELLEMENT EXACT | 0 | — |
+| INCORRECT | 1 | 2 % |
+| OBSOLÈTE | 0 | — |
+| À NUANCER | 2 | 4 % |
+| NON VÉRIFIABLE | 0 | — |
+
+**Note moyenne du lot : 89,3/100** (P079 95 · P073 93 · P080 93 · P075 92 · P077 92 · P072 90 · P076 90 · P071 88 · P074 80 · P078 80).
+
+**Ce que le lot révèle**
+
+1. **Les pages métiers sont un point fort inattendu.** P079 est la meilleure page de l'audit depuis P045 et P057 : elle traite deux régimes juridiques distincts (loi de 1946 pour la coiffure, articles R1311-1 s. du Code de la santé publique pour le tatouage), donne trois séries de chiffres exacts (21 heures, cinq ans, cinq jours ouvrés) et refuse explicitement de créer une obligation d'assurance qui n'existe pas pour les tatoueurs.
+2. **La seule erreur du lot est un renvoi de code.** P078 place l'article L241-1 dans le Code de la construction. L'obligation est juste, le numéro est juste, le code est faux — et c'est exactement le type d'erreur qui envoie un artisan dans un texte où il ne trouvera rien.
+3. **Les pages d'assistance sont honnêtes sur leurs limites.** Elles répètent que le service ne peut ni lire un dossier, ni intervenir dans une instruction, ni connaître les décisions d'un assureur. Cette insistance est cohérente avec le positionnement « nous ne sommes pas un assureur » et évite les promesses intenables.
+4. **Une incohérence interne apparaît.** P074 affirme qu'aucun délai légal ne contraint un site d'information à répondre, alors que P076 rappelle le délai d'un mois du RGPD pour les demandes de données. Les deux pages sont du même site, du même lot : c'est le premier cas d'incohérence entre deux pages que l'audit relève.
+5. **Le motif du lot 07 se répète une fois.** P071 explique en détail ce qu'une déclaration d'accessibilité doit contenir et ne publie aucune mention d'état. C'est moins grave que les mentions légales, mais c'est le même réflexe : documenter l'obligation au lieu de l'appliquer.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P078 | Code des assurances, et non Code de la construction | Évite un renvoi vers un texte où l'article n'existe pas |
+| 2 | P074 | Ajouter le délai d'un mois du RGPD parmi les exceptions | Supprime une contradiction interne au site |
+| 3 | P071 | Publier une mention d'état d'accessibilité ou motiver la non-assujettissement | Aligne la page sur ce qu'elle explique |
+| 4 | P079 | Préciser « par an et par lieu » | Précision d'une condition déclarative |
+
+**Suite** : lot 09 — P081 à P090 (suite des pages métiers). À ce stade, 80 pages sur 111 ont été auditées (72 %), avec 518 affirmations contrôlées et une note moyenne provisoire de 87,3/100. Aucune modification n'a été apportée au site.
