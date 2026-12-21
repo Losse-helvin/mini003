@@ -3518,3 +3518,20 @@ Deux anomalies FAIBLE sur trois se corrigent en **retirant une précision invér
 **Bloquées par les données de l'exploitant** (7 pages, hors périmètre de ce lot) : A64, A65, A66, A67, A69.
 
 **État** : **69 anomalies corrigées sur 89**, 1 close sans objet (A09), **19 restantes** dont 7 portées par les pages bloquées.
+
+## 27. LOT 14 — DERNIÈRES ANOMALIES CORRIGEABLES (A31, A50, A62, A70, A74)
+
+| # | Page | Correction appliquée |
+|---|---|---|
+| A31 | P017 `/assurances/sante-prevoyance/mutuelle-collective/` | La règle des « deux contrats successifs de moins de trois mois dont l'ensemble dépasse trois mois » — santé payante sur le premier contrat seulement — n'était confirmée par aucun texte accessible. Elle est remplacée par ce qui est sûr : le décompte porte sur l'ensemble de la période, et la règle d'imputation est à faire confirmer par l'organisme. |
+| A50 | P031 `/assurances/cyber/` | Trois coquilles de génération dans le passage des trois horloges : « Ce délai**-court** court » → « Ce délai court » ; « la connaissance du incident » → « de l'incident » ; « deux **comptesurs** distincts » → « deux compteurs distincts ». |
+| A62 | P060 `/conseils/prevention-risques/` | Dématérialisation du DUERP : la page renvoyait à des « dates fixées par décret » alors que l'échéance est connue — **1er juillet 2023** pour les entreprises d'au moins 150 salariés, **1er juillet 2024** pour celles d'au moins 11 salariés (décret n° 2022-395 du 21 mars 2022). |
+| A70 | P061 `/conseils/faq/` | Prescription quinquennale des dommages de sécheresse (loi n° 2021-1837 du 28 décembre 2021) : la réserve manquante est rétablie — elle ne vaut que pour les **contrats conclus après décembre 2021**, les contrats antérieurs restant au délai de droit commun. |
+| A74 (partiel) | P071 `/informations/accessibilite/` | La **meta description** exposait une consigne interne au public (« audit, conformité, dérogations et contact **doivent être vérifiés avant toute déclaration publique** ») : remplacée par une description destinée au lecteur. La page reste à compléter d'une déclaration d'accessibilité et d'une mention d'état — voir §27.1. |
+
+### 27.1 Pourquoi A74 n'est pas achevée
+Une déclaration d'accessibilité suppose trois éléments que le site ne peut pas fabriquer : un **état de conformité** (conforme / partiellement conforme / non conforme) issu d'un audit réel, un **taux** de critères respectés, et la désignation d'un **contact accessibilité**. Publier « non conforme » sans audit serait aussi faux que publier « conforme ». L'anomalie est donc réduite à sa partie corrigeable, et le reste est renvoyé à une décision de l'exploitant.
+
+### 27.2 État final de ce cycle
+- **73 anomalies corrigées sur 89**, 1 close sans objet (A09).
+- **15 restantes** : 5 bloquées par les données de l'exploitant (A64, A65, A66, A67, A69 — 7 pages), 1 partielle (A74), 5 invérifiables en l'état (A27, A43, A54, A59, A89), 4 demandant un complément d'instruction (A12, A16, A44, A57).
