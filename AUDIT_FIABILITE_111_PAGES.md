@@ -3224,3 +3224,74 @@ Sur 111 pages et 743 affirmations contrôlées, le site obtient **88,4/100**. Di
 Le diagnostic tient en une phrase : **ce site est fiable là où il cite un texte, et fragile là où il reproduit un barème.** Les pages qui prennent la peine de nommer l'article, le code et la version — les pages de métiers réglementés, en particulier — sont exactes à plus de 90 %. Celles qui recopient des paramètres sans les dater — protection sociale, fiscalité, aides — produisent l'essentiel des erreurs. La correction n'est donc pas un travail de réécriture : c'est un travail de traçabilité, et il est à la portée d'un contrôle automatisé.
 
 **État final du corpus** : 111 pages sur 111 auditées (100 %), 743 affirmations, 89 anomalies numérotées, moyenne pondérée 88,4/100. Aucune modification n'a été apportée au site : le présent rapport est une proposition, et chaque correction reste soumise à validation humaine avant application.
+
+## 14. JOURNAL DES CORRECTIONS APPLIQUÉES
+
+### 14.1 Périmètre autorisé
+
+La validation du 17 décembre 2026 a levé la restriction de lecture seule **pour les corrections textuelles décrites dans ce rapport**, et pour elles seules. Trois limites ont été maintenues pendant toute l'exécution : aucune URL ni arborescence modifiée, aucun fichier CSS ni JavaScript touché, aucune information supprimée — chaque correction ajoute, précise ou remplace une phrase, sans jamais retirer un contenu. Aucune page n'a été publiée ni déployée : les modifications sont dans le dépôt, sur la branche `arena/c75551f5-mini003`, et attendent la fusion.
+
+Deux règles de méthode ont été appliquées à chaque remplacement : vérification du nombre d'occurrences avant écriture (`assert`), et contrôle après écriture que les blocs de données structurées (`application/ld+json`) restent valides — les FAQ dupliquées en JSON-LD étant corrigées en même temps que le texte visible, faute de quoi le balisage aurait continué à publier l'ancienne formulation aux moteurs de recherche.
+
+### 14.2 Les quinze anomalies corrigées
+
+| # | Page(s) | Correction appliquée | Commit |
+|---|---|---|---|
+| A01 | P009 `/entreprises/micro-entrepreneurs/` | « Deux refus d'assureurs » remplacé par la règle réelle et différenciée : un refus suffit en assurance automobile (art. L212-1 du code des assurances), deux sont exigés en responsabilité civile médicale (art. L252-1). Les trois occurrences (texte visible, FAQ, JSON-LD) ont été corrigées. | `98248f9` |
+| A02 | P007 `/entreprises/` | « Grandes entreprises à partir de 500 salariés » → **5 000 salariés**, aux deux endroits (dont le JSON-LD). | `98248f9` |
+| A04 | P007 `/entreprises/` | Seuil de bilan de la PME : « sous 50 M€ de chiffre d'affaires ou de bilan » → « sous 50 M€ de chiffre d'affaires ou **43 M€ de bilan** ». | `98248f9` |
+| A14 | P009 | Coquille « Ce organisme » → « **Cet** organisme ». | `98248f9` |
+| A15 | P003 `/contact/` | Phrase incomplète « à un interlocuteur étudiera votre dossier » → « à un interlocuteur **qui** étudiera votre dossier ». | `98248f9` |
+| A20 | P011 `/entreprises/eti-grandes-entreprises/` | « à partir de 500 salariés » → « à partir de **5 000** salariés ». | `98248f9` |
+| A72 / A75 | P078, P080, P081, P090 | Article L241-1 et article L242-1 rattachés au **Code des assurances** au lieu du Code de la construction et de l'habitation : sept occurrences corrigées sur quatre pages (artisanat, BTP, plombier, garages), y compris les deux blocs JSON-LD. | `98248f9` |
+| A82 | P106 `/metiers/industrie/` | Balise résiduelle `</details>s>` supprimée : la page compte désormais 7 ouvertures et 7 fermetures de `details`. | `98248f9` |
+| A83 | P109 `/metiers/transport-logistique/taxi-vtc/` | Chaîne des textes rétablie : décret n° 2014-1725 du 30 décembre 2014, **article 4** (règle insérée à l'article R211-15), puis décret n° 2023-1152 du 8 décembre 2023, applicable au 1er avril 2024 (**article R211-14-0-1, III**, justificatif délivré sans frais). Lien Légifrance de l'article ajouté aux sources. | `98248f9` |
+| A84 | P102, P105 | Rôle du BCT reformulé : il « fixe la prime moyennant laquelle l'assureur sollicité est tenu de garantir le risque » et « ne désigne pas un assureur ». Article L252-1 cité sur P102, article **L215-1** cité sur P105 (copropriétés). | `98248f9` |
+| A85 | P101, P102 | Planchers de la garantie subséquente ajoutés : **cinq ans** après résiliation, **dix ans** pour le dernier contrat précédant la cessation d'activité d'un professionnel de santé libéral (art. L251-2). | `98248f9` |
+| A86 | P109 | Qualité de tiers des proches du conducteur rattachée à la **loi du 5 juillet 1985**, et non plus au seul article L211-1. | `98248f9` |
+| A87 | P101 | « Seules les activités immobilières… » → « **Parmi les trois régimes décrits**, seule l'activité immobilière soumise à la loi Hoguet… », avec le contre-exemple des garanties financières d'installations classées. | `98248f9` |
+| A88 | P110 | « Supporter seul l'indemnisation » → le donneur d'ordre « reste exposé envers son propre client en cas de défaillance » du sous-traitant : la vérification se fait à deux niveaux. | `98248f9` |
+
+**Compléments ajoutés dans le même commit** (ils ne corrigeaient pas une erreur, ils comblaient une omission signalée au § 12) :
+
+- **P102** : sanction pécuniaire du manquement à l'obligation d'assurance — amende de 45 000 € (art. L1142-25 du code de la santé publique).
+- **P103** : montants du plancher de garantie de l'article 138 du décret du 30 mars 2012 — 500 000 € par sinistre et 1 000 000 € par année d'assurance.
+- **P104** : conditions minimales de l'arrêté du 1er septembre 1972 — 75 000 € de garantie par année et par assuré, franchise maximale de 10 % des indemnités dues.
+
+### 14.3 Effet mesuré sur le corpus
+
+| Indicateur | Avant | Après |
+|---|---|---|
+| Fichiers HTML modifiés | 0 | 17 |
+| Remplacements textuels | 0 | 18 |
+| Anomalies au statut INCORRECT (sur 89) | 13 | 6 |
+| Anomalies CRITIQUE restantes | 2 | 1 |
+| Anomalies ÉLEVÉE restantes | 13 | 9 |
+| Blocs JSON-LD invalides | 0 | 0 |
+
+Les six anomalies au statut INCORRECT qui subsistent sont A17, A19, A32, A33, A64 et A76 ; s'y ajoute A03, au statut PARTIELLEMENT EXACT. Cinq d'entre elles demandent une réécriture de paragraphe, non un remplacement de phrase : cotisation « maladie 2 » (A17), statut du gérant majoritaire de SARL (A19), transfert d'assurance-vie vers un PER (A32), abattement de 600 000 € pour une cession échelonnée (A33), résiliation infra-annuelle (A03). Elles seront traitées comme un lot de rédaction, avec vérification préalable des textes applicables. A64 (mentions légales) et A76 relèvent du § 14.4.
+
+### 14.4 Ce qui reste, et ce qui est bloqué
+
+**Reste à traiter** : 74 anomalies numérotées, dont 1 CRITIQUE (A64), 9 ÉLEVÉE (A03, A17, A18, A19, A32, A33, A65, A66, A67), 23 MOYENNE et 41 FAIBLE. Les anomalies FAIBLE sont, pour l'essentiel, des imprécisions de renvoi et des omissions secondaires : elles se corrigent par lot de dix pages, sans risque.
+
+**Quatre anomalies sont bloquées par construction, et aucune exécution ne les débloquera sans vous.**
+
+| # | Ce qui manque | Pourquoi le site ne peut pas le produire |
+|---|---|---|
+| A64 | Identité de l'éditeur, du directeur de la publication, hébergeur et coordonnées | Ces données sont propres à l'exploitant du site. Les inventer rendrait les mentions légales fausses, ce qui est plus grave que leur absence. |
+| A65 | Responsable de traitement, finalités, durées de conservation, destinataires, contact d'exercice des droits | Dépend des traitements réellement mis en œuvre, y compris ceux des partenaires. |
+| A66 | Inventaire des traceurs et dispositif de refus effectivement installé | Dépend du code analytics présent sur le site et des outils choisis. |
+| A67 | Liste des partenaires, mode de rémunération, immatriculation | Dépend des contrats en cours. |
+
+Ces quatre pages doivent être remplies par le responsable du site, à partir de ses propres informations ; la structure et les formulations-types proposées au § 13.5 peuvent servir de gabarit, mais pas de contenu.
+
+**A89** (intervalle R3211-19 à R3211-35 sur P108) reste ouvert : la vérification article par article n'a pas été faite, et il serait malhonnête de remplacer un intervalle non vérifié par un autre.
+
+### 14.5 Prochaine étape proposée
+
+1. **Lot de rédaction « paramètres sociaux et fiscaux »** : A03, A17, A18, A19, A32, A33. Six anomalies élevées, réparties sur cinq pages, qui demandent une recherche préalable (taux 2026, seuils, statuts) puis une réécriture de paragraphe. C'est le travail le plus rentable qui reste : il porte sur les pages les plus lues et les plus citées.
+2. **Lot « pages institutionnelles »** : A64 à A67, sous réserve des informations du responsable du site.
+3. **Lot « balayage des 41 anomalies faibles »** : corrections de renvois, par lots de dix pages, avec recomptage automatique après chaque lot.
+
+Aucune de ces étapes ne sera engagée sans accord : la validation donnée le 17 décembre 2026 portait sur les corrections décrites au § 12, et l'exécution s'est arrêtée exactement à cette frontière.
