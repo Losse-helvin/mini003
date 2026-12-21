@@ -773,3 +773,34 @@ Vérifications après correctif : P100 (trois paragraphes), P075 (quatre paragra
 **Contrôles** : 5/5 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 16** en double.
 
 **Captures** : avant/après correctif sur la section « Ce qu'une boutique doit afficher avant la commande » de P100, puis contrôle sur P075 et sur une section tableau.
+
+---
+
+## Lot 17 — Santé libérale, professions du chiffre, immobilier (P101–P105) : présenté le 18/12/2026
+
+**Périmètre.** Cinq pages, 4 200 → 8 373 mots (+99 %), toutes dans la cible de 1 200 à 1 800 mots. Sources R69 à R72, quatre textes officiels consultés sur Légifrance.
+
+| Page | Path | Avant | Après | Sections ajoutées |
+|---|---|---|---|---|
+| P101 | `/metiers/sante-professions-liberales/` | 1 062 | 1 800 | Trois obligations d’assurance qui ne se recouvrent pas · Ce que l’obligation ne dit pas du contrat |
+| P102 | `.../professionnels-sante/` | 725 | 1 688 | L1142-2 : ce qui est obligatoire, et pour quoi · Base réclamation : quel assureur paie ? |
+| P103 | `.../droit-chiffre/` | 679 | 1 542 | L’ensemble de vos travaux et activités · Quatre exigences du décret qui changent le contrat |
+| P104 | `/metiers/immobilier/` | 1 044 | 1 797 | La carte professionnelle et ses quatre conditions · Assurance ou garantie financière : deux métiers différents |
+| P105 | `.../immobilier/syndics-gestionnaires/` | 690 | 1 546 | Trois assurances dans une copropriété · Syndic bénévole, syndic professionnel : ce qui diffère |
+
+**Apports de fond.**
+- **P101** distingue trois régimes qui se croisent sans se recouvrir — santé (L1142-2), chiffre (article 17 de l’ordonnance de 1945), immobilier (loi Hoguet, art. 3) — et montre que la sanction du défaut n’a pas la même nature : disciplinaire, mutualisée, administrative. Puis ce que l’obligation ne dit pas : plafonds renvoyés au décret, base réclamation, garantie subséquente, franchises, et l’absence de garantie financière hors immobilier.
+- **P102** détaille le périmètre de L1142-2 — atteintes à la personne, ensemble de l’activité, salariés couverts même indépendants dans leur geste, plafonds fixés par décret, sanction disciplinaire, BCT après deux refus — puis le mécanisme de la base réclamation (L251-1 et L251-2) et la garantie subséquente, avec deux vérifications concrètes : l’antériorité de la garantie et ce que prévoit le contrat à la sortie.
+- **P103** explique l’élargissement de 2022 à « l’ensemble des travaux et activités », son effet sur la description d’activité du contrat, et le contrat collectif du Conseil national de l’Ordre comme couverture de dernier recours ; seconde section : plancher de garantie, franchises inopposables aux tiers, devoir de conseil sur toutes les missions (art. 155), secret professionnel (art. 21), et l’absence de garantie financière exigée.
+- **P104** expose les quatre conditions de la carte professionnelle et le rôle de la déclaration d’établissement, avec la nuance sur les personnes habilitées de l’article 4, qui négocient sous la carte d’autrui et doivent être assurées ; le tableau sépare l’assurance de la garantie financière, en s’appuyant sur les clauses types de l’arrêté du 1er septembre 1972, qui excluent le non-versement et la non-restitution des fonds.
+- **P105** sépare les trois assurances d’une copropriété — syndicat (art. 9-1), syndic professionnel (loi Hoguet), membres du conseil syndical (art. 21-4) — et détaille la mécanique de l’article 18 : vote à la majorité de l’article 24, souscription d’office par le syndic en cas de refus, saisine du BCT si les assureurs refusent. La seconde section compare syndic professionnel et syndic bénévole (article 17-2), pour lequel aucune de ces obligations n’est exigée, sans pour autant le dispenser de la responsabilité du mandataire (article 1992 du code civil).
+
+**Contrôles.**
+- Équilibre des balises : **111/111 pages**, 0 déséquilibre.
+- Liens internes : **13 967 liens, 0 mort** ; liens externes ajoutés vers Légifrance uniquement.
+- H1, `title` et `meta description` inchangés sur les cinq pages (comparaison avec `git show HEAD:`).
+- FAQ : **6 → 7** partout, `details` = 7 et JSON-LD = 7 sur les cinq pages ; aucune question ne reprend les doublons préexistants (« Une activité secondaire doit-elle être déclarée ? » figurait déjà sur P102).
+- Bigrammes de douze mots : **0 groupe du lot 17** en double, hors en-tête, navigation, pied de page et « Pages complémentaires ».
+- Capture Playwright des trois tableaux (`/tmp/lot17-hoguet.png`, `/tmp/lot17-regimes.png`, `/tmp/lot17-syndics.png`) : rendu conforme au gabarit validé au lot 16, y compris la règle `rich-section--copy` corrigée.
+
+**Garde-fous respectés.** Aucun montant cité — ni plafond, ni plancher de garantie, ni franchise, ni amende : les textes qui en prévoient renvoient au décret, et la page le dit. Aucune contamination entre régimes : L1142-2 ne vise pas les experts-comptables, l’ordonnance de 1945 ne vise pas les agents immobiliers, la loi Hoguet ne vise pas les professions de santé, et la garantie financière n’est pas présentée comme exigée des professions du chiffre. L’ONIAM est décrit comme un fonds d’indemnisation, le BCT comme un organisme de tarification : ni l’un ni l’autre n’est un assureur. Le syndic bénévole n’est soumis à aucune obligation d’assurance.
