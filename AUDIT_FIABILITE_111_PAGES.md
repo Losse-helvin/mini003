@@ -3403,3 +3403,16 @@ Lots suivants, par ordre de rentabilité décroissante :
 | A73 | P074 `/assistance/suivi-demande/` | « Aucune obligation légale de répondre dans un délai déterminé » : réserve ajoutée pour les **demandes d'exercice des droits RGPD**, qui appellent une réponse sous un mois. |
 
 **État après six lots** : **46 anomalies corrigées sur 89**. Restent 43 — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), 9 MOYENNE (A21, A36, A37, A38, A47, A55, A61, A68, A69), 30 FAIBLE.
+
+## 20. LOT 7 DES CORRECTIONS — MOYENNE (A21, A37, A47, A55, A61, A68)
+
+| # | Page(s) | Correction appliquée |
+|---|---|---|
+| A21 | P011 `/entreprises/eti-grandes-entreprises/` | Les statistiques ETI (5 400 entreprises, 3 millions de salariés, 30 % des investissements, 34 % des exportations) sont identifiées comme **chiffres de l'édition 2020** du rapport annuel, à lire comme un ordre de grandeur daté : elles n'étaient pas présentées comme une mesure de l'année en cours. |
+| A37 | P027 `/assurances/rc-pro/` | Interruption de la prescription : la mention de l'article L114-2 est complétée — seule une **lettre recommandée avec accusé de réception** (ou un envoi recommandé électronique) interrompt la prescription, une simple réclamation écrite ne suffit pas. |
+| A47 | P032 `/assurances/multirisque-pro/` | « Locataire : vous devez assurer » n'est plus présenté comme une obligation légale générale : l'obligation vient du **bail commercial** (clause d'assurance du bail type) plus que d'un texte général, sauf copropriété où la loi s'applique. |
+| A55 | P041 `/assurances/construction/` | Réponse FAQ sur les sous-traitants réécrite : pas d'exclusion automatique de la décennale — le sous-traitant qui concourt à l'ouvrage est un **constructeur au sens de l'article 1792**, et l**'article L241-1** impose à toute personne dont la responsabilité peut être engagée de s'assurer. L'attestation du sous-traitant peut donc être exigée. |
+| A61 | P053 `/besoins/assurance-apres-resiliation/` | Le nombre de refus est désormais rattaché au bon régime : **un seul refus suffit en construction (L243-4)**, deux sont exigés en **responsabilité civile médicale (L252-1)** — la phrase qui étendait les deux refus aux deux domaines est corrigée. |
+| A68 | P0xx `/assistance/`, `/assurances/protection-sociale/` | Avertissements internes visibles du public (« doivent être confirmés avant publication », « avant publication ») réécrits en consignes adressées au lecteur. |
+
+**État après sept lots** : **52 anomalies corrigées sur 89**. Restent 37 — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), **3 MOYENNE** (A36, A38, A69), 30 FAIBLE.
