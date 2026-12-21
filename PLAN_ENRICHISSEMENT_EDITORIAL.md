@@ -714,3 +714,33 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Conseil** : aucune obligation de résultat généralisée ; la responsabilité se lit dans le périmètre écrit de la mission.
 - Ne pas recopier les développements du lot 10 sur 1103, 1231-1 et 1147 devenu 1231-1, ni la clause de marque ; formulations distinctes obligatoires.
 - H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
+
+---
+
+## S. Lot 17 — Plan éditorial : santé libérale, professions du chiffre, immobilier (P101–P105)
+
+**Périmètre : 5 pages** (4 200 mots, cible 1 200–1 800 par page). FAQ : 6 → 7 sur les cinq pages. Particularité de ce lot : **quatre régimes d'assurance obligatoire distincts** se croisent (santé, expertise comptable, immobilier, copropriété). Le risque principal est la contamination : appliquer à une profession une obligation qui ne vise qu'une autre.
+
+| Page | Path | Mots | Sections ajoutées | Sources |
+|---|---|---|---|---|
+| **P101** | `/metiers/sante-professions-liberales/` | 1 062 | *« Trois obligations d'assurance qui ne se recouvrent pas »* + *« Ce que l'obligation ne dit pas du contrat »* | R69, R70, R71 |
+| **P102** | `.../sante-professions-liberales/professionnels-sante/` | 725 | *« L1142-2 : ce qui est obligatoire, et pour quoi »* + *« Base réclamation : quel assureur paie ? »* | R69 |
+| **P103** | `.../sante-professions-liberales/droit-chiffre/` | 679 | *« L'ensemble de vos travaux et activités »* + *« Quatre exigences du décret qui changent le contrat »* | R70 |
+| **P104** | `/metiers/immobilier/` | 1 044 | *« La carte professionnelle et ses quatre conditions »* + *« Assurance ou garantie financière : deux métiers différents »* | R71 |
+| **P105** | `.../immobilier/syndics-gestionnaires/` | 690 | *« Trois assurances dans une copropriété »* + *« Syndic bénévole, syndic professionnel : ce qui diffère »* | R72, R71 |
+
+### Détail des apports
+- **P101 (hub santé et professions libérales)** : un tableau des trois régimes qui se croisent — professionnels de santé (L1142-2 du code de la santé publique), professions du chiffre (article 17 de l'ordonnance de 1945), professions immobilières (loi Hoguet) — avec, pour chacun, la **nature de l'obligation**, la **sanction du défaut** et la **pièce qui la prouve** ; puis ce que l'obligation ne dit pas : les plafonds renvoyés au décret, la base réclamation, la garantie subséquente, et le fait qu'une obligation d'assurance ne fixe pas le contenu du contrat.
+- **P102 (professionnels de santé)** : le périmètre de L1142-2 — dommages résultant d'atteintes à la personne, dans l'ensemble de l'activité, salariés couverts y compris lorsqu'ils disposent d'une indépendance, plafonds renvoyés à un décret, sanction disciplinaire — puis le mécanisme de la **base réclamation** (L251-1 et L251-2 du code des assurances) : c'est l'assureur en cours à la première réclamation qui paie, et la garantie subséquente couvre les réclamations postérieures à la résiliation, avec le rôle de l'ONIAM en dernier recours.
+- **P103 (professions du chiffre)** : le champ « l'ensemble de leurs travaux et activités » introduit par la loi du 14 février 2022, qui déborde les seules missions comptables, le contrat souscrit par le Conseil national de l'Ordre comme filet collectif, et l'inopposabilité des franchises aux tiers ; puis quatre exigences du décret du 30 mars 2012 et du cadre professionnel — plancher de garantie, devoir de conseil sur toutes les missions, secret professionnel, et absence de garantie financière exigée.
+- **P104 (immobilier)** : la loi Hoguet et les quatre conditions de la carte professionnelle (aptitude, garantie financière, assurance de responsabilité civile professionnelle, absence d'incapacité), la déclaration de chaque établissement, l'article 4 pour les personnes habilitées ; puis la distinction entre **assurance** et **garantie financière**, illustrée par les clauses types de l'arrêté du 1er septembre 1972, qui excluent notamment la non-restitution des fonds — précisément ce que couvre la garantie financière.
+- **P105 (syndics et gestionnaires)** : les trois assurances d'une copropriété — celle du **syndicat** (article 9-1, votée en assemblée générale, souscription d'office par le syndic en cas de refus, saisine du bureau central de tarification si les assureurs refusent), celle du **syndic professionnel** (loi Hoguet), celle des **membres du conseil syndical** (article 21-4) — puis la comparaison entre syndic professionnel et syndic bénévole (article 17-2), pour lequel aucune de ces obligations n'est exigée.
+
+### Garde-fous lot 17
+- **Aucun montant** : ni plafond de garantie, ni plancher de garantie financière, ni franchise, ni amende. Là où un plancher existe, il est dit « fixé par décret » sans chiffre.
+- **Aucune contamination entre régimes** : L1142-2 ne vise pas les experts-comptables ; l'article 17 de l'ordonnance de 1945 ne vise pas les agents immobiliers ; la loi Hoguet ne vise pas les professions de santé ; la garantie financière est propre aux activités immobilières et **n'est pas exigée** des professions du chiffre.
+- **Base réclamation** : expliquée comme une règle d'imputation dans le temps, jamais comme une garantie illimitée ; la garantie subséquente est présentée comme une durée fixée par le contrat, avec son point de départ.
+- **ONIAM et BCT** : l'ONIAM est un fonds d'indemnisation, le BCT un organisme de tarification ; aucun des deux n'est un assureur ni une couverture.
+- **Syndic bénévole** : aucune obligation d'assurance personnelle n'est affirmée ; le rappel de la responsabilité du mandataire (article 1992 du code civil) suffit.
+- Ne pas recopier les développements du lot 09 sur la résiliation, du lot 15 sur L321-1, ni la clause de marque ; formulations distinctes obligatoires.
+- H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
