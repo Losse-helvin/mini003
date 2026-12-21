@@ -3466,3 +3466,13 @@ Le motif n'est pas une maladie du texte : c'est une **économie de mots**. Écri
 
 ### 22.2 État
 **55 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux). Il ne reste plus aucune anomalie MOYENNE ouverte. Restent 34 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), **30 FAIBLE** — dont A69, bloquée par des données propres à l'exploitant.
+
+## 23. LOT 10 — FAIBLE (A41, A46, A71)
+
+| # | Page | Correction appliquée |
+|---|---|---|
+| A41 | P027 `/assurances/rc-pro/` | Déchéance pour déclaration tardive : la page annonçait « quatre points cumulatifs » et concluait « sans les quatre, la déchéance ne tient pas ». L'article L113-2 n'en exige que **trois** (clause prévue, caractères très apparents, preuve du préjudice). Le cas fortuit ou la force majeure n'est pas une quatrième condition : c'est une **cause d'exonération** que l'assuré peut invoquer. Les deux formulations sont corrigées. |
+| A46 | P022 `/assurances/epargne-retraite/retraite-dirigeant/` | La Cipav n'est plus présentée comme une caisse distincte des régimes des indépendants : elle est **rattachée depuis 2018 au régime des travailleurs indépendants et gérée au sein de la Cnav**. |
+| A71 | P065 `/informations/fonctionnement/` | Le renvoi à l'article L112-2 pour la **formation du contrat** est corrigé : la proposition d'assurance n'engage personne, seul le contrat, la police ou la note de couverture délivrée forme le lien — L112-2 pour la note de couverture, **article 1103 du code civil** pour la force obligatoire du contrat formé. |
+
+**État après dix lots** : **58 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux B01, B02). Restent 31 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67), A69, et 26 FAIBLE — dont plusieurs mentions de version (A53, A58, A59, A63) et renvois d'articles (A89) qui demandent l'ouverture du texte officiel, ainsi que des sources non recoupables en l'état (A27, A28, A43, A45, A54).
