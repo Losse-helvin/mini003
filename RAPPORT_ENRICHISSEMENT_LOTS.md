@@ -695,3 +695,40 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 **Contrôles** : 6/6 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 14** en double.
 
 **Capture** : section « Cinq risques propres à un commerce » de P085 (tableau et encadré sources), rendue correctement.
+
+---
+
+## Lot 15 — Hébergement, restauration, formation, associations (P091–P095) : présenté le 18/12/2026
+
+**Périmètre** : 5 pages (hub hôtellerie-restauration, hôtel, restaurant, formation, associations), plan §Q, sources R61–R64.
+
+**Mots : 3 922 → 7 289 (+86 %)**, 5/5 dans la cible (1 249 à 1 692 mots).
+
+| Page | Avant | Après | FAQ |
+|---|---|---|---|
+| P091 `/metiers/hotellerie-restauration/` | 920 | **1 472** | 6 → 7 |
+| P092 hôtel | 557 | **1 271** | 6 → 7 |
+| P093 restaurant | 541 | **1 249** | 6 → 7 |
+| P094 formation | 982 | **1 692** | 6 → 7 |
+| P095 associations | 922 | **1 605** | 6 → 7 |
+
+**Sections ajoutées (2 par page, sourcées)**
+- **P091** : « Trois activités, trois régimes de responsabilité » (tableau hébergement / restauration / accueil de public / événementiel) + « Ce que l'accueil ajoute au risque » (biens confiés, personnes la nuit, alcool, nuisibles, prestataires, interruption d'activité).
+- **P092** : « Le dépôt hôtelier : une responsabilité qui ne se décline pas » (1952 dépôt nécessaire, 1953 illimité si remise en mains propres ou refus sans motif, plafonds de cent et cinquante fois le prix journalier, 1954 force majeure et animaux) + « Ce qu'un contrat d'hôtel doit couvrir ».
+- **P093** : « Une personne formée, tout le personnel instruit » (L233-4, décret du 24 juin 2011, quatorze heures de l'arrêté du 12 février 2024, dispenses, règlement 852/2004) + « Ce que l'hygiène ne dit pas du risque » (intoxication, produit, chute, biens des clients).
+- **P094** : « La certification qualité, et ce qu'elle conditionne » (L6316-1, financement, sept critères du R6316-1, trois ans, suspension) + « Trois responsabilités propres à un organisme de formation » (pédagogique, accueil, sous-traitance).
+- **P095** : « Sport : ce qui est obligatoire, et ce qui ne l'est pas » (L321-1, L321-2, L321-3-1, L321-4, L321-5, L321-7) + « Les quatre questions que se pose un dirigeant bénévole ».
+
+**Garde-fous §Q tenus**
+- **Aucun montant** : ni amende, ni franchise, ni indemnisation. Les plafonds du dépôt hôtelier sont cités comme **multiplicateurs du prix de la chambre fixés par la loi**.
+- **Dépôt hôtelier** : la responsabilité illimitée vise les objets remis en mains propres ou refusés sans motif légitime ; le plafond ne vaut que dans les autres cas et tombe en cas de faute ; les panneaux « déclinant toute responsabilité » sont signalés comme sans effet.
+- **Formation hygiène** : quatorze heures présentées comme durée de la formation nationale ; les deux dispenses sont explicites ; aucune obligation d'assurance n'en est déduite.
+- **Certification qualité** : liée au financement des prestations, jamais présentée comme obligatoire pour toute formation, ni comme un label d'assurance.
+- **Associations** : obligation réservée aux associations sportives et aux établissements d'activités physiques et sportives ; la responsabilité des dirigeants est rappelée sans dramatisation ; aucune obligation générale inventée.
+- Formulations distinctes de celles des pages P086 et P087 du lot 14 sur l'hygiène alimentaire ; aucune clause de marque recopiée.
+
+**FAQ** : 6 → 7 sur les cinq pages, HTML et JSON-LD vérifiés ; `details` = 7 partout.
+
+**Contrôles** : 5/5 dans la cible ; H1, title et meta **0 régression** ; **111 pages / 13 967 liens internes — 0 mort** ; **111 pages avec balises équilibrées** ; 0 doublon de question introduit ; bigrammes de douze mots : **aucun groupe du lot 15** en double.
+
+**Capture** : section « Trois activités, trois régimes de responsabilité » de P091 (tableau et encadré sources), rendue correctement.
