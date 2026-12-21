@@ -684,3 +684,33 @@ Chaque page : **+1 FAQ** (6 → 7) sourcée, JSON-LD synchronisé.
 - **Associations** : l'obligation du code du sport est réservée aux associations **sportives** et aux établissements d'activités physiques et sportives ; aucune obligation générale d'assurance n'est inventée pour les autres, mais la responsabilité personnelle des dirigeants est rappelée sans dramatisation.
 - Ne pas recopier les développements du lot 14 sur l'hygiène alimentaire (P086, P087) ni ceux du lot 06 sur la multirisque ; formulations distinctes obligatoires pour les températures et le plan de maîtrise sanitaire.
 - H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
+
+---
+
+## R. Lot 16 — Plan éditorial : services-conseil et e-commerce (P096–P100)
+
+**Périmètre : 5 pages** (3 704 mots, cible 1 200–1 800 par page). FAQ : 6 → 7 sur les cinq pages. Trois pages sont très courtes (consultant 603, freelance informatique 572, agence de communication 560) : c'est le lot où le travail de rédaction est le plus dense. Le fil du lot : des activités **immatérielles**, où la responsabilité se prouve par écrit — lettre de mission, contrat de sous-traitance, mentions du site.
+
+| Page | Path | Mots | Sections ajoutées | Sources |
+|---|---|---|---|---|
+| **P096** | `/metiers/services-conseil/` | 993 | *« Trois manières d'engager sa responsabilité quand on vend du conseil »* + *« Accéder à un système n'est pas traiter des données »* | R68, R67 |
+| **P097** | `.../services-conseil/consultant/` | 603 | *« La lettre de mission, ou la responsabilité mise par écrit »* + *« Ce que le client doit vous dire »* | R68 |
+| **P098** | `.../services-conseil/freelance-informatique/` | 572 | *« Données d'un client : le contrat qui doit précéder l'accès »* + *« Ce qu'un incident révèle du contrat »* | R67 |
+| **P099** | `.../services-conseil/agence-communication/` | 560 | *« Influence commerciale : le contrat écrit et la solidarité »* + *« Ce que la loi impose de mentionner, et à qui »* | R66, R68 |
+| **P100** | `/metiers/e-commerce/` | 976 | *« Ce qu'une boutique doit afficher avant la commande »* + *« Les quatorze jours, et leurs cinq exceptions utiles »* | R65 |
+
+### Détail des apports
+- **P096 (hub services-conseil)** : un tableau des trois façons d'engager sa responsabilité en vendant du conseil — information précontractuelle (1112-1), exécution de la mission (1231-1), traitement de données pour le compte du client (RGPD 28) — avec, pour chacune, la pièce qui la documente ; puis la distinction entre accéder à un système et traiter des données personnelles, qui change le contrat à signer et le risque assumé.
+- **P097 (consultant)** : la lettre de mission comme instrument de preuve — périmètre, livrables, délais, limites, dépendances, honoraires — et l'article 1112-1, qui oblige aussi le client à informer sur ce qui est déterminant ; puis ce que le client doit dire : contraintes internes, données disponibles, décisions déjà prises, interlocuteurs habilités.
+- **P098 (freelance informatique)** : l'article 28 du RGPD comme obligation de contrat avant l'accès — instructions documentées, confidentialité, sécurité, assistance, suppression ou restitution, audit, autorisation des sous-traitants ultérieurs — puis les mesures de l'article 32 et ce qu'un incident révèle du contrat : un défaut de chiffrement ou d'habilitation se lit dans la clause, pas dans la bonne volonté.
+- **P099 (agence de communication)** : la loi du 9 juin 2023 — contrat écrit sous peine de nullité, mentions obligatoires (dont la résidence fiscale et la soumission au droit français), responsabilité solidaire de l'annonceur, de son mandataire et de l'influenceur pour les dommages causés aux tiers, mention de l'intention commerciale, interdictions de l'article 4 ; puis ce que la loi n'impose pas : une assurance, sauf pour les influenceurs établis hors Union européenne, EEE et Suisse.
+- **P100 (e-commerce)** : ce qu'une boutique affiche avant la commande (L221-5) et ce qu'elle confirme après (L221-13), puis le mécanisme des quatorze jours de l'article L221-18, la prolongation de douze mois en cas d'information manquante (L221-20) et les exceptions de l'article L221-28 réellement utilisables par un marchand — services pleinement exécutés, produits personnalisés, biens descellés pour raisons d'hygiène, logiciels descellés, contenus numériques.
+
+### Garde-fous lot 16
+- **Aucun montant** : ni amende, ni seuil de rémunération de la loi influenceur, ni franchise.
+- **Rétractation** : quatorze jours réservés aux **consommateurs** ; la page e-commerce précise qu'une vente entre professionnels n'y ouvre pas droit, et n'invente aucune autre durée.
+- **Influence commerciale** : la **seule** obligation d'assurance du texte est celle de l'article 9, réservée aux influenceurs établis **hors UE, EEE et Suisse** ; la solidarité de l'article 8 n'est jamais présentée comme une couverture.
+- **RGPD** : le délai de **72 heures** de notification incombe au **responsable de traitement** (article 33) ; le prestataire n'en est pas le débiteur. Aucun audit ni certification n'est promis.
+- **Conseil** : aucune obligation de résultat généralisée ; la responsabilité se lit dans le périmètre écrit de la mission.
+- Ne pas recopier les développements du lot 10 sur 1103, 1231-1 et 1147 devenu 1231-1, ni la clause de marque ; formulations distinctes obligatoires.
+- H1, title et meta inchangés ; FAQ 6 → 7 avec JSON-LD synchronisé ; liens internes et bigrammes de douze mots contrôlés comme aux lots précédents.
