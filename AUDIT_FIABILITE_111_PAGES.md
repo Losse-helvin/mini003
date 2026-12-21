@@ -3377,3 +3377,18 @@ Lots suivants, par ordre de rentabilité décroissante :
 | A81 | P091 `/metiers/hotellerie-restauration/` | « Un signalement suffit à déclencher un contrôle et, parfois, une fermeture » → « peut déclencher un contrôle », la fermeture relevant d'une **décision préfectorale motivée**. |
 
 **État après quatre lots** : **34 anomalies corrigées sur 89**. Restent 55 anomalies — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), 21 MOYENNE, 30 FAIBLE. Les 30 anomalies FAIBLE restantes sont, pour l'essentiel, des sources non recoupables en l'état (fiches Service-Public, références BOFiP) et des règles dont la vérification exige un texte que l'audit n'a pas encore lu intégralement : elles ne seront pas modifiées sans cette vérification, conformément à la règle posée au § 1.
+
+## 18. LOT 5 DES CORRECTIONS — ANOMALIES MOYENNE DES LOTS 01 À 03 (8 ANOMALIES)
+
+| # | Page(s) | Correction appliquée |
+|---|---|---|
+| A05 | P001 `/` | Ratio sinistres sur primes de 47 % : la mention « **hors catastrophes naturelles** » est rétablie, le ratio publié par la profession excluant ce risque. |
+| A06 | P004 `/contact/devis/` | Coquille « aucun **engageant** » → « aucun **assureur** » ; l'affirmation absolue est ramenée au droit positif : la fiche prix et garanties et la notice sont dues avant la conclusion, sous réserve des **dérogations limitatives de l'article L112-2**. |
+| A07 | P009 `/entreprises/micro-entrepreneurs/` | « La RC Pro devient obligatoire dès que l'activité est réglementée » : corrigé en « lorsque le texte propre au métier l'impose », avec les deux contre-exemples — des activités réglementées sans obligation d'assurance, et la décennale qui s'impose à des constructeurs non réglementés. |
+| A08 | P009 `/entreprises/micro-entrepreneurs/` | Le BCT n'est plus présenté comme une procédure unique : les régimes sont distingués (L212-1 automobile, L215-1 copropriété, L243-4 construction, L252-1 RC médicale, L125-6 catastrophes naturelles), avec la conséquence pratique — nombre de refus, pièces et délais différents selon le régime. |
+| A22 | P013 `/assurances/sante-prevoyance/sante-independants/` | Barème « maladie 1 » : le taux de 8,5 % n'est plus présenté comme terminal — il redescend à **6,50 % au-delà de 3 PASS (144 180 €)**. |
+| A23 | P017 `/assurances/sante-prevoyance/mutuelle-collective/` | Versement santé : 22,27 € est un montant **mensuel** (et proratisé à la durée du contrat), non un montant annuel. |
+| A24 | P013 `/assurances/sante-prevoyance/sante-independants/` | ACRE : « exonérer de maladie pendant douze mois » → **réduction d'un quart** des cotisations sur douze mois — elle allège, elle n'exonère pas. |
+| A25 | P011 `/entreprises/eti-grandes-entreprises/` | RC professionnelle : « pour toute activité réglementée » → « dans les métiers où un texte l'impose », y compris pour les filiales. |
+
+**État après cinq lots** : **42 anomalies corrigées sur 89**. Restent 47 anomalies — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), **13 MOYENNE** (A34, A35, A36, A37, A38, A47, A48, A55, A61, A68, A69, A73, et A21), 30 FAIBLE.
