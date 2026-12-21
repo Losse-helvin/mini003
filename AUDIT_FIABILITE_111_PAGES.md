@@ -3392,3 +3392,14 @@ Lots suivants, par ordre de rentabilité décroissante :
 | A25 | P011 `/entreprises/eti-grandes-entreprises/` | RC professionnelle : « pour toute activité réglementée » → « dans les métiers où un texte l'impose », y compris pour les filiales. |
 
 **État après cinq lots** : **42 anomalies corrigées sur 89**. Restent 47 anomalies — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), **13 MOYENNE** (A34, A35, A36, A37, A38, A47, A48, A55, A61, A68, A69, A73, et A21), 30 FAIBLE.
+
+## 19. LOT 6 DES CORRECTIONS — MOYENNE (A34, A35, A48, A73)
+
+| # | Page(s) | Correction appliquée |
+|---|---|---|
+| A34 | P021 `/assurances/epargne-retraite/` | Le Perco n'est plus présenté comme un dispositif ouvert : le titre de section porte la règle réelle — **aucun nouveau Perco depuis le 1er octobre 2020** (les Perco existants continuent de vivre). |
+| A35 | P021 `/assurances/epargne-retraite/` | Abattement successoral de 152 500 € : la distinction est rétablie — il suppose un **PER assurantiel** ; sur un **PER bancaire** (compte-titres), il ne s'applique pas et le droit commun des successions reprend. |
+| A48 | P038 `/locaux-professionnels/pno-professionnel/` | « Obligation de quote-part » du copropriétaire remplacée par la règle exacte : l'obligation d'assurance de l'immeuble pèse sur le **syndicat** (article 9-1 de la loi du 10 juillet 1965), le copropriétaire n'en supportant que sa quote-part de prime. |
+| A73 | P074 `/assistance/suivi-demande/` | « Aucune obligation légale de répondre dans un délai déterminé » : réserve ajoutée pour les **demandes d'exercice des droits RGPD**, qui appellent une réponse sous un mois. |
+
+**État après six lots** : **46 anomalies corrigées sur 89**. Restent 43 — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), 9 MOYENNE (A21, A36, A37, A38, A47, A55, A61, A68, A69), 30 FAIBLE.
