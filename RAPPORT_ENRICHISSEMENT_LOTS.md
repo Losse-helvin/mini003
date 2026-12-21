@@ -735,7 +735,7 @@ Instruction utilisateur du 17/12/2026 : « Le rédaction reçois de moins en moi
 
 ---
 
-## Lot 16 — Services-conseil et e-commerce (P096–P100) : présenté le 18/12/2026
+## Lot 16 — Services-conseil et e-commerce (P096–P100) : VALIDÉ LE 18/12/2026 (PR #36)
 
 **Périmètre** : 5 pages (hub services-conseil, consultant, freelance informatique, agence de communication, e-commerce), plan §R, sources R65–R68.
 
