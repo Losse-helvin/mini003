@@ -1886,3 +1886,230 @@ Les trois mentions ont été corrigées dans le corps du rapport à l'occasion d
 | 5 | P052 | Vérifier le préavis de six mois des collectivités | Un chiffre précis et faux est plus dommageable qu'une absence |
 
 **Suite** : lot 07 — P061 à P070. À ce stade, 60 pages sur 111 ont été auditées (54 %), avec 426 affirmations contrôlées et une note moyenne provisoire de 88,4/100. Aucune modification n'a été apportée au site.
+
+---
+
+## 8. LOT 07 — P061 à P070 (FAQ, glossaire, pages institutionnelles)
+
+Pages du lot : P061 `/conseils/faq/`, P062 `/conseils/glossaire/`, P063 `/informations/`, P064 `…/qui-sommes-nous/`, P065 `…/fonctionnement/`, P066 `…/partenaires-transparence/`, P067 `…/reclamations/`, P068 `…/mentions-legales/`, P069 `…/confidentialite/`, P070 `…/cookies/`.
+
+**Point de méthode propre à ce lot** : les deux premières pages sont des pages de contenu juridique, et elles sont excellentes. Les huit suivantes sont des pages institutionnelles — et elles présentent un défaut systématique qui n'apparaissait pas encore dans l'audit : **elles sont rédigées comme des gabarits à compléter, publiés en l'état**. Sept d'entre elles portent explicitement une mention du type « à valider avant publication » ou « ne pas présenter ce contenu comme définitif ». Le contrôle a donc porté sur deux objets distincts : l'exactitude du droit exposé (bonne à très bonne) et la présence effective des informations que la loi impose de publier (absentes).
+
+### 8.1 P061 — FAQ — `/conseils/faq/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Une exception a été ajoutée par la loi n° 2021-1837 du 28 décembre 2021 : les actions relatives aux dommages résultant de mouvements de terrain consécutifs à la sécheresse-réhydratation des sols, reconnus catastrophe naturelle, se prescrivent par cinq ans » | **VÉRIFIÉ** | Aucun sur le principe et sur la loi : l'article 4 de la loi du 28 décembre 2021 a inséré cette exception au deuxième alinéa de l'article L114-1, en vigueur depuis le 30 décembre 2021. | Code des assurances, art. L114-1, al. 2 ; loi n° 2021-1837 du 28 décembre 2021, art. 4 | Aucune | section prescription |
+| Absence de la restriction d'application : la loi de 2021 ne s'applique **pas aux contrats en cours** à sa publication (article 10 de la loi) | **À NUANCER** (FAIBLE) | Un contrat souscrit avant le 29 décembre 2021 reste soumis au délai de deux ans, même pour un sinistre de sécheresse. La page donne l'exception comme générale, ce qui peut faire croire à un délai de cinq ans sur une police ancienne. | Loi n° 2021-1837, art. 10 ; Code des assurances, art. L114-1 | Ajouter : « cette exception ne s'applique qu'aux contrats souscrits ou renouvelés à compter de la publication de la loi, en décembre 2021 ». | idem |
+| L114-2 : interruption par les causes ordinaires, par la désignation d'experts après sinistre, et par lettre recommandée avec accusé de réception — de l'assureur pour la prime, de l'assuré pour l'indemnité | **VÉRIFIÉ** | Aucun : les trois causes et la répartition par partie sont exactes. | Code des assurances, art. L114-2 | Aucune | idem |
+| L114-3 : interdiction pour les parties, même d'un commun accord, de modifier la durée de la prescription ou d'ajouter des causes de suspension et d'interruption | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L114-3 | Aucune | idem |
+| « Ce délai de deux ans n'est pas celui de la responsabilité de droit commun, qui est de cinq ans à compter de la connaissance des faits (article 2224 du Code civil) » | **VÉRIFIÉ** | Aucun : la distinction entre prescription contractuelle d'assurance et prescription délictuelle est exactement posée. | Code civil, art. 2224 | Aucune | idem |
+| « La loi n° 2026-403 du 26 mai 2026 a par exemple modifié les règles de résiliation et de saisine du bureau central de tarification » | **VÉRIFIÉ** | Aucun : les deux modifications sont réelles (articles L113-15-2-1 et L212-1 s.). | Loi n° 2026-403 du 26 mai 2026, art. 30 | Aucune | section méthode |
+
+**Synthèse P061** : 5 affirmations vérifiées, 1 à nuancer. **Note : 92/100.** Page de FAQ qui fait ce qu'elle annonce : chaque réponse renvoie à un texte, et la page explique elle-même comment vérifier une version d'article.
+
+**Corrections prioritaires** : préciser la restriction d'application de l'exception de cinq ans.
+
+### 8.2 P062 — Glossaire — `/conseils/glossaire/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L121-1 : possibilité de stipuler que l'assuré reste son propre assureur pour une somme ou une quotité déterminée, ou qu'il supporte une déduction fixée d'avance | **VÉRIFIÉ** | Aucun : les deux mécanismes (quote-part et franchise) sont bien distingués. | Code des assurances, art. L121-1 | Aucune | entrées quote-part / franchise |
+| « L'article L113-8 [sanctionne] l'omission ou la déclaration inexacte qui change l'objet du risque ou en diminue l'opinion de l'assureur par la nullité du contrat, les primes payées restant acquises ; l'article L113-9 organise, pour l'omission ou l'inexactitude non intentionnelle, une réduction proportionnelle de l'indemnité » | **VÉRIFIÉ** | Aucun : l'articulation L113-8 / L113-9 est exacte. | Code des assurances, art. L113-8 et L113-9 | Aucune | entrée fausse déclaration |
+| « La déchéance proprement dite est en général contractuelle : elle sanctionne l'inexécution d'une obligation — déclarer un sinistre dans le délai prévu par l'article L113-2, 4° » | **VÉRIFIÉ** | Aucun, et la numérotation est juste : le 4° est bien l'avis de sinistre. | Code des assurances, art. L113-2, 4° | Aucune | entrée déchéance |
+| L121-12 : l'assureur entre, à concurrence de l'indemnité versée, dans les droits et actions de l'assuré contre les tiers responsables | **VÉRIFIÉ** | Aucun : définition exacte de la subrogation légale. | Code des assurances, art. L121-12 | Aucune | entrée subrogation |
+| Prescription : deux ans à compter de l'événement, exception de cinq ans pour la sécheresse-réhydratation ; L114-2 pour l'interruption ; L114-3 pour l'interdiction de modification | **VÉRIFIÉ** | Aucun sur les mécanismes (même réserve qu'en P061 sur les contrats antérieurs à 2021). | Code des assurances, art. L114-1 à L114-3 | Aucune | entrée prescription |
+| « C'est une clause, pas une règle légale générale, et son point de départ — date de souscription, date d'effet, date d'installation — se lit dans les conditions » (garantie dans le temps) | **VÉRIFIÉ** | Aucun : la page refuse de présenter une clause type comme une règle légale. | Conditions du contrat | Aucune | entrée rétroactivité |
+
+**Synthèse P062** : 6 affirmations vérifiées, aucune erreur. **Note : 94/100.** Un glossaire qui cite les articles et qui distingue clause et règle légale est rare ; celui-ci le fait sur six entrées sensibles.
+
+**Corrections prioritaires** : aucune.
+
+### 8.3 P063 — Informations (page pivot) — `/informations/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Comparateur Pro est un service de mise en relation pour certaines demandes d'assurance professionnelle. Il n'est pas un assureur et ne fixe pas les conditions des contrats » | **VÉRIFIÉ** | Aucun : la qualité du service est correctement décrite, sans empiéter sur le rôle de l'assureur. | — (description du service) | Aucune | introduction |
+| Tableau des six obligations : LCEN art. 1-1 (éditeur, hébergeur), RGPD art. 13 et 14 (données), loi Informatique et Libertés art. 82 (traceurs), loi n° 2005-102 art. 47 (accessibilité), Code des assurances L112-2 (information précontractuelle), L112-2 et charte de la médiation (réclamations) | **VÉRIFIÉ** | Aucun sur l'identification des six textes : chacun existe et porte bien l'obligation décrite. | LCEN, art. 1-1 ; RGPD, art. 13 et 14 ; loi n° 78-17, art. 82 ; loi n° 2005-102, art. 47 ; Code des assurances, art. L112-2 | Aucune | tableau |
+| « Les informations juridiques, de confidentialité et de transparence nécessitent une validation par le responsable compétent avant publication » | **À NUANCER** (MOYENNE) | La page est publiée et avertit le visiteur que son contenu n'est pas validé. C'est une note de travail destinée à l'éditeur, affichée au public — et elle annonce elle-même que les informations promises ne sont pas encore fiables. | — (qualité éditoriale et conformité) | Supprimer la mention une fois les pages renseignées, ou retirer les pages du sommaire tant qu'elles ne le sont pas. | encadré |
+| « Une page d'informations à jour n'est pas une page écrite une fois, mais quatre documents dont chacun a sa propre date de révision » | **VÉRIFIÉ** | Aucun : la méthode proposée (quatre documents, quatre cycles de révision) est saine. | — (méthode) | Aucune | section révision |
+
+**Synthèse P063** : 3 affirmations vérifiées, 1 à nuancer. **Note : 74/100.** La page est juste dans son droit et fausse dans son objet : elle cartographie six obligations d'information dont aucune n'est remplie sur le site. Elle le dit elle-même, ce qui est honnête et problématique à la fois.
+
+**Corrections prioritaires** : retirer l'avertissement interne, puis renseigner les pages.
+
+### 8.4 P064 — Qui sommes-nous — `/informations/qui-sommes-nous/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Le service ne fixe pas les garanties, les tarifs ni les conditions d'acceptation. Les assureurs étudient les demandes, présentent leurs offres éventuelles et gèrent les contrats » | **VÉRIFIÉ** | Aucun. | — (description du service) | Aucune | section rôle |
+| « Les articles L521-1 et L521-4 du Code des assurances imposent trois choses : agir de manière honnête, impartiale et professionnelle, au mieux des intérêts du souscripteur ; préciser par écrit, avant la conclusion, les exigences et besoins du client ; conseiller un contrat cohérent et indiquer les raisons de ce conseil » | **VÉRIFIÉ** | Aucun : les trois obligations correspondent aux articles visés. | Code des assurances, art. L521-1 et L521-4 | Aucune | section rôle exact |
+| « Ne promet ni devis instantané, ni comparaison exhaustive, ni acceptation d'un dossier » | **VÉRIFIÉ** | Aucun : les trois limites sont celles qu'un comparateur omet habituellement de mentionner. | — (description du service) | Aucune | liste des limites |
+| « L'identité juridique, les coordonnées de l'éditeur et les informations de publication **doivent être confirmées par le responsable du site avant mise en ligne** » | **NON VÉRIFIABLE** | Aucune identité d'éditeur n'est donnée sur la page « Qui sommes-nous ». Un visiteur ne peut donc pas savoir qui édite le site : l'information n'est pas vérifiable parce qu'elle est absente, pas parce qu'elle est fausse. | LCEN, art. 1-1 | Renseigner la dénomination, la forme, le siège, l'immatriculation et le directeur de publication. | encadré |
+
+**Synthèse P064** : 3 affirmations vérifiées, 1 non vérifiable. **Note : 72/100.** Le contenu doctrinal est bon — c'est même l'une des meilleures explications du rôle d'un distributeur trouvées dans l'audit —, mais la page qui doit dire « qui sommes-nous » ne dit pas qui elle est.
+
+**Corrections prioritaires** : renseigner l'identité de l'éditeur.
+
+### 8.5 P065 — Fonctionnement — `/informations/fonctionnement/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « C'est à ce stade que le distributeur doit préciser par écrit vos exigences et vos besoins, puis les raisons de son conseil (article L521-4) » | **VÉRIFIÉ** | Aucun : l'obligation de formalisation écrite du conseil est exactement celle du texte. | Code des assurances, art. L521-4 | Aucune | étape conseil |
+| « Elle doit être accompagnée d'une fiche sur le prix et les garanties et du projet de contrat ou de sa notice, décrivant exclusions et obligations (article L112-2) » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L112-2 | Aucune | étape souscription |
+| « Pour certains risques soumis à une obligation d'assurance, le refus doit mentionner la possibilité de saisir un bureau central de tarification, dans les quinze jours, sous peine d'irrecevabilité » | **VÉRIFIÉ** | Aucun : mention obligatoire depuis le 28 mai 2026 et délai de saisine de l'article R250-2, correctement associés. | Code des assurances, art. L212-1 s. et R250-2 ; loi n° 2026-403, art. 30 | Aucune | étape décision |
+| « Jusqu'à la signature de la police ou la délivrance d'une note de couverture, la proposition n'engage ni l'assuré ni l'assureur, **conformément à l'article L112-2** » | **À NUANCER** (FAIBLE) | La règle énoncée est exacte, y compris l'effet de la note de couverture. Mais l'article L112-2 ne la fonde pas : il organise l'information précontractuelle, pas la formation du contrat. Le renvoi est donc de trop. | Code des assurances, art. L112-2 ; Code civil, art. 1113 s. | Supprimer « conformément à l'article L112-2 » ou renvoyer au droit commun de la formation du contrat. | idem |
+
+**Synthèse P065** : 3 affirmations vérifiées, 1 à nuancer. **Note : 88/100.** Bonne description du parcours, avec un seul renvoi mal placé.
+
+**Corrections prioritaires** : retirer l'attribution à l'article L112-2.
+
+### 8.6 P066 — Partenaires et transparence — `/informations/partenaires-transparence/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| L521-1 : les distributeurs agissent « de manière honnête, impartiale et professionnelle », au mieux des intérêts du souscripteur ou de l'adhérent | **VÉRIFIÉ** | Aucun : citation exacte de la règle de conduite. | Code des assurances, art. L521-1 | Aucune | section cadre |
+| « Avant la conclusion du contrat, l'intermédiaire doit également communiquer son identité, son adresse, son immatriculation, les procédures de réclamation et le recours à un processus de médiation, ainsi que, le cas échéant, l'existence de liens financiers avec une ou plusieurs entreprises d'assurance » | **VÉRIFIÉ** | Aucun : c'est la liste des informations dues par un intermédiaire, y compris l'immatriculation (ORIAS) et les liens financiers. | Code des assurances, art. L521-2 s. | Aucune | idem |
+| « Aucune liste de partenaires ni modalité de rémunération n'est ajoutée sans confirmation de l'entreprise » | **NON VÉRIFIABLE** | La page intitulée « partenaires et transparence » ne contient **aucun** partenaire, **aucune** modalité de rémunération et **aucune** immatriculation — alors qu'elle décrit elle-même ces obligations. Le service indique par ailleurs pouvoir transmettre des demandes à des assureurs partenaires. Un visiteur ne peut donc pas vérifier qui est rémunéré, par qui, ni sur quelle base. | Code des assurances, art. L521-2 s. ; LCEN, art. 1-1 | Publier la liste des partenaires, le mode de rémunération et, si le service exerce une activité de distribution, l'immatriculation correspondante — ou retirer la page. | ensemble de la page |
+
+**Synthèse P066** : 2 affirmations vérifiées, 1 non vérifiable. **Note : 70/100.** C'est la page la plus problématique du lot après les mentions légales : elle porte le titre de la transparence et ne contient aucune information propre au service.
+
+**Corrections prioritaires** : publier partenaires, rémunération et statut, ou retirer la page du sommaire.
+
+### 8.7 P067 — Réclamations et médiation — `/informations/reclamations/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Réclamation écrite préalable ; une réponse insatisfaisante ou un silence de deux mois ouvre la médiation | **VÉRIFIÉ** | Aucun : c'est le mécanisme de la médiation de la consommation. | Code de la consommation, art. L612-1 | Aucune | tableau des voies |
+| Médiation : saisine dans l'année suivant la réclamation, procédure gratuite et écrite, avis qui ne lie pas les parties | **VÉRIFIÉ** | Aucun : les trois caractéristiques sont exactes. | Code de la consommation, art. L612-1 et L612-3 | Aucune | idem |
+| Bureau central de tarification : réservé aux risques soumis à une obligation d'assurance ; saisine dans les quinze jours du refus, silence de quinze jours valant refus (quarante-cinq jours en construction et en RC médicale) ; décision dans les trois mois | **VÉRIFIÉ** | Aucun : conforme aux articles R250-2 et L212-1, y compris le délai de trois mois issu de la loi du 26 mai 2026. | Code des assurances, art. R250-2, L212-1 et L243-4 | Aucune | idem |
+| Réclamation CNIL : article 77 du RGPD, après une démarche préalable auprès du responsable de traitement et dans l'attente d'une réponse d'un mois | **VÉRIFIÉ** | Aucun : article 77 pour la saisine, article 12 pour le délai d'un mois. | RGPD, art. 12 et 77 | Aucune | idem |
+| « La prescription des actions dérivant du contrat d'assurance est de deux ans à compter de l'événement, et rien ne suspend ce délai pendant une négociation informelle » | **VÉRIFIÉ** | Aucun : avertissement exact et utile. | Code des assurances, art. L114-1 | Aucune | section écueils |
+| « Les voies de recours et coordonnées de médiation **ne sont pas renseignées ici** sans validation des documents contractuels et de l'entité concernée » | **À NUANCER** (MOYENNE) | Page de réclamations sans adresse de réclamation, sans nom de médiateur et sans délai propre au service. Le tableau juridique est excellent, mais il manque l'essentiel : où écrire. | Code de la consommation, art. L616-1 ; Code des assurances, art. L112-2 | Indiquer l'adresse de réclamation du service, le médiateur compétent et son site. | encadré |
+
+**Synthèse P067** : 5 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** Le tableau des quatre voies de recours est le meilleur traitement de ce sujet rencontré dans l'audit. Il lui manque simplement les coordonnées qu'il décrit.
+
+**Corrections prioritaires** : renseigner les coordonnées de réclamation et de médiation.
+
+### 8.8 P068 — Mentions légales — `/informations/mentions-legales/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Depuis la loi du 21 mai 2024, cette liste figure à l'article 1-1 de la LCEN » | **VÉRIFIÉ** | Aucun : l'article 1-1 a été créé par l'article 48 de la loi n° 2024-449 du 21 mai 2024, en vigueur depuis le 23 mai 2024. | LCEN, art. 1-1 ; loi n° 2024-449, art. 48 | Aucune | section liste |
+| Liste des mentions : éditeur personne physique (nom, prénoms, domicile, téléphone, numéro d'inscription), éditeur personne morale (dénomination, forme, siège, téléphone, immatriculation, capital), directeur de publication, hébergeur (nom, adresse, téléphone) | **VÉRIFIÉ** | Aucun sur les blocs exigés. Une omission mineure : le 5° de l'article 1-1 (prestataires assurant le stockage de données, même à titre gratuit), ajouté par la loi SREN, n'est pas cité. | LCEN, art. 1-1, I, 1° à 5° | Ajouter le 5°. | idem |
+| « Un an d'emprisonnement et 75 000 € d'amende pour une personne physique, l'amende pouvant être portée au quintuple pour une personne morale » | **VÉRIFIÉ** | Aucun : article 1-2 pour la peine, article 131-38 du Code pénal pour le quintuple (375 000 €). | LCEN, art. 1-2 ; Code pénal, art. 131-38 | Aucune | idem |
+| Exception de l'éditeur non professionnel : publication des seules coordonnées de l'hébergeur, après lui avoir communiqué son identité ; « ce site n'entre pas dans cette catégorie » | **VÉRIFIÉ** | Aucun : le II de l'article 1-1 est correctement restitué, et la page a raison de dire qu'un site professionnel n'en bénéficie pas. | LCEN, art. 1-1, II | Aucune | idem |
+| « Les informations juridiques de cette page restent à compléter par le responsable du site. **Ne pas publier cette page comme définitive avant validation juridique** » | **INCORRECT** (CRITIQUE) | La page est publiée, et elle ne contient ni dénomination, ni siège, ni immatriculation, ni capital, ni directeur de publication, ni hébergeur. Elle décrit donc elle-même l'infraction qu'elle sanctionne deux paragraphes plus haut. C'est l'anomalie la plus grave relevée depuis le début de l'audit, non par son contenu juridique — qui est exact — mais par son effet : un site professionnel en ligne sans identification d'éditeur. | LCEN, art. 1-1 et 1-2 | Publier les cinq blocs exigés, puis supprimer l'avertissement. | encadré |
+
+**Synthèse P068** : 4 affirmations vérifiées, 1 incorrecte (CRITIQUE). **Note : 55/100.** Le paradoxe est complet : la page est juridiquement irréprochable et factuellement vide. Elle explique la sanction encourue puis indique, en clair, qu'elle ne respecte pas l'obligation.
+
+**Corrections prioritaires** : renseigner l'identité de l'éditeur, du directeur de publication et de l'hébergeur — avant toute autre correction du site.
+
+### 8.9 P069 — Politique de confidentialité — `/informations/confidentialite/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Tableau des sept droits : accès (15), rectification (16), effacement (17), limitation (18), portabilité (20), opposition (21), réclamation (77), avec renvoi au recours juridictionnel (78) | **VÉRIFIÉ** | Aucun : la numérotation et le contenu de chaque droit sont exacts. | RGPD, art. 15 à 21, 77 et 78 | Aucune | tableau |
+| Article 12 : réponse dans un mois, prolongation de deux mois en cas de complexité, information des motifs dans le premier mois, motivation du refus avec voies de recours | **VÉRIFIÉ** | Aucun. | RGPD, art. 12 | Aucune | section délais |
+| Contenu attendu des articles 13 et 14 : identité et coordonnées du responsable, finalités, bases légales, destinataires, durées, droits, réclamation CNIL, transferts hors Union | **VÉRIFIÉ** | Aucun sur la liste. | RGPD, art. 13 et 14 | Aucune | idem |
+| « Une politique complète est à finaliser avant validation juridique » ; aucun responsable de traitement, aucune finalité, aucune durée, aucun contact n'est indiqué | **NON VÉRIFIABLE** | La page explique en détail ce que les articles 13 et 14 exigent, et ne fournit aucun de ces éléments pour son propre compte. Un visiteur ne peut ni identifier le responsable de traitement, ni savoir quelles données sont collectées, ni exercer ses droits — alors que la page les énumère. | RGPD, art. 13 et 14 | Publier l'identité du responsable de traitement, les finalités, les bases légales, les destinataires (assureurs partenaires), les durées et un contact d'exercice des droits. | ensemble de la page |
+
+**Synthèse P069** : 3 affirmations vérifiées, 1 non vérifiable. **Note : 78/100.** Meilleure que les mentions légales parce que le contenu pédagogique est excellent, mais le même défaut de fond : la politique de confidentialité ne décrit aucun traitement réel.
+
+**Corrections prioritaires** : compléter avec les traitements effectifs et le contact.
+
+### 8.10 P070 — Cookies — `/informations/cookies/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article 82 de la loi Informatique et Libertés : exemption des traceurs strictement nécessaires au service demandé ; exemption de la mesure d'audience sous quatre conditions cumulatives (finalité limitée, données anonymes, aucun recoupement, aucune transmission à des tiers, pas de suivi global) | **VÉRIFIÉ** | Aucun : les conditions de l'exemption CNIL sont correctement énumérées. | Loi n° 78-17, art. 82 ; lignes directrices CNIL | Aucune | section régimes |
+| Caractéristiques du consentement : acte positif clair, spécifique à une finalité, retrait aussi simple, preuve conservée ; refus aussi simple que l'acceptation | **VÉRIFIÉ** | Aucun. | Loi n° 78-17, art. 82 ; RGPD, art. 4, 7 et 8 ; CNIL | Aucune | idem |
+| « À titre de bonnes pratiques plus que d'obligations chiffrées » : conservation du choix six mois, durée de vie des traceurs de l'ordre de treize mois pour la mesure d'audience exemptée | **VÉRIFIÉ** | Aucun, et la nuance est importante : la page ne présente pas ces durées comme des obligations légales. | CNIL, recommandation sur les cookies | Aucune | section durées |
+| « Cette page reste un cadre de vérification, pas une déclaration sur les traceurs actuels du site » ; aucune liste de cookies, aucun fournisseur, aucune durée réelle | **NON VÉRIFIABLE** | La page ne dit pas quels traceurs le site dépose, ni comment refuser. Un visiteur ne peut pas exercer le choix que la page explique. | Loi n° 78-17, art. 82 | Publier l'inventaire réel et un mécanisme de refus aussi accessible que l'acceptation. | ensemble de la page |
+
+**Synthèse P070** : 3 affirmations vérifiées, 1 non vérifiable. **Note : 78/100.** Même diagnostic que P069 : la doctrine est juste, la déclaration manque.
+
+**Corrections prioritaires** : publier l'inventaire des traceurs et le dispositif de refus.
+
+### 8.11 Tableau récapitulatif des anomalies du lot 07
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A64 | P068, P063, P064 | Aucune identification de l'éditeur, du directeur de publication ni de l'hébergeur, alors que la page est publiée et que l'article 1-1 de la LCEN l'exige | INCORRECT | **CRITIQUE** |
+| A65 | P069 | Politique de confidentialité sans responsable de traitement, finalité, durée, destinataire ni contact d'exercice des droits (articles 13 et 14 du RGPD) | NON VÉRIFIABLE | **ÉLEVÉE** |
+| A66 | P070 | Page cookies sans inventaire des traceurs ni dispositif de refus décrit | NON VÉRIFIABLE | **ÉLEVÉE** |
+| A67 | P066 | Page « partenaires et transparence » sans partenaire, sans mode de rémunération et sans immatriculation, alors que le service peut transmettre des demandes | NON VÉRIFIABLE | **ÉLEVÉE** |
+| A68 | P063, P064, P066, P067, P069, P070 | Avertissements internes du type « à valider avant publication » / « ne pas présenter comme définitif » affichés au public | À NUANCER | MOYENNE |
+| A69 | P067 | Coordonnées de réclamation et de médiation non renseignées sur la page qui les décrit | À NUANCER | MOYENNE |
+| A70 | P061 | Exception de prescription de cinq ans (sécheresse) présentée sans la restriction aux contrats postérieurs à décembre 2021 | À NUANCER | FAIBLE |
+| A71 | P065 | Renvoi à l'article L112-2 pour la formation du contrat, qui ne le fonde pas | À NUANCER | FAIBLE |
+
+**Observation complémentaire, à faire trancher par l'éditeur** : aucune des dix pages ne mentionne l'immatriculation du service au registre des intermédiaires (ORIAS) ni le statut au titre duquel il transmettrait des demandes à des assureurs. Si le service exerce une activité de distribution — ce que suggère la formule « peut faciliter la transmission d'une demande aux partenaires » —, cette information est due avant la conclusion (article L521-2 du Code des assurances), en plus de la liste des partenaires et du mode de rémunération. L'audit ne tranche pas la qualification : il signale que la question n'est documentée nulle part sur le site.
+
+### 8.12 Formulations corrigées prêtes à intégrer
+
+1. **P061** — « Cette exception ne vaut que pour les contrats souscrits ou renouvelés à compter de la publication de la loi, en décembre 2021 ; un contrat antérieur reste soumis au délai de deux ans. »
+2. **P063, P064, P066, P067, P069, P070** — Supprimer les avertissements « à valider avant publication » et publier les informations correspondantes.
+3. **P068** — Renseigner : dénomination, forme juridique, siège, capital, immatriculation, directeur de publication, nom et coordonnées de l'hébergeur, puis retirer l'encadré « Ne pas publier cette page comme définitive ».
+4. **P069** — Ajouter l'identité et le contact du responsable de traitement, les finalités, les bases légales, les destinataires (assureurs partenaires), les durées de conservation et les modalités d'exercice des droits.
+5. **P070** — Publier la liste des traceurs (nom, éditeur, finalité, durée) et décrire le mécanisme de refus, en vérifiant qu'il est aussi simple que l'acceptation.
+6. **P066** — Publier la liste des assureurs partenaires, le mode de rémunération du service et, le cas échéant, l'immatriculation ORIAS.
+7. **P067** — Indiquer l'adresse de réclamation du service, le médiateur compétent et son site.
+8. **P065** — Supprimer « conformément à l'article L112-2 » dans la phrase sur la portée de la proposition.
+
+### 8.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Code des assurances, art. L114-1 | Prescription biennale, exception de cinq ans pour la sécheresse-réhydratation, restriction aux contrats postérieurs à la loi de 2021 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044607740 | en vigueur depuis le 30/12/2021 |
+| Loi n° 2021-1837 du 28 décembre 2021, art. 4 et 10 | Création de l'exception de cinq ans et exclusion des contrats en cours | JORF du 29 décembre 2021 | 29/12/2021 |
+| Code des assurances, art. L114-2 et L114-3 | Causes d'interruption (causes ordinaires, désignation d'experts, lettre recommandée) et interdiction de modifier la prescription | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code civil, art. 2224 | Prescription quinquennale de droit commun à compter de la connaissance des faits | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code des assurances, art. L113-2, L113-8, L113-9, L121-1, L121-12 | Déclaration de sinistre (4°), nullité et réduction proportionnelle, principe indemnitaire, subrogation | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| LCEN (loi n° 2004-575), art. 1-1 et 1-2 | Mentions obligatoires de l'éditeur, du directeur de publication, de l'hébergeur et des prestataires de stockage ; sanctions | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049568616 | en vigueur depuis le 23/05/2024 |
+| Loi n° 2024-449 du 21 mai 2024, art. 48 | Création des articles 1-1 et 1-2 de la LCEN et transfert des anciennes mentions de l'article 6 III | JORF du 22 mai 2024 | 22/05/2024 |
+| Code pénal, art. 131-38 | Quintuple de l'amende pour les personnes morales (375 000 €) | https://www.legifrance.gouv.fr (Code pénal) | 17/12/2026 |
+| RGPD, art. 12, 13, 14, 15 à 21, 77 et 78 | Délai d'un mois et prolongation, contenu de l'information, droits des personnes, réclamation auprès de l'autorité de contrôle | https://eur-lex.europa.eu (règlement (UE) 2016/679) | 17/12/2026 |
+| Loi n° 78-17 du 6 janvier 1978, art. 82 ; lignes directrices et recommandation de la CNIL | Traceurs : exemptions (nécessaires au service, mesure d'audience sous conditions), caractéristiques du consentement, durées de conservation | https://www.cnil.fr ; https://www.legifrance.gouv.fr (loi n° 78-17) | 17/12/2026 |
+| Code de la consommation, art. L612-1, L612-3 et L616-1 | Réclamation préalable, médiation de la consommation, saisine dans l'année, gratuité, information du médiateur | https://www.legifrance.gouv.fr (Code de la consommation) | 17/12/2026 |
+| Code des assurances, art. R250-2, L212-1, L243-4, L521-1, L521-2, L521-4, L112-2 | Saisine du BCT et délais, règles de conduite et informations dues par un distributeur, information précontractuelle | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Loi n° 2026-403 du 26 mai 2026, art. 30 | Mention obligatoire du recours au BCT dans le refus, délai de trois mois de la décision | JORF n° 0122 du 27 mai 2026 | 27/05/2026 |
+| Loi n° 2005-102 du 11 février 2005, art. 47 | Déclaration d'accessibilité (obligation citée par P063) | https://www.legifrance.gouv.fr (loi n° 2005-102) | 17/12/2026 |
+
+### 8.14 Synthèse du lot 07
+
+**Périmètre contrôlé** : 10 pages, 46 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 37 | 80 % |
+| PARTIELLEMENT EXACT | 0 | — |
+| INCORRECT | 1 | 2 % |
+| OBSOLÈTE | 0 | — |
+| À NUANCER | 4 | 9 % |
+| NON VÉRIFIABLE | 4 | 9 % |
+
+**Note moyenne du lot : 79,1/100** (P062 94 · P061 92 · P067 90 · P065 88 · P069 78 · P070 78 · P063 74 · P064 72 · P066 70 · P068 55).
+
+**Ce que le lot révèle**
+
+1. **Deux pages excellentes, huit pages en chantier.** Le glossaire et la FAQ sont au niveau des meilleures pages du site. Les huit pages institutionnelles, en revanche, sont des gabarits : la doctrine y est juste, l'information propre au service y est absente.
+2. **Le site publie ses propres notes de travail.** Six pages contiennent une formule du type « à valider avant publication », « ne pas présenter ce contenu comme définitif » ou « ne pas publier cette page ». Ces phrases s'adressent à l'éditeur, pas au visiteur : elles indiquent que la mise en ligne a précédé la validation.
+3. **La page des mentions légales décrit exactement l'infraction qu'elle commet.** Elle cite l'article 1-1 de la LCEN, la liste des cinq blocs, la sanction d'un an et 75 000 €, l'exception des éditeurs non professionnels dont elle précise qu'elle ne s'applique pas ici — puis conclut qu'elle reste « à compléter ». C'est l'anomalie la plus grave de l'audit : elle n'est pas doctrinale, elle est statutaire.
+4. **La transparence sur les partenaires n'est pas seulement incomplète, elle est vide.** Une page intitulée « partenaires et transparence » sans partenaire ni rémunération, sur un service qui dit pouvoir transmettre des demandes, ne permet pas au visiteur de répondre à la seule question qui compte : qui est rémunéré, par qui, sur quelle base.
+5. **Le droit est mieux traité que le service.** Sur les 46 affirmations contrôlées, 37 sont exactes. Les quatre classées NON VÉRIFIABLE ne le sont pas parce qu'elles sont fausses, mais parce que l'information qu'elles décrivent n'est pas publiée. C'est une catégorie nouvelle dans cet audit, et elle est propre aux pages institutionnelles.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P068 | Publier l'identité de l'éditeur, du directeur de publication et de l'hébergeur | Met le site en conformité avec l'article 1-1 de la LCEN |
+| 2 | P069 | Publier responsable de traitement, finalités, bases légales, destinataires et durées | Rend la politique de confidentialité opposable et les droits exerçables |
+| 3 | P070 | Publier l'inventaire des traceurs et le dispositif de refus | Rend le consentement vérifiable |
+| 4 | P066 | Publier partenaires, rémunération et, le cas échéant, immatriculation | Répond à la question que la page promet de traiter |
+| 5 | P063, P064, P067 | Renseigner les coordonnées et retirer les avertissements internes | Supprime les signes d'inachèvement |
+| 6 | P061 | Préciser la restriction d'application de l'exception de cinq ans | Exactitude de la prescription |
+
+**À signaler explicitement à l'éditeur** : la qualification du service au regard de la distribution d'assurance n'est documentée nulle part. L'audit ne la tranche pas — il constate qu'aucune des dix pages ne mentionne d'immatriculation ORIAS, alors que le service indique pouvoir transmettre des demandes à des assureurs partenaires. Cette question dépasse l'audit de fiabilité et relève d'un avis juridique.
+
+**Suite** : lot 08 — P071 à P080. À ce stade, 70 pages sur 111 ont été auditées (63 %), avec 472 affirmations contrôlées et une note moyenne provisoire de 87,0/100. Aucune modification n'a été apportée au site.
