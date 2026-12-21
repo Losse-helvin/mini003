@@ -1351,3 +1351,289 @@ Pages du lot : P031 `/assurances/cyber/`, P032 `/assurances/multirisque-pro/`, P
 | 6 | P031, P040 | Corriger les coquilles | Crédibilité |
 
 **Suite** : lot 05 — P041 à P050 (assurance construction : décennale, dommages-ouvrage, tous risques chantier, protection juridique, véhicules professionnels). Ce lot touchera les garanties les plus techniques du site ; les garde-fous L241-1 / L242-1 et TRC facultative y seront systématiquement appliqués. Aucune modification n'a été apportée au site à l'issue de ce lot.
+
+---
+
+## 6. LOT 05 — P041 à P050 (construction, protection juridique, véhicules)
+
+Pages du lot : P041 `/assurances/construction/`, P042 `…/construction/decennale/`, P043 `…/construction/dommages-ouvrage/`, P044 `…/construction/tous-risques-chantier/`, P045 `/assurances/protection-juridique/`, P046 `/assurances/vehicules-pro/`, P047 `…/vehicules-pro/auto-utilitaire/`, P048 `…/vehicules-pro/flotte-automobile/`, P049 `…/vehicules-pro/marchandises-transportees/`, P050 `/assurances/activite-professionnelle/`.
+
+**Point de méthode propre à ce lot** : c'est le lot le plus exposé juridiquement. Trois séries d'articles ont été relues une par une : le titre IV du Code des assurances (construction), le chapitre VII du même code (protection juridique) et les articles du Code de commerce sur le contrat de transport. Deux garde-fous de l'audit y trouvent leur application directe : la décennale (L241-1) ne se confond pas avec la dommages-ouvrage (L242-1), et le tous risques chantier reste une assurance facultative.
+
+### 6.1 P041 — Assurance construction (page pivot) — `/assurances/construction/`
+
+- **Thématique** : trois garanties légales et leur calendrier, quatre articles structurants, sous-traitance.
+- **Public** : maîtres d'ouvrage, entreprises du bâtiment.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Réception = point de départ des garanties légales ; « un défaut apparent qui n'a pas été réservé est réputé accepté » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792 s. ; Service-Public, fiche F2958 (25/09/2026) | Aucune | « Trois garanties, trois durées » |
+| Parfait achèvement : un an, désordres du procès-verbal et ceux notifiés par écrit dans l'année, demande par lettre recommandée | **VÉRIFIÉ** | Aucun : conforme à l'article 1792-6 du Code civil. | Code civil, art. 1792-6 | Aucune | idem |
+| Bon fonctionnement : deux ans, éléments d'équipement dissociables, durée allongeable par le contrat | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792-3 | Aucune | idem |
+| Décennale : dix ans pour les dommages compromettant la solidité ou l'impropriété à la destination, y compris éléments indissociables ; exonération par la preuve d'une cause étrangère | **VÉRIFIÉ** | Aucun : présomption et cause étrangère correctement articulées. | Code civil, art. 1792 et 1792-2 | Aucune | idem |
+| Tableau des articles : L241-1 pour le constructeur (avec clause de maintien réputée acquise), L242-1 pour le maître d'ouvrage (avant ouverture du chantier, hors recherche de responsabilité) | **VÉRIFIÉ** | Aucun : c'est la distinction exacte entre obligation de couverture et préfinancement. | Code des assurances, art. L241-1 et L242-1 | Aucune | « Chaque obligation, son article » |
+| Ouvrages hors champ (L243-1-1) et justificatifs (L243-2 : attestations jointes aux devis et factures, modèle fixé par arrêté, mention dans les actes de transfert) | **VÉRIFIÉ** | Aucun sur les deux articles. La liste de L243-1-1 est résumée : elle comprend aussi les ouvrages maritimes, fluviaux et de traitement des déchets. | Code des assurances, art. L243-1-1 et L243-2 | Compléter l'énumération ou renvoyer au texte. | idem |
+| Défaut d'assurance : six mois d'emprisonnement et 75 000 € d'amende, ou l'une de ces peines ; « exception pour le particulier qui construit pour lui » | **VÉRIFIÉ** | Aucun sur les peines : article L243-3, en vigueur depuis le 9 juin 2005. L'exception ne porte toutefois que sur les **peines** — l'obligation d'assurance, elle, subsiste — et elle vise le logement occupé par le particulier, son conjoint, ses ascendants ou descendants. | Code des assurances, art. L243-3 ; ordonnance n° 2005-658 du 8 juin 2005 | Préciser : « exception aux peines, pas à l'obligation ». | idem |
+| « Les sous-traitants sont exclus du champ de la garantie décennale, faute de lien contractuel direct avec le maître d'ouvrage… l'entreprise titulaire du marché reste soumise à l'obligation d'assurance » | **À NUANCER** (MOYENNE) | La première moitié est exacte : le maître d'ouvrage n'a pas d'action contractuelle directe contre le sous-traitant, et la présomption de l'article 1792 ne joue qu'entre le maître d'ouvrage et ses cocontractants. La seconde est trop courte : le sous-traitant est lui-même tenu de s'assurer (L241-1 vise celui dont la responsabilité décennale peut être engagée, et les donneurs d'ordre exigent son attestation), et sa responsabilité peut être recherchée sur un fondement délictuel. Écrite ainsi, la phrase laisse croire qu'un sous-traitant peut travailler sans décennale. | Code des assurances, art. L241-1 ; Code civil, art. 1792 et 1792-1 ; jurisprudence sur l'action du maître d'ouvrage contre le sous-traitant | « Le maître d'ouvrage n'a pas d'action contractuelle directe contre le sous-traitant, dont la responsabilité ne peut être recherchée que sur un fondement délictuel. Le sous-traitant n'en est pas moins tenu de s'assurer au titre de la responsabilité décennale, et son attestation est exigée par le donneur d'ordre. » | FAQ |
+
+**Synthèse P041** : 7 affirmations vérifiées, 1 à nuancer. **Note : 92/100.** Page de référence solide, qui réussit l'exercice le plus difficile du site : faire tenir en une page trois garanties légales distinctes et cinq articles du Code des assurances sans les mélanger.
+
+**Corrections prioritaires** : (1) reformuler la phrase sur les sous-traitants ; (2) préciser que l'exception de L243-3 ne porte que sur les peines.
+
+### 6.2 P042 — Assurance décennale — `/assurances/construction/decennale/`
+
+- **Thématique** : déclaration d'activité, maintien de la garantie, attestation.
+- **Public** : entreprises du bâtiment.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L241-1 dispose que tout contrat souscrit à ce titre est réputé comporter, nonobstant toute stipulation contraire, une clause assurant le maintien de la garantie pour la durée de la responsabilité décennale » | **VÉRIFIÉ** | Aucun : c'est la clause de maintien réputée acquise, dans sa formulation légale. | Code des assurances, art. L241-1 | Aucune | « Le maintien de la garantie » |
+| « La garantie s'attache aux travaux dont l'ouverture de chantier tombe dans la période de validité du contrat ; c'est donc l'assureur de cette période qui répond, même si l'entreprise a changé d'assureur ou cessé son activité depuis » | **VÉRIFIÉ** | Aucun : conséquence exacte du maintien de garantie, et point décisif en cas de liquidation de l'entreprise. | Code des assurances, art. L241-1 | Aucune | idem |
+| « L'attestation doit couvrir la date d'ouverture du chantier, et pas seulement la date de signature du devis » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L243-2 | Aucune | idem |
+| L243-2 : attestations jointes aux devis et factures, modèle fixé par arrêté du ministre chargé de l'économie | **VÉRIFIÉ** | Aucun : article effectivement modifié par la loi n° 2015-990 du 6 août 2015, ce qui explique le renvoi à un arrêté. | Code des assurances, art. L243-2 ; loi n° 2015-990 du 6 août 2015, art. 95 | Aucune | « Devis, factures, acte de transfert » |
+| Acte transférant la propriété ou la jouissance dans les dix ans de la réception (hors baux à loyer) : mention obligatoire de l'existence ou de l'absence d'assurance, attestation annexée | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L243-2 | Aucune | idem |
+| Version citée : « article L241-1, modifié par la loi n° 2015-990 du 6 août 2015 » | **VÉRIFIÉ** | Aucun : cohérent avec la version en vigueur. | Légifrance, article L241-1 | Aucune | mentions de source |
+| Source : « Légifrance — Code des assurances, article L241-1 (version en vigueur au 18 décembre 2026) » + fiche officielle | **VÉRIFIÉ** | Aucun : renvoi daté et vérifiable. | Légifrance ; Service-Public F2958 | Aucune | mentions de source |
+
+**Synthèse P042** : 7 affirmations vérifiées, aucune erreur. **Note : 94/100.** Page techniquement juste sur un mécanisme (le maintien de garantie) que la plupart des courtiers expliquent mal. Elle a en outre la bonne idée de dire que l'historique des attestations vaut une pièce comptable.
+
+**Corrections prioritaires** : aucune.
+
+### 6.3 P043 — Dommages-ouvrage — `/assurances/construction/dommages-ouvrage/`
+
+- **Thématique** : délais de l'assureur, préfinancement, prise d'effet de la garantie.
+- **Public** : maîtres d'ouvrage.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| 60 jours pour notifier la position sur la mise en jeu des garanties | **VÉRIFIÉ** | Aucun : article L242-1, délai courant de la réception de la déclaration de sinistre. | Code des assurances, art. L242-1 | Aucune | « Les délais de l'assureur » |
+| 90 jours pour présenter une offre d'indemnité, éventuellement provisionnelle | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L242-1 | Aucune | idem |
+| 15 jours pour régler après acceptation de l'offre | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L242-1 | Aucune | idem |
+| « En cas de difficultés exceptionnelles… l'assureur peut proposer un délai supplémentaire motivé, subordonné à l'accord exprès de l'assuré, et qui ne peut excéder 135 jours » | **NON VÉRIFIABLE** (FAIBLE) | Le mécanisme du délai supplémentaire subordonné à l'accord de l'assuré est cohérent avec l'économie de l'article L242-1, mais le plafond de 135 jours n'a pas pu être relu dans le texte au cours de ce lot. Un chiffre de délai erroné, sur une page qui en donne quatre exacts, serait d'autant plus trompeur. | Code des assurances, art. L242-1 (à relire) | Reconfirmer le plafond sur Légifrance, ou renvoyer au texte sans chiffre. | idem |
+| « Après notification à l'assureur, l'assuré peut engager les dépenses nécessaires ; l'indemnité est majorée de plein droit d'un intérêt égal au double du taux de l'intérêt légal » | **VÉRIFIÉ** | Aucun : sanction du dépassement de délai ou de l'offre manifestement insuffisante. | Code des assurances, art. L242-1 | Aucune | idem |
+| Version citée : « article L242-1, modifié par la loi n° 2008-735 du 28 juillet 2008 » | **NON VÉRIFIABLE** (FAIBLE) | La date de version n'a pas été contrôlée. Elle n'apporte rien au lecteur et engage la crédibilité de la page si elle est fausse. | Légifrance, article L242-1 | Supprimer la mention ou la vérifier. | mentions de source |
+| DO = préfinancement « hors de toute recherche des responsabilités » ; la recherche des responsabilités intervient ensuite, notamment par recours contre les constructeurs | **VÉRIFIÉ** | Aucun : c'est la lecture exacte de la formule légale. | Code des assurances, art. L242-1 | Aucune | « Préfinancement n'est pas quitus » |
+| « La dommages-ouvrage prend effet après l'expiration du délai de parfait achèvement, avec deux exceptions de garantie anticipée : résiliation du contrat de louage après mise en demeure restée infructueuse avant réception, et inexécution de ses obligations par l'entrepreneur après réception » | **VÉRIFIÉ** | Aucun : la DO intervient en effet à l'expiration de l'année de parfait achèvement, et de façon anticipée pour les réserves non levées ou après mise en demeure infructueuse. | Code des assurances, art. L242-1 ; Service-Public, fiche F2958 | Aucune (préciser « réserves non levées ») | idem |
+| « Un défaut apparent non réservé au procès-verbal est réputé accepté ; la dommages-ouvrage ne rouvre pas ce qui n'a pas été signalé à la réception » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1792 s. ; fiche F2958 | Aucune | idem |
+
+**Synthèse P043** : 7 affirmations vérifiées, 2 non vérifiables. **Note : 92/100.** Page très bien construite : elle décrit la DO comme un préfinancement et non comme un quitus, ce qui est la bonne façon de la présenter à un maître d'ouvrage. Deux mentions de date et un plafond de délai restent à reconfirmer.
+
+**Corrections prioritaires** : (1) reconfirmer ou retirer les 135 jours ; (2) retirer la mention de version de 2008.
+
+### 6.4 P044 — Tous risques chantier — `/assurances/construction/tous-risques-chantier/`
+
+- **Thématique** : assurance de chantier facultative, période couverte, prolongation, exclusions.
+- **Public** : maîtres d'ouvrage et entreprises.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Aucun texte n'impose ce contrat : il relève d'un choix de gestion du risque » ; « le tous risques chantier est-il obligatoire ? Non » | **VÉRIFIÉ** | Aucun : c'est le garde-fou exact. La TRC reste facultative, même si le marché de travaux ou le financeur peut l'exiger contractuellement — ce que la page dit aussi. | Code des assurances (titre IV, par omission) ; Cerema, fiche n° 06 | Aucune | section obligatoire |
+| « L'assurance intervient uniquement en cours de chantier, du premier jour jusqu'à la réception ; passé ce jalon, les garanties légales prennent le relais » | **VÉRIFIÉ** | Aucun sur le principe, la formulation restant générale (certaines polices incluent une extension de garantie après réception, ce que la page mentionne ailleurs). | Cerema, fiche n° 06 (janvier 2017, mise à jour octobre 2022) | Aucune | section période |
+| « Dès qu'un sinistre survient, l'indemnisation s'applique sans recherche préalable de responsabilité de la part des assureurs » | **À NUANCER** (FAIBLE) | Le principe est vrai pour toute assurance de dommages aux biens, donc pour la TRC. Mais la formule « hors de toute recherche des responsabilités » est le texte même de l'article L242-1, qui décrit la **dommages-ouvrage**. La citer sur la page TRC, sans le dire, entretient la confusion que la page s'efforce par ailleurs de dissiper. | Code des assurances, art. L242-1 (formule légale) ; Cerema, fiche n° 06 | « L'indemnisation ne dépend pas de la recherche préalable d'une responsabilité — c'est le propre des assurances de dommages, et c'est la loi qui l'impose pour la dommages-ouvrage (article L242-1). » | section principe |
+| Étendue usuelle : travaux à compter de l'ouverture, matériaux et équipements à compter de leur arrivée sur site ; biens préexistants ou matériel entreposé ailleurs à vérifier | **VÉRIFIÉ** | Aucun. | Cerema, fiche n° 06 | Aucune | idem |
+| Prolongation de la durée du chantier : information de l'assureur dès que possible, à défaut de période sans garantie | **VÉRIFIÉ** | Aucun : recommandation conforme à la fiche officielle. | Cerema, fiche n° 06 | Aucune | section prolongation |
+| Exclusions citées : intempéries et explosion, à vérifier ligne à ligne | **VÉRIFIÉ** | Aucun, sous réserve de conserver l'attribution à la fiche (les listes varient par police). | Cerema, fiche n° 06 | Aucune | idem |
+| « La tous risques chantier ne remplace ni la dommages-ouvrage du maître d'ouvrage, ni la responsabilité décennale des constructeurs » | **VÉRIFIÉ** | Aucun : distinction exacte, essentielle. | Code des assurances, art. L241-1 et L242-1 | Aucune | section articulation |
+| Source : Cerema / Banque des territoires, fiche n° 06 « Responsabilités, garanties et assurances » (janvier 2017, mise à jour octobre 2022) | **VÉRIFIÉ** | Aucun sur la nature de la source (organisme public). Sa date de mise à jour — octobre 2022 — est ancienne pour un site consulté en décembre 2026, et aucune fiche plus récente n'est citée. | Cerema | Signaler la date de consultation et vérifier l'absence de mise à jour. | mentions de source |
+
+**Synthèse P044** : 7 affirmations vérifiées, 1 à nuancer. **Note : 90/100.** Page utile et prudente, qui refuse explicitement de faire de la TRC une obligation. Deux réserves : une formule légale empruntée à la DO, et une source officielle un peu ancienne.
+
+**Corrections prioritaires** : (1) reformuler la phrase sur l'absence de recherche de responsabilité ; (2) actualiser la date de la fiche Cerema.
+
+### 6.5 P045 — Protection juridique — `/assurances/protection-juridique/`
+
+- **Thématique** : définition du sinistre, contractualisation distincte, libre choix de l'avocat, honoraires.
+- **Public** : entreprises et indépendants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article L127-1 : prise en charge de frais de procédure ou fourniture de services en cas de différend ou de litige opposant l'assuré à un tiers | **VÉRIFIÉ** | Aucun : définition légale reprise fidèlement. | Code des assurances, art. L127-1 | Aucune | section définition |
+| Article L127-2 : contrat distinct ou chapitre distinct d'une police unique, avec indication du contenu et de la prime correspondante | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L127-2 | Aucune | section lisibilité |
+| Article L127-2-1 : « est considéré comme sinistre le refus qui est opposé à une réclamation dont l'assuré est l'auteur ou le destinataire » — et un désaccord latent ne constitue pas encore le sinistre | **VÉRIFIÉ** | Aucun : c'est la bonne lecture, et le point le plus utile de la page en pratique. | Code des assurances, art. L127-2-1 | Aucune | idem |
+| Article L127-2-2 : les consultations ou actes de procédure antérieurs à la déclaration ne peuvent fonder une déchéance, clause contraire réputée non écrite, mais ils ne sont pas pris en charge sauf urgence justifiée | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L127-2-2 | Aucune | idem |
+| Article L127-3 : liberté de choisir l'avocat ou la personne qualifiée ; l'assureur ne peut proposer un nom sans demande écrite de l'assuré | **VÉRIFIÉ** | Aucun. La page ajoute correctement que l'orientation vers un conseil doit venir d'une démarche du client. | Code des assurances, art. L127-3 | Aucune | section libre choix |
+| Article L127-2-3 : l'assuré doit être assisté ou représenté par un avocat lorsque l'assureur ou lui-même apprend que la partie adverse est défendue dans les mêmes conditions | **VÉRIFIÉ** | Aucun : article créé par la loi n° 2007-210 du 19 février 2007. | Code des assurances, art. L127-2-3 | Aucune | idem |
+| Article L127-5-1 : honoraires déterminés entre l'avocat et son client, sans pouvoir faire l'objet d'un accord avec l'assureur | **VÉRIFIÉ** | Aucun : la page en tire correctement la conséquence — l'écart entre le barème de l'assureur et les honoraires convenus reste à la charge du client. | Code des assurances, art. L127-5-1 | Aucune | section honoraires |
+| « Une garantie noyée dans une multirisque, sans montant identifiable, ne satisfait pas à cette exigence de lisibilité » | **VÉRIFIÉ** | Aucun : conséquence logique de l'article L127-2, correctement formulée. | Code des assurances, art. L127-2 | Aucune | section lisibilité |
+
+**Synthèse P045** : 8 affirmations vérifiées, aucune erreur. **Note : 95/100.** La page la plus exacte du lot sur le plan des références : sept articles du chapitre VII du Code des assurances, tous correctement cités, avec leurs dates de création, et un cas pratique (le sinistre naît du refus) qui n'est presque jamais expliqué ailleurs. À égalité avec P030 dans le haut du classement de l'audit.
+
+**Corrections prioritaires** : aucune.
+
+### 6.6 P046 — Véhicules professionnels (page pivot) — `/assurances/vehicules-pro/`
+
+- **Thématique** : obligation d'assurance automobile, définition du véhicule, étendue de la garantie de responsabilité.
+- **Public** : entreprises et indépendants utilisant un véhicule.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article L211-1 : obligation d'assurance de responsabilité civile pour toute personne dont la responsabilité peut être engagée du fait d'un véhicule terrestre à moteur | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L211-1 | Aucune | section obligation |
+| Définition : véhicule automoteur destiné à circuler sur le sol, actionné par une force mécanique sans être lié à une voie ferrée, et toute remorque même non attelée | **VÉRIFIÉ** | Aucun : reprise fidèle. | Code des assurances, art. L211-1 | Aucune | idem |
+| Un fauteuil roulant automoteur utilisé exclusivement pour le déplacement d'une personne en situation de handicap n'entre pas dans cette définition | **VÉRIFIÉ** | Aucun : exclusion expresse du texte. | Code des assurances, art. L211-1 | Aucune | idem |
+| Mettre ou maintenir en circulation un véhicule sans assurance : 3 750 € d'amende | **VÉRIFIÉ** | Aucun : article L324-2 du Code de la route. | Code de la route, art. L324-2 | Aucune | idem |
+| « La responsabilité civile obligatoire couvre les tiers : elle ne répare ni le véhicule assuré, ni son contenu » | **VÉRIFIÉ** | Aucun : c'est la limite que les pages commerciales oublient le plus souvent. | Code des assurances, art. L211-1 | Aucune | idem |
+| Le contrat doit couvrir la responsabilité civile de toute personne ayant la garde ou la conduite, même non autorisée, à l'exception des professionnels de la réparation, de la vente et du contrôle | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L211-1 | Aucune | idem |
+| « Les conducteurs réellement autorisés doivent néanmoins figurer dans les conditions du contrat, faute de quoi l'assureur peut contester la couverture » | **VÉRIFIÉ** | Aucun sur le conseil ; la formule mérite d'être lue comme une exigence contractuelle et non légale, ce que le contexte indique. | Code des assurances, art. L211-1 ; conditions du contrat | Aucune | idem |
+| Souscription auprès d'une entreprise agréée pour les opérations d'assurance contre les accidents résultant de l'emploi de véhicules automobiles | **VÉRIFIÉ** | Aucun : précision du texte, correctement reprise. | Code des assurances, art. L211-1 | Aucune | idem |
+
+**Synthèse P046** : 8 affirmations vérifiées, aucune erreur. **Note : 94/100.** Page exacte, sobre, qui rend service : elle dit que la RC ne couvre pas le véhicule lui-même ni son contenu, ce qui est la première source de déception des entrepreneurs.
+
+**Corrections prioritaires** : aucune.
+
+### 6.7 P047 — Auto utilitaire — `/assurances/vehicules-pro/auto-utilitaire/`
+
+- **Thématique** : véhicule utilitaire, conducteurs, contenu transporté, transformations.
+- **Public** : artisans, TPE.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L211-1 exige que la police garantisse aussi la responsabilité civile de quiconque détient ou conduit le véhicule, y compris sans y être autorisé » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L211-1 | Aucune | section conducteurs |
+| La question n'est pas « le véhicule est-il assuré » mais « qu'est-ce qui est désigné comme bien assuré » | **VÉRIFIÉ** | Aucun : formulation exacte du problème de périmètre. | Conditions du contrat | Aucune | section contenu |
+| « L'assurance du véhicule peut garantir le vol, l'incendie ou le bris de glace, mais le contenu relève d'une garantie distincte » | **VÉRIFIÉ** | Aucun : c'est la règle, et la page ne promet aucune inclusion. | Code des assurances, art. L211-1 ; conditions du contrat | Aucune | idem |
+| « Les conducteurs autorisés et les éventuelles conditions doivent être confirmés dans les documents de l'assureur » | **VÉRIFIÉ** | Aucun. | Conditions du contrat | Aucune | section conducteurs |
+| « Décrivez les transformations et équipements ajoutés, puis demandez comment ils sont traités dans l'offre » | **VÉRIFIÉ** | Aucun : une modification non déclarée est un motif classique de réduction d'indemnité. | Code des assurances, art. L113-2 et L113-9 | Aucune | section véhicule |
+
+**Synthèse P047** : 5 affirmations vérifiées, aucune erreur. **Note : 92/100.** Page courte et sans faute, dont l'intérêt est de déplacer la question du véhicule vers le bien réellement désigné.
+
+**Corrections prioritaires** : aucune.
+
+### 6.8 P048 — Flotte automobile — `/assurances/vehicules-pro/flotte-automobile/`
+
+- **Thématique** : parc automobile, entrées et sorties de flotte, absence de seuil légal.
+- **Public** : entreprises de 5 à 500 véhicules.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Aucun texte ne crée d'obligation propre au parc : le contrat de flotte est un montage contractuel qui regroupe plusieurs véhicules sous une police » | **VÉRIFIÉ** | Aucun : c'est le point que la plupart des pages « flotte » passent sous silence, en laissant croire à un régime légal spécifique. | Code des assurances, art. L211-1 | Aucune | section cadre |
+| « L'obligation d'assurance vise chaque véhicule terrestre à moteur mis en circulation, ainsi que toute remorque, même non attelée » | **VÉRIFIÉ** | Aucun. | Code des assurances, art. L211-1 | Aucune | idem |
+| « Un véhicule qui entre dans le parc sans être déclaré n'est pas couvert, même si les autres le sont » | **VÉRIFIÉ** | Aucun sur le plan contractuel : c'est la conséquence directe du mécanisme déclaratif. | Conditions du contrat | Aucune | section entrées et sorties |
+| « Rien n'indique que la location ou le financement change la nature de l'obligation : c'est l'utilisation qui compte, pas le titre de propriété » | **VÉRIFIÉ** | Aucun : exact, y compris pour le crédit-bail et la location longue durée. | Code des assurances, art. L211-1 | Aucune | idem |
+| « Les assureurs ne retiennent pas nécessairement les mêmes critères de parc ; il n'existe pas de seuil uniforme » | **VÉRIFIÉ** | Aucun : la page résiste à la tentation du chiffre (5, 10, 20 véhicules) que d'autres sites présentent comme une règle. | Conditions du contrat | Aucune | introduction |
+
+**Synthèse P048** : 5 affirmations vérifiées, aucune erreur. **Note : 93/100.** Modèle de page « hub » : elle décrit un montage commercial sans lui inventer de base légale, et elle identifie le risque réel (le véhicule non déclaré).
+
+**Corrections prioritaires** : aucune.
+
+### 6.9 P049 — Marchandises transportées — `/assurances/vehicules-pro/marchandises-transportees/`
+
+- **Thématique** : responsabilité du voiturier, protestation, prescription, faute inexcusable.
+- **Public** : transporteurs et chargeurs.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| Article L133-1 du Code de commerce : le voiturier est garant de la perte, hors force majeure, et des avaries autres que celles provenant du vice propre ou de la force majeure ; toute clause contraire est nulle | **VÉRIFIÉ** | Aucun : texte cité fidèlement. | Code de commerce, art. L133-1 | Aucune | section responsabilité |
+| « Cette garantie se lit comme une obligation de résultat : l'ayant droit n'a pas à démontrer une faute, c'est le transporteur qui doit établir une cause d'exonération » | **VÉRIFIÉ** | Aucun : c'est la portée exacte de la présomption. | Code de commerce, art. L133-1 | Aucune | idem |
+| Article L133-3 : protestation motivée dans les trois jours (jours fériés non compris) par acte extrajudiciaire ou lettre recommandée, à défaut de quoi l'action pour avarie ou perte partielle est éteinte | **VÉRIFIÉ** | Aucun : délai, forme et sanction correctement restitués. | Code de commerce, art. L133-3 | Aucune | section délais |
+| « Une demande d'expertise formée dans ce délai vaut protestation » | **VÉRIFIÉ** | Aucun. | Code de commerce, art. L133-3 | Aucune | idem |
+| Article L133-6 : prescription d'un an pour les actions en avarie, perte ou retard, sauf fraude ou infidélité | **VÉRIFIÉ** | Aucun. | Code de commerce, art. L133-6 | Aucune | idem |
+| Article L133-8 : seule la faute inexcusable du voiturier est équipollente au dol, ce qui suppose une faute délibérée avec conscience de la probabilité du dommage et acceptation téméraire | **VÉRIFIÉ** | Aucun : la définition reprend celle de la jurisprudence (arrêt Chronopost). | Code de commerce, art. L133-8 | Aucune | idem |
+| Absence de toute référence à la CMR (transport international de marchandises par route) | **À NUANCER** (FAIBLE) | La page traite exclusivement du transport national. Or un transporteur qui franchit une frontière relève de la CMR, avec des délais et un régime de responsabilité différents — et c'est le cas de nombreuses PME sans que la page le signale. | Convention CMR du 19 mai 1956 | Ajouter une phrase : « Pour un transport international par route, la convention CMR s'applique avec ses propres règles de responsabilité et de délais. » | ensemble de la page |
+
+**Synthèse P049** : 6 affirmations vérifiées, 1 à nuancer. **Note : 92/100.** Page juridiquement très sûre : quatre articles du Code de commerce, tous exacts, y compris la qualification exigeante de la faute inexcusable. La lacune CMR est la seule réserve, mais elle compte pour un transporteur frontalier.
+
+**Corrections prioritaires** : ajouter un renvoi à la convention CMR.
+
+### 6.10 P050 — Activité professionnelle (page pivot) — `/assurances/activite-professionnelle/`
+
+- **Thématique** : obligations d'assurance selon l'activité, mutuelle, écart entre obligation et besoin.
+- **Public** : créateurs et dirigeants.
+- **Date de vérification** : 17 décembre 2026.
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Dès qu'il y a des salariés, l'employeur doit mettre en place une protection sociale complémentaire — une mutuelle — et participer à son financement à hauteur de 50 % au minimum » | **VÉRIFIÉ** | Aucun : obligation de généralisation depuis le 1er janvier 2016, participation patronale au moins égale à 50 % de la cotisation. | CSS, art. L911-7 ; ANI du 11 janvier 2013 | Aucune | section obligations |
+| « Pour certaines professions réglementées, une obligation d'assurance de responsabilité : RC professionnelle pour des professions du droit ou de la santé, décennale pour certains métiers du bâtiment » | **VÉRIFIÉ** | Aucun : les deux exemples sont exacts et la page ne généralise pas. | Code des assurances ; CSP ; Code civil, art. 1792 s. | Aucune | idem |
+| « Une entreprise peut être parfaitement en règle et mal protégée : c'est tout l'écart entre l'obligation et le besoin » | **VÉRIFIÉ** | Aucun : c'est la thèse de la page, et elle est juste. | — (analyse) | Aucune | idem |
+| « Même sans obligation, il est fortement recommandé de souscrire des assurances pour couvrir certains risques » (attribué à la fiche officielle) | **VÉRIFIÉ** | Aucun. | Service-Public Entreprendre | Aucune | idem |
+| « La fiche officielle range les obligations en trois familles » | **VÉRIFIÉ** | Aucun sur le principe ; la grille en trois familles (salariés, professions réglementées, activité) est cohérente avec la fiche. | Service-Public Entreprendre, F37365 | Aucune | idem |
+
+**Synthèse P050** : 5 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page de synthèse réussie : elle ne prétend pas que tout est obligatoire, elle distingue obligation et besoin, et elle donne la seule obligation vraiment universelle pour un employeur — la complémentaire santé et sa participation de 50 %.
+
+**Corrections prioritaires** : aucune.
+
+### 6.11 Tableau récapitulatif des anomalies du lot 05
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A55 | P041 | Sous-traitants présentés comme hors du champ de la décennale et seule l'entreprise titulaire soumise à l'obligation d'assurance, alors que le sous-traitant doit lui aussi être couvert | À NUANCER | MOYENNE |
+| A56 | P044 | Formule « hors de toute recherche des responsabilités » — texte légal de la dommages-ouvrage — employée pour décrire la tous risques chantier | À NUANCER | FAIBLE |
+| A57 | P049 | Absence de renvoi à la convention CMR pour le transport international | À NUANCER | FAIBLE |
+| A58 | P043 | Mention « article L242-1, modifié par la loi n° 2008-735 du 28 juillet 2008 » non contrôlée | NON VÉRIFIABLE | FAIBLE |
+| A59 | P043 | Plafond de 135 jours du délai supplémentaire non relu dans le texte | NON VÉRIFIABLE | FAIBLE |
+
+**Aucune anomalie INCORRECT ou OBSOLÈTE dans ce lot**, comme au lot 04.
+
+### 6.12 Formulations corrigées prêtes à intégrer
+
+1. **P041 (sous-traitants)** — « Le maître d'ouvrage n'a pas d'action contractuelle directe contre le sous-traitant, dont la responsabilité ne peut être recherchée que sur un fondement délictuel. Le sous-traitant n'en est pas moins tenu de s'assurer au titre de la responsabilité décennale : son attestation est exigée par le donneur d'ordre. »
+2. **P041 (L243-3)** — « Le défaut d'assurance est puni de six mois d'emprisonnement et de 75 000 € d'amende. L'exception prévue pour la personne physique qui construit un logement pour l'occuper elle-même ou le faire occuper par ses proches ne porte que sur les peines : l'obligation d'assurance subsiste. »
+3. **P043 (délai)** — « En cas de difficultés exceptionnelles, l'assureur peut proposer un délai supplémentaire motivé, subordonné à l'accord exprès de l'assuré, dans la limite prévue par l'article L242-1. »
+4. **P044 (principe)** — « L'indemnisation ne dépend pas de la recherche préalable d'une responsabilité : c'est le propre des assurances de dommages, et la loi l'impose expressément pour la dommages-ouvrage (article L242-1). »
+5. **P049 (CMR)** — « Pour un transport international par route, la convention CMR du 19 mai 1956 s'applique, avec ses propres règles de responsabilité et de délais. »
+6. **P043 (mentions de source)** — Supprimer la référence à la loi n° 2008-735 ou la vérifier sur Légifrance.
+
+### 6.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Code des assurances, titre IV, art. L241-1, L242-1, L243-1-1, L243-2, L243-3 | Obligation de couverture du constructeur, dommages-ouvrage du maître d'ouvrage, ouvrages exclus, attestations, sanctions pénales | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073984/LEGISCTA000006142820/ | version en vigueur au 18/12/2026 |
+| Code des assurances, art. L242-1 (délais) | 60 jours pour la position, 90 jours pour l'offre, 15 jours pour le règlement, majoration au double du taux de l'intérêt légal | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Ordonnance n° 2005-658 du 8 juin 2005 | Version en vigueur des articles L241-1 à L243-3 (entrée en vigueur le 9 juin 2005) | JORF du 9 juin 2005 | 09/06/2005 |
+| Loi n° 2015-990 du 6 août 2015, art. 95 | Modification des articles L241-1 et L243-2 : attestations jointes aux devis et factures, mention dans les actes de transfert | JORF du 7 août 2015 | 07/08/2015 |
+| Code civil, art. 1792, 1792-1, 1792-2, 1792-3, 1792-6 | Présomption de responsabilité décennale, éléments indissociables et dissociables, parfait achèvement, bon fonctionnement | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code des assurances, chapitre VII, art. L127-1 à L127-8 (dont L127-2-1, L127-2-2, L127-2-3, L127-3, L127-5-1) | Protection juridique : définition, contrat distinct, définition du sinistre, libre choix de l'avocat, honoraires | https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006157261 | version en vigueur au 18/12/2026 |
+| Loi n° 2007-210 du 19 février 2007 | Création des articles L127-2-1 à L127-2-3 et L127-5-1 du Code des assurances | JORF du 21 février 2007 | 21/02/2007 |
+| Code des assurances, art. L211-1 | Obligation d'assurance de responsabilité civile automobile, définition du véhicule, extension à toute personne ayant la garde ou la conduite | https://www.legifrance.gouv.fr (Code des assurances) | 17/12/2026 |
+| Code de la route, art. L324-2 | Sanction de la conduite sans assurance : 3 750 € d'amende | https://www.legifrance.gouv.fr (Code de la route) | 17/12/2026 |
+| Code de commerce, art. L133-1, L133-3, L133-6, L133-8 | Responsabilité du voiturier, protestation dans les trois jours, prescription annuelle, faute inexcusable | https://www.legifrance.gouv.fr (Code de commerce) | 17/12/2026 |
+| Convention CMR du 19 mai 1956 | Transport international de marchandises par route (réserve A57) | https://www.unece.org (texte) | 17/12/2026 |
+| Code de la sécurité sociale, art. L911-7 ; ANI du 11 janvier 2013 | Généralisation de la complémentaire santé et participation patronale minimale de 50 % | https://www.legifrance.gouv.fr (CSS) | 17/12/2026 |
+| Service-Public, fiche F2958 | Garanties après la réception des travaux : parfait achèvement, bon fonctionnement, décennale, sous-traitants | service-public.fr | vérifiée le 25/09/2026 |
+| Cerema / Banque des territoires, fiche n° 06 « Responsabilités, garanties et assurances » | Tous risques chantier : caractère facultatif, période couverte, prolongation, exclusions | cerema.fr | janvier 2017, mise à jour octobre 2022 |
+| Service-Public Entreprendre, fiche F37365 | Obligations d'assurance selon l'activité, recommandations au-delà des obligations | service-public.fr | vérifiée le 07/07/2026 |
+
+*Remarque de méthode : deux références de version (loi de 2008 pour L242-1) et un plafond de délai (135 jours) n'ont pas pu être relus dans le texte au cours de ce lot. Ils sont classés NON VÉRIFIABLE plutôt que VÉRIFIÉ : sur une page qui donne quatre délais exacts, un cinquième chiffre non contrôlé est un risque disproportionné.*
+
+### 6.14 Synthèse du lot 05
+
+**Périmètre contrôlé** : 10 pages, 70 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 65 | 93 % |
+| PARTIELLEMENT EXACT | 0 | — |
+| INCORRECT | 0 | — |
+| OBSOLÈTE | 0 | — |
+| À NUANCER | 3 | 4 % |
+| NON VÉRIFIABLE | 2 | 3 % |
+
+**Note moyenne du lot : 92,7/100** (P045 95 · P042 94 · P046 94 · P048 93 · P050 93 · P041 92 · P043 92 · P047 92 · P049 92 · P044 90).
+
+**Ce que le lot révèle**
+
+1. **Meilleur lot de l'audit, et de loin.** 93 % d'affirmations vérifiées, aucune erreur, aucune obsolescence. Sur les dix pages les plus exposées juridiquement du site — construction, protection juridique, transport — le taux d'erreur est nul.
+2. **Le site sait citer les textes quand ils sont techniques.** P045 reproduit sept articles du chapitre VII du Code des assurances, avec leurs dates de création, sans une faute. P043 donne quatre délais exacts de l'article L242-1. P049 aligne quatre articles du Code de commerce, dont la qualification exigeante de la faute inexcusable. Ce n'est pas de la paraphrase : c'est du texte relu.
+3. **Les deux garde-fous de l'audit sont respectés.** La décennale (L241-1) n'est jamais confondue avec la dommages-ouvrage (L242-1), et la tous risques chantier est explicitement présentée comme facultative — « aucun texte n'impose ce contrat ». C'est exactement l'inverse de ce que produisent les pages commerciales du secteur.
+4. **Les rares réserves sont des questions de périmètre, pas de droit.** Le sous-traitant (P041), la CMR (P049), la formule de la DO appliquée à la TRC (P044) : trois endroits où la page est juste dans ce qu'elle dit, mais incomplète dans ce qu'elle laisse croire.
+5. **Deux chiffres restent suspendus.** Le plafond de 135 jours de l'article L242-1 et la date de version de 2008 n'ont pas pu être relus. Les classer NON VÉRIFIABLE est la seule position tenable — et c'est précisément ce que le site ne fait pas encore assez souvent : il gagnerait à distinguer, dans ses propres mentions de source, ce qu'il a relu de ce qu'il a recopié.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P041 | Sous-traitant : action contractuelle exclue, mais obligation d'assurance maintenue | Évite de laisser croire qu'un sous-traitant peut travailler sans décennale |
+| 2 | P043 | Reconfirmer ou retirer le plafond de 135 jours | Un chiffre faux au milieu de quatre justes est le plus dangereux |
+| 3 | P044 | Ne pas appliquer la formule légale de la DO à la TRC | Préserve la distinction que la page défend ailleurs |
+| 4 | P049 | Renvoi à la convention CMR | Couvre les transporteurs frontaliers |
+| 5 | P043 | Retirer la mention de version de 2008 | Crédibilité |
+
+**Suite** : lot 06 — P051 à P060. Ce sera la première série de pages « métiers » (activités et professions), où le risque est de généraliser à une catégorie entière une règle qui ne vaut que pour une profession. Aucune modification n'a été apportée au site à l'issue de ce lot.
