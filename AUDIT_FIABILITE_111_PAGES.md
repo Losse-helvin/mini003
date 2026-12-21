@@ -3502,3 +3502,19 @@ Deux anomalies FAIBLE sur trois se corrigent en **retirant une précision invér
 **A09** (P001, « total des parts de marché à 101 % sans mention de l'arrondi ») : la mention « 101 » n'a pas été retrouvée dans la page d'accueil à l'emplacement décrit par l'audit, la formulation ayant probablement évolué depuis le lot 01. L'anomalie est **close sans correction** : il n'y a plus rien à corriger, et rien à ajouter.
 
 **État après douze lots** : **64 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux), 1 close sans objet (A09). Restent 24 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67), 1 MOYENNE (A69), 19 FAIBLE.
+
+## 26. LOT 13 — PAGES RESTANTES HORS BLOCAGES (A26, A28, A39, A45, A60)
+
+| # | Page(s) | Correction appliquée |
+|---|---|---|
+| A45 + A28 | P016 `/assurances/sante-prevoyance/prevoyance-collective/`, P022 `/assurances/epargne-retraite/retraite-dirigeant/`, P025 `/assurances/epargne-retraite/epargne-salariale/` | Les fiches Service-Public citées « **vérifiée le 01/09/2023** » portaient une date de contrôle vieille de plus de trois ans, présentée comme actuelle. Les **5 occurrences** deviennent « dont la dernière mise à jour connue date du 01/09/2023 — à recontrôler avant toute décision » : le lecteur sait désormais ce qu'il lit. |
+| A26 | P017 `/assurances/sante-prevoyance/mutuelle-collective/` | La dispense d'adhésion « **depuis avril 2024** » pour les ayants droit d'un autre contrat collectif n'était rattachée à aucun texte vérifiable : la date d'effet est renvoyée au contrat, la dispense restant présentée comme prévue par les textes d'application. |
+| A39 | P024 `/assurances/epargne-retraite/retraite-collective/` | Le forfait social n'est plus présenté avec un taux attribué à un produit (« 16 % pour les sommes alimentant un Perco ») : la page énonce les taux différenciés (8 %, 10 %, 16 %, standard 20 %) et renvoie la détermination du taux à la nature de la somme et à l'effectif. |
+| A60 | P051 `/besoins/` | Le délai de **quinze jours** après un refus était présenté comme l'un des « trois calendriers du changement ». Ce n'est pas un calendrier de changement : c'est le **délai de saisine du Bureau central de tarification**, sous peine d'irrecevabilité. La page le dit désormais. |
+
+### 26.1 Reste ouvert après ce lot (19 anomalies, 19 pages)
+**Corrigeables mais demandant le texte en main** : A12 (validité du récépissé), A16 (source plus large que son énoncé), A31 (deux contrats courts successifs), A44 (liste de déblocage du PEE), A50 (trois coquilles de la page cyber), A57 (renvoi à la convention CMR), A62 (échéances de dématérialisation du DUERP), A70 (prescription sécheresse), A74 (déclaration d'accessibilité).
+**Invérifiables en l'état** : A27 (BOFiP), A43 (fiche R33756, deux pages), A54 (fiche R33756), A59 (plafond de 135 jours), A89 (intervalle R3211).
+**Bloquées par les données de l'exploitant** (7 pages, hors périmètre de ce lot) : A64, A65, A66, A67, A69.
+
+**État** : **69 anomalies corrigées sur 89**, 1 close sans objet (A09), **19 restantes** dont 7 portées par les pages bloquées.
