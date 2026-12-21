@@ -3359,3 +3359,21 @@ Lots suivants, par ordre de rentabilité décroissante :
 | A77 | P086, P087 | « −18 °C pour les denrées congelées » était donné comme la règle unique. L'annexe I fixe **−12 °C** pour les denrées alimentaires congelées et réserve **−18 °C** aux catégories qu'elle vise spécifiquement : les deux pages distinguent désormais les deux seuils. | `9f8af9d` |
 
 **État après trois lots** : 23 anomalies corrigées sur 89 ; restent 66 anomalies — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65, A66, A67, bloquées), 21 MOYENNE, 41 FAIBLE. Aucune anomalie au statut INCORRECT ne subsiste hormis **A64**.
+
+## 17. LOT 4 DES CORRECTIONS — BALAYAGE DES ANOMALIES FAIBLES (11 ANOMALIES)
+
+| # | Page(s) | Correction appliquée |
+|---|---|---|
+| A10 | P007 `/entreprises/` | « TPE » et « micro-entreprise » étaient présentés comme deux catégories parallèles de taille : la phrase distingue désormais la **catégorie de taille** (moins de 10 salariés) du **statut** de micro-entrepreneur, qui relève du régime fiscal et social. |
+| A13 | P004 `/contact/devis/` | « Note de couverture **signée** » : le texte (art. L112-2 du code des assurances) ne subordonne pas la note de couverture à une signature ; le mot est retiré. |
+| A40 | P024 `/assurances/epargne-retraite/retraite-collective/` | Acronyme « PEREC » remplacé par **PERO** (PER obligatoire), conforme au sigle usuel — 3 occurrences, dont le JSON-LD. |
+| A42 | P021, P022, P025 et pages liées | Domaine « **info-retraite.gouv.fr** » remplacé par le domaine officiel **info-retraite.fr** — 6 occurrences sur 13 fichiers vérifiés. |
+| A49 | P033 `/assurances/multirisque-pro/locaux-professionnels/` | Note de travail restée en ligne (« à compléter par les articles du code civil sur les réparations locatives ») remplacée par la règle réelle : liste du **décret n° 87-712 du 26 août 1987**, le reste relevant du bailleur (art. 1754 du code civil). |
+| A51 | P040 `/assurances/multirisque-pro/perte-exploitation/` | « Service-Public **Entrependre** » → « Entreprendre ». |
+| A52 | P036 `/locaux-professionnels/local-commercial/` | « La loi encadre désormais le temps de réponse » corrigé : le dispositif de l'**article L121-18** du code des assurances n'est pas encore applicable faute de décret, et les délais se lisent d'abord au contrat. |
+| A78 | P082 `/metiers/btp/electricien/` | Ligne de sources complétée : elle citait 1792-2 et 1792-6 alors que la section développe l'**article 1792-3** (éléments dissociables) ; la référence figure désormais dans l'intitulé du lien. |
+| A79 | P088 `/metiers/commerce-de-gros/` | Extinction décennale de l'article 1245-15 : ajout de la **seconde réserve** — l'action en justice engagée dans le délai interrompt l'extinction. |
+| A80 | P093 `/metiers/hotellerie-restauration/restaurant/` | Renvoi par intervalle « articles D233-11 à D233-13 » pour les dispenses de formation en hygiène alimentaire remplacé par l'article qui les porte : **D233-12**. |
+| A81 | P091 `/metiers/hotellerie-restauration/` | « Un signalement suffit à déclencher un contrôle et, parfois, une fermeture » → « peut déclencher un contrôle », la fermeture relevant d'une **décision préfectorale motivée**. |
+
+**État après quatre lots** : **34 anomalies corrigées sur 89**. Restent 55 anomalies — 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67, bloquées), 21 MOYENNE, 30 FAIBLE. Les 30 anomalies FAIBLE restantes sont, pour l'essentiel, des sources non recoupables en l'état (fiches Service-Public, références BOFiP) et des règles dont la vérification exige un texte que l'audit n'a pas encore lu intégralement : elles ne seront pas modifiées sans cette vérification, conformément à la règle posée au § 1.
