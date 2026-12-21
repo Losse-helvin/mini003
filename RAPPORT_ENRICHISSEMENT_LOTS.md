@@ -807,7 +807,7 @@ Vérifications après correctif : P100 (trois paragraphes), P075 (quatre paragra
 
 ---
 
-## Lot 18 — Industrie, agriculture, transport, propreté, sécurité (P106–P111) : présenté le 18/12/2026
+## Lot 18 — Industrie, agriculture, transport, propreté, sécurité (P106–P111) : VALIDÉ LE 18/12/2026 (PR #38)
 
 **Périmètre.** Six pages, 5 452 → 10 225 mots (+87 %), toutes dans la cible de 1 200 à 1 800 mots. Sources R73 à R78. Dernier lot de la campagne : les 111 pages sont désormais traitées.
 

@@ -158,7 +158,7 @@ Date du jour : **17/12/2026**.
 | 15 | P091–P095 | ✅ FAIT (R61–R64 : L233-4 code rural + décret 2011-731 et arrêté du 12/02/2024 (formation hygiène restauration), code civil 1952-1954 (dépôt hôtelier), code du sport L321-1 à L321-9 (associations sportives), code du travail L6316-1/R6316-1 (qualité en formation)) — PR #35 |
 | 16 | P096–P100 | ✅ FAIT (R65–R68 : code de la consommation L221-5/L221-13/L221-18/L221-20/L221-28 (vente à distance), loi 2023-451 (influence commerciale), RGPD art. 28 et 32 (sous-traitance et sécurité), code civil 1112-1 et 1231-1 (information et responsabilité contractuelle)) — PR #36 |
 | 17 | P101–P105 | ✅ FAIT (R69–R72 : L1142-2 CSP et L251-1/L251-2 c. assur. (santé libérale), ordonnance 1945 art. 17 + décret 2012-432 (professions du chiffre), loi Hoguet 70-9 et décret 72-678 (immobilier), loi 65-557 art. 9-1/18/21-4 (copropriété)) — PR #37 |
-| 18 | P106–P111 | ✅ FAIT (R73–R78 : garanties financières ICPE L516-1/R516-1 env. (industrie), loi 2022-298 assurance récolte (agriculture), licence et L133-1 c. com. (transport), L3120-4 c. transp. et R211-14-0-1 c. assur. (taxi-VTC), L612-5 CSI (sécurité), L4121-1/R4323-58 c. trav. et L113-8/L113-9 c. assur. (propreté)) — en attente de validation |
+| 18 | P106–P111 | ✅ FAIT (R73–R78 : garanties financières ICPE L516-1/R516-1 env. (industrie), loi 2022-298 assurance récolte (agriculture), licence et L133-1 c. com. (transport), L3120-4 c. transp. et R211-14-0-1 c. assur. (taxi-VTC), L612-5 CSI (sécurité), L4121-1/R4323-58 c. trav. et L113-8/L113-9 c. assur. (propreté)) — PR #38 |
 | 13–18 | P077–P111 | Par métier : sources métier (INRS risques, FFB, ordres professionnels, décrets d'activité) — **recherche spécifique par page, jamais de contenu générique recopié** |
 
 ---
