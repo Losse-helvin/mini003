@@ -2571,3 +2571,244 @@ Le lot confirme la tendance du lot 08 — les pages métiers sont le meilleur se
 | 5 | P088 | Ajouter la réserve de l'action en justice à l'article 1245-15 | Rend le repère de conservation des lots exact |
 
 **Suite** : lot 10 — P091 à P100 (hôtellerie-restauration, formation, associations, services et conseil). Aucune modification n'a été apportée au site.
+
+## 11. LOT 10 — P091 à P100 (hôtellerie-restauration, formation, associations, services et conseil, e-commerce)
+
+Dix pages, 14 951 mots cumulés. Le lot traverse quatre univers réglementaires qui n'ont presque rien en commun : le dépôt hôtelier (Code civil), l'hygiène alimentaire (code rural, arrêtés, règlements européens), l'assurance sportive (code du sport), la formation professionnelle (code du travail) et le droit de la consommation (code de la consommation, RGPD, loi sur l'influence). C'est donc le lot le plus hétérogène de l'audit, et le plus exposé au risque de confondre deux régimes.
+
+Il ne contient aucune affirmation fausse. C'est le troisième lot dans ce cas après les lots 05 et 06, et il obtient la deuxième meilleure moyenne de l'audit.
+
+### 11.1 P091 — Hôtellerie et restauration (page pivot) — `/metiers/hotellerie-restauration/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Dépôt nécessaire des effets du voyageur ; responsabilité de plein droit, illimitée en cas de remise en mains propres, plafonnée dans les autres cas » (Code civil, 1952 à 1954) | **VÉRIFIÉ** | Aucun : la synthèse en une ligne du tableau est exacte, y compris la distinction remise effective / simple présence. | Code civil, art. 1952, 1953 et 1954 | Aucune | tableau « Trois activités, trois régimes » |
+| « Restauration : hygiène des denrées ; au moins une personne formée dans l'effectif de l'établissement — L233-4 du code rural ; décret du 24 juin 2011 » | **VÉRIFIÉ** | Aucun : le renvoi est exact et l'obligation est bien formulée comme une obligation d'effectif, non de personne. | Code rural et de la pêche maritime, art. L233-4 ; décret n° 2011-731 du 24 juin 2011 | Aucune | idem |
+| « Accueil de public : responsabilité d'exploitation — Droit commun (1240 et 1231-1 du code civil) » | **VÉRIFIÉ** | Aucun : responsabilité délictuelle pour les tiers, contractuelle pour le client, les deux articles correspondent. | Code civil, art. 1240 et 1231-1 | Aucune | idem |
+| « L'hôtelier n'est pas responsable "s'il y a une faute". Il répond en qualité de dépositaire […] et cette responsabilité ne se décline pas dans les conditions générales » | **VÉRIFIÉ** | Aucun : conséquence exacte de l'article 1953, alinéa 2 (« nonobstant toute clause contraire »). | Code civil, art. 1952 et 1953 | Aucune | section dépôt |
+| « Le service à une personne manifestement ivre engage l'exploitant, au-delà du seul cadre de la responsabilité contractuelle » | **VÉRIFIÉ** | Aucun sur le fond. Formulation floue là où le texte est précis : donner à boire à une personne manifestement ivre est une contravention de quatrième classe pour le débitant, et le simple fait de la recevoir dans l'établissement est visé par le même article. | Code de la santé publique, art. R3353-2 ; code pénal, art. 131-13 | « Le fait, pour un débitant de boissons, de donner à boire à une personne manifestement ivre — ou de la recevoir dans l'établissement — est puni de l'amende prévue pour les contraventions de la quatrième classe (article R3353-2 du code de la santé publique). » | section « Ce que l'accueil ajoute au risque » |
+| « Un signalement suffit à déclencher un contrôle et, parfois, une fermeture : le risque d'image accompagne le risque sanitaire » | **NON VÉRIFIABLE** | Description d'une pratique administrative, sans base textuelle identifiable : la fermeture d'un établissement relève d'une décision préfectorale motivée, pas d'un signalement en soi. La page la présente comme un enchaînement automatique. | Code rural, art. L233-1 (pouvoirs du préfet) ; à défaut, source administrative non publiée | « Un signalement peut déclencher un contrôle ; une fermeture éventuelle relève ensuite d'une décision préfectorale. » | idem |
+| « Un panneau "la direction décline toute responsabilité" me protège-t-il ? Non […] l'article 1953 déclare sa responsabilité illimitée "nonobstant toute clause contraire" lorsque les objets lui ont été remis ou qu'il a refusé de les recevoir sans motif légitime. Seule la preuve d'une force majeure ou d'un vice de la chose peut l'écarter » | **VÉRIFIÉ** | Aucun : c'est le jeu exact des articles 1953 et 1954, et l'affichage est bien traité comme une clause. | Code civil, art. 1953 et 1954 | Aucune | FAQ |
+
+**Synthèse P091** : 6 affirmations vérifiées, 1 non vérifiable. **Note : 88/100.** Page pivot solide, qui fait ce qu'une page pivot doit faire : annoncer trois régimes distincts et renvoyer aux pages qui les traitent. Deux réserves mineures, sur une pratique administrative présentée comme mécanique et sur une infraction pénale désignée sans son texte.
+
+**Corrections prioritaires** : citer l'article R3353-2 du code de la santé publique ; nuancer l'effet d'un signalement.
+
+### 11.2 P092 — Hôtel — `/metiers/hotellerie-restauration/hotel/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 1952 du code civil pose le principe : les aubergistes ou hôteliers répondent, comme dépositaires, des vêtements, bagages et objets divers apportés dans leur établissement par le voyageur qui loge chez eux ; ce dépôt est un dépôt nécessaire » | **VÉRIFIÉ** | Aucun : texte repris mot pour mot, y compris la qualification de dépôt nécessaire. | Code civil, art. 1952 | Aucune | section « Le dépôt hôtelier » |
+| « L'article 1953 en tire les conséquences : ils sont responsables du vol ou du dommage de ces effets, que le vol ait été commis ou le dommage causé par leurs préposés ou par des tiers allant et venant dans l'hôtel » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1953, al. 1 | Aucune | idem |
+| « Elle est illimitée, nonobstant toute clause contraire, lorsque les objets ont été déposés entre leurs mains — au sens d'une remise effective — ou lorsqu'ils ont été refusés sans motif légitime » | **VÉRIFIÉ** | Aucun : la précision « remise effective » est décisive et correctement mise en avant. | Code civil, art. 1953, al. 2 | Aucune | idem |
+| « Dans tous les autres cas, les dommages-intérêts sont limités, à l'exclusion de toute limitation conventionnelle inférieure, à l'équivalent de cent fois le prix de location du logement par journée, sauf si le voyageur démontre que le préjudice résulte d'une faute de l'hébergeur ou de ses préposés » | **VÉRIFIÉ** | Aucun : plafond, exclusion des limitations inférieures et réserve de faute, les trois éléments sont exacts. | Code civil, art. 1953, al. 3 | Aucune | idem |
+| « L'article 1954 ajoute trois bornes : pas de responsabilité pour les vols ou dommages dus à la force majeure, ni pour la perte résultant de la nature ou d'un vice de la chose, à charge pour l'hôtelier de le démontrer » | **VÉRIFIÉ** | Aucun : la charge de la preuve est celle du texte. | Code civil, art. 1954, al. 1 | Aucune | idem |
+| « les objets laissés dans les véhicules stationnés sur les lieux dont il a la jouissance privative sont couverts à concurrence de cinquante fois le prix de location par journée » | **VÉRIFIÉ** | Aucun : second plafond exact, et la condition de jouissance privative est bien rappelée. | Code civil, art. 1954, al. 2 | Aucune | idem |
+| « les articles 1952 et 1953 ne s'appliquent pas aux animaux vivants » | **VÉRIFIÉ** | Aucun : dernière phrase de l'article 1954. | Code civil, art. 1954, al. 3 | Aucune | idem |
+| « Le refus opposé sans justification fait tomber le plafond — c'est-à-dire transforme un litige borné en responsabilité illimitée » | **VÉRIFIÉ** | Aucun : conséquence pratique exacte, et rarement explicitée. | Code civil, art. 1953, al. 2 | Aucune | idem |
+
+**Synthèse P092** : 8 affirmations vérifiées, aucune erreur. **Note : 95/100.** La meilleure page de l'audit avec P079. Elle restitue les trois articles du dépôt hôtelier sans en omettre une seule branche — remise en mains propres, plafond de cent fois, plafond de cinquante fois pour les véhicules, force majeure, vice de la chose, animaux vivants — et convertit chaque règle en pratique concrète (reçu de dépôt, refus écrit et motivé).
+
+**Corrections prioritaires** : aucune.
+
+### 11.3 P093 — Restaurant — `/metiers/hotellerie-restauration/restaurant/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L233-4 du code rural et de la pêche maritime impose à certains établissements de restauration commerciale de compter dans leur effectif au moins une personne justifiant d'une formation en hygiène alimentaire adaptée à leur activité » | **VÉRIFIÉ** | Aucun : c'est une obligation d'effectif, et la page insiste correctement sur ce point. | Code rural et de la pêche maritime, art. L233-4 | Aucune | section « Une personne formée » |
+| « Le décret n° 2011-731 du 24 juin 2011 en précise le champ — restauration traditionnelle, cafétérias et libres-services, restauration de type rapide » | **VÉRIFIÉ** | Aucun : les trois secteurs sont ceux de l'article D233-11, issu de ce décret. | Décret n° 2011-731 du 24 juin 2011 ; code rural, art. D233-11 | Aucune | idem |
+| « l'obligation s'applique depuis le 1er octobre 2012 » | **VÉRIFIÉ** | Aucun : c'est la date d'entrée en vigueur fixée par le décret. | Décret n° 2011-731 du 24 juin 2011, art. 4 | Aucune | idem |
+| « La formation elle-même est encadrée : quatorze heures, dont des mises en situation pratiques en présentiel, selon le cahier des charges de l'arrêté du 12 février 2024, qui a remplacé l'arrêté du 5 octobre 2011 » | **VÉRIFIÉ** | Aucun : quatorze heures, deux heures de mise en situation par période de sept heures, abrogation de l'arrêté de 2011 — les trois points sont exacts. À signaler seulement : le Conseil d'État a annulé les articles 3 à 8 et l'annexe II de cet arrêté le 1er juillet 2025, sans toucher à la durée ni au contenu. | Arrêté du 12 février 2024, art. 2 ; Conseil d'État, 1er juillet 2025, n° 493547 | Aucune (mention facultative de la décision du Conseil d'État) | idem |
+| « Deux dispenses existent, prévues aux articles D233-11 à D233-13 : justifier d'au moins trois ans d'expérience comme gestionnaire ou exploitant d'une entreprise du secteur alimentaire, ou détenir un diplôme ou titre figurant sur la liste fixée par l'arrêté du 18 novembre 2024, délivré après le 1er janvier 2006 » | **À NUANCER** (FAIBLE) | Les deux dispenses et leurs conditions sont exactes, mais le renvoi par bloc englobe des articles qui ne les prévoient pas : D233-11 fixe le champ des établissements, et D233-12 a été réécrit par le décret n° 2025-922 du 6 septembre 2025 pour soumettre la dispensation de la formation à autorisation préfectorale. Un renvoi « D233-11 à D233-13 » ne permet donc pas au lecteur de trouver la dispense qu'il cherche. | Code rural, art. D233-11 à D233-13 ; décret n° 2025-922 du 6 septembre 2025 ; arrêté du 18 novembre 2024 | Citer précisément l'article qui prévoit chaque dispense, et non un intervalle. | idem |
+| « le règlement (CE) n° 852/2004 exige que le personnel manipulant des denrées dispose d'instructions ou d'une formation proportionnées à ses tâches » | **VÉRIFIÉ** | Aucun : l'annexe II, chapitre XII, impose cette obligation à tous les manipulateurs d'aliments. | Règlement (CE) n° 852/2004, annexe II, chap. XII | Aucune | idem |
+| « la personne formée répond à l'obligation nationale, mais elle ne dispense pas de former les autres — apprentis, extras, saisonniers, plongeurs » | **VÉRIFIÉ** | Aucun : c'est l'articulation exacte entre l'obligation française d'effectif et l'obligation européenne d'instructions pour tous. | Code rural, art. L233-4 ; règlement (CE) n° 852/2004 | Aucune | idem |
+| « Si la personne formée est la seule de l'effectif, son départ laisse l'obligation sans titulaire » | **VÉRIFIÉ** | Aucun : l'obligation porte sur l'établissement et se réapprécie à tout moment. | Code rural, art. L233-4 et D233-11 | Aucune | idem |
+
+**Synthèse P093** : 7 affirmations vérifiées, 1 à nuancer. **Note : 92/100.** La page la plus précise du site sur l'hygiène alimentaire : elle distingue l'obligation d'effectif de l'obligation de formation de tous, ce que presque aucune source commerciale ne fait, et donne la date d'application. Elle perd un point sur un renvoi par intervalle.
+
+**Corrections prioritaires** : remplacer « D233-11 à D233-13 » par le renvoi précis de chaque dispense.
+
+### 11.4 P094 — Organismes de formation — `/metiers/formation/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L6316-1 du code du travail vise les prestataires d'actions concourant au développement des compétences lorsqu'ils sont financés par un opérateur de compétences, par l'État, par les régions, par la Caisse des dépôts et consignations, par France Travail ou par une institution mentionnée à l'article L5214-1 : ils doivent être certifiés » | **VÉRIFIÉ** | Aucun : la liste des financeurs est celle de l'article. | Code du travail, art. L6316-1 | Aucune | section « La certification qualité » |
+| Les sept critères de l'article R6316-1 : information du public, identification des objectifs et adaptation aux publics, adaptation de l'accueil et du suivi, adéquation des moyens pédagogiques et d'encadrement, qualification des personnels, inscription dans l'environnement professionnel, recueil des appréciations et réclamations | **VÉRIFIÉ** | Aucun : les sept critères sont énumérés dans l'ordre et sans altération. | Code du travail, art. R6316-1 ; décret n° 2019-564 du 6 juin 2019 | Aucune | idem |
+| « La certification est délivrée pour une durée de trois ans (article R6316-2), et elle peut être suspendue ou retirée » | **VÉRIFIÉ** | Aucun. | Code du travail, art. R6316-2 | Aucune | idem |
+| « La certification est délivrée par un organisme certificateur accrédité ou par une instance de labellisation reconnue par France compétences » | **VÉRIFIÉ** | Aucun : c'est le mécanisme du référencement national (Qualiopi). | Code du travail, art. L6316-1 et R6316-2 | Aucune | idem |
+| « une prestation non financée par les tiers visés ne relève pas de cette obligation — ce qui ne dispense ni du droit de la consommation, ni de la responsabilité contractuelle » | **VÉRIFIÉ** | Aucun : le champ est conditionné au financement, et la page évite d'en déduire une absence d'obligations. | Code du travail, art. L6316-1 | Aucune | idem |
+| « la certification atteste d'un processus, jamais d'un résultat. Elle n'indique ni qu'un stagiaire a appris, ni qu'un dommage survenu pendant la formation sera couvert » | **VÉRIFIÉ** | Aucun : distinction juste entre qualité certifiée et couverture d'assurance, qui est le cœur du sujet. | — (analyse) | Aucune | idem |
+
+**Synthèse P094** : 6 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page remarquablement exacte sur un dispositif technique (Qualiopi) que beaucoup de sites décrivent de travers, notamment en présentant la certification comme obligatoire pour toute formation. Ici, la condition de financement est posée d'emblée, et répétée en FAQ.
+
+**Corrections prioritaires** : aucune.
+
+### 11.5 P095 — Associations — `/metiers/associations/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L321-1 du code du sport est net : les associations, les sociétés et les fédérations sportives souscrivent, pour l'exercice de leur activité, des garanties d'assurance couvrant leur responsabilité civile, celle de leurs préposés salariés ou bénévoles et celle des pratiquants » | **VÉRIFIÉ** | Aucun : les trois têtes de couverture sont celles du texte. | Code du sport, art. L321-1 | Aucune | section « Sport : ce qui est obligatoire » |
+| « Les licenciés et les pratiquants sont considérés comme des tiers entre eux, et ces garanties couvrent également les arbitres et juges » | **VÉRIFIÉ** | Aucun. | Code du sport, art. L321-1, al. 2 et 3 | Aucune | idem |
+| « le fait, pour le responsable d'une association sportive, de ne pas souscrire ces garanties est pénalement sanctionné (article L321-2) » | **VÉRIFIÉ** | Aucun : la page ne chiffre pas la peine, ce qui évite une erreur de barème (six mois et 7 500 €). | Code du sport, art. L321-2 | Aucune | idem |
+| « L'article L321-3-1 protège les pratiquants : ils ne peuvent être tenus pour responsables des dommages matériels causés à un autre pratiquant par le fait d'une chose sous leur garde, à l'occasion d'une manifestation sportive ou d'un entraînement sur un lieu réservé à cette pratique » | **VÉRIFIÉ** | Aucun : les trois conditions cumulatives du texte — chose sous la garde, pratique sportive, lieu réservé — sont toutes présentes. | Code du sport, art. L321-3-1 | Aucune | idem |
+| « L'article L321-7 soumet l'exploitation d'un établissement d'activités physiques et sportives à la souscription d'un contrat couvrant la responsabilité civile de l'exploitant, des enseignants et des personnes admises dans l'établissement » | **VÉRIFIÉ** | Aucun : l'article vise l'établissement mentionné à l'article L322-2, l'exploitant, les enseignants de l'article L212-1, les préposés et les personnes admises. | Code du sport, art. L321-7 | Aucune | idem |
+| « informer les adhérents de l'intérêt d'un contrat d'assurance de personnes couvrant les dommages corporels (article L321-4) » | **VÉRIFIÉ** | Aucun. Depuis 2024, l'article impose aussi d'informer sur les garanties d'accompagnement juridique et psychologique des victimes de violences : omission sans conséquence pour le lecteur visé. | Code du sport, art. L321-4 | Aucune | idem |
+| « pour les fédérations agréées, la possibilité de conclure des contrats collectifs au bénéfice des associations affiliées et de leurs licenciés (article L321-5) » | **VÉRIFIÉ** | Aucun : c'est l'objet exact de l'article. | Code du sport, art. L321-5 | Aucune | idem |
+| « Pour une association culturelle, sociale, de parents d'élèves ou de quartier, aucune obligation générale équivalente n'existe […] L'absence d'obligation légale n'est pas l'absence de risque ; c'est simplement l'absence de plancher imposé » | **VÉRIFIÉ** | Aucun, et c'est le passage le plus utile de la page : il refuse de généraliser une obligation sectorielle à toutes les associations, dans les deux sens. | Code du sport, art. L321-1 et L321-7 ; à défaut de texte général | Aucune | idem et FAQ |
+
+**Synthèse P095** : 8 affirmations vérifiées, aucune erreur. **Note : 94/100.** La page applique exactement le garde-fou que cet audit vérifie partout ailleurs : ne pas étendre une obligation d'un secteur à tous. Elle donne six articles du code du sport, tous justes, et conclut par une formule qui devrait figurer sur beaucoup d'autres pages du site — « l'absence d'obligation légale n'est pas l'absence de risque ».
+
+**Corrections prioritaires** : aucune.
+
+### 11.6 P096 — Services, conseil et numérique (page pivot) — `/metiers/services-conseil/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « Une information déterminante tue ou minimisée avant la signature — Proposition, échanges écrits, compte rendu de cadrage (1112-1) » | **VÉRIFIÉ** | Aucun : l'article 1112-1 vise l'information dont l'importance est déterminante pour le consentement. | Code civil, art. 1112-1 | Aucune | tableau des trois terrains |
+| « Inexécution ou retard, sans force majeure — Lettre de mission, livrables, calendrier, échanges datés (1231-1) » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1231-1 | Aucune | idem |
+| « Accès à des données personnelles sans contrat ni mesures — Contrat de sous-traitance, instructions, mesures de sécurité (RGPD, 28 et 32) » | **VÉRIFIÉ** | Aucun : les deux articles sont ceux qui encadrent le sous-traitant et la sécurité. | RGPD, art. 28 et 32 | Aucune | idem |
+| « elle ne se déclenche pas parce qu'on a "touché au numérique", mais parce qu'on a traité des données personnelles pour le compte d'un client — ce qui suppose un contrat écrit et des instructions documentées » | **VÉRIFIÉ** | Aucun : c'est le critère exact du sous-traitant, et il est ici expliqué mieux que dans beaucoup de contrats. | RGPD, art. 4, 5° et 28 | Aucune | idem |
+| « Un prestataire peut accéder à un serveur, à une base ou à une messagerie sans traiter de données pour le compte de son client : il effectue une prestation technique, sous la responsabilité du client » | **VÉRIFIÉ** | Aucun : la distinction accès technique / traitement pour compte est correctement posée et nuancée. | RGPD, art. 28 | Aucune | section « Accéder à un système » |
+| « Un accès compromis, une sauvegarde absente, un fichier laissé sur un ordinateur portable : dans les heures qui suivent, ce ne sont pas les compétences techniques qui sont examinées, mais les documents » (et notification CNIL de 72 h) | **VÉRIFIÉ** | Aucun : le délai de 72 heures de l'article 33 est correctement rattaché à la violation de données personnelles. | RGPD, art. 33 | Aucune | FAQ |
+
+**Synthèse P096** : 6 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page pivot la plus juridiquement utile du lot : elle enseigne à un prestataire la différence entre intervenir sur un système et traiter des données pour un client, ce qui est la question que posent tous les contrats de sous-traitance mal rédigés.
+
+**Corrections prioritaires** : aucune.
+
+### 11.7 P097 — Consultant — `/metiers/services-conseil/consultant/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 1231-1 du code civil condamne le débiteur au paiement de dommages et intérêts, soit à raison de l'inexécution de l'obligation, soit à raison du retard dans l'exécution, s'il ne justifie pas que l'exécution a été empêchée par la force majeure » | **VÉRIFIÉ** | Aucun : texte exact. | Code civil, art. 1231-1 | Aucune | section « La lettre de mission » |
+| « L'article 1112-1 du code civil impose à celle des parties qui connaît une information dont l'importance est déterminante pour le consentement de l'autre de l'informer, dès lors que cette dernière l'ignore légitimement ou lui fait confiance » | **VÉRIFIÉ** | Aucun. | Code civil, art. 1112-1 | Aucune | section « Ce que le client doit vous dire » |
+| « Ont une importance déterminante les informations qui ont un lien direct et nécessaire avec le contenu du contrat » (mention en source) | **VÉRIFIÉ** | Aucun : c'est la définition de l'article 1112-1, alinéa 3. | Code civil, art. 1112-1, al. 3 | Aucune | sources |
+| « La lettre de mission n'est donc pas un document commercial : c'est la pièce qui fixe l'étendue de son engagement et, par conséquent, la limite de sa responsabilité » | **VÉRIFIÉ** | Aucun : conséquence juste du régime contractuel, énoncée sans exagération. | Code civil, art. 1103 et 1231-1 | Aucune | idem |
+| « un consultant ne garantit pas une levée de fonds, une certification, ni un gain de performance ; s'il le laisse entendre, l'engagement change de nature » | **VÉRIFIÉ** | Aucun : la distinction obligation de moyens / obligation de résultat est correctement maniée, sans être nommée à tort. | Code civil, art. 1231-1 | Aucune | idem |
+
+**Synthèse P097** : 5 affirmations vérifiées, aucune erreur. **Note : 92/100.** Page courte et juste, qui répond à la seule question que se pose un consultant face à son assureur — qu'a-t-il promis, et par écrit ? Le passage sur la mission ouverte (« accompagnement global ») est le plus utile du lot.
+
+**Corrections prioritaires** : aucune.
+
+### 11.8 P098 — Agence de communication — `/metiers/services-conseil/agence-communication/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « La loi n° 2023-451 du 9 juin 2023 définit l'influence commerciale par voie électronique : personnes physiques ou morales qui, à titre onéreux, mobilisent leur notoriété auprès de leur audience pour promouvoir, directement ou indirectement, des biens, des services ou une cause » | **VÉRIFIÉ** | Aucun : définition de l'article 1er, dans sa rédaction issue de l'ordonnance n° 2024-978. | Loi n° 2023-451 du 9 juin 2023, art. 1er | Aucune | section « Influence commerciale » |
+| « Son article 8 impose que le contrat passé entre l'influenceur et l'agent d'influenceur ou l'annonceur soit, sous peine de nullité, rédigé par écrit » | **VÉRIFIÉ** | Aucun. | Loi n° 2023-451, art. 8, I | Aucune | idem |
+| « Les mentions sont limitatives et précises : identité des parties, coordonnées postales et électroniques, pays de résidence fiscale ; nature des missions ; rémunération et avantages en nature ; droits et obligations, notamment de propriété intellectuelle ; soumission au droit français » | **VÉRIFIÉ** | Aucun : les cinq séries de mentions correspondent aux 1° à 5° de l'article 8. | Loi n° 2023-451, art. 8, I, 1° à 5° | Aucune | idem |
+| « Une dispense d'écrit est prévue lorsque la rémunération ou la valeur cumulée des avantages reste inférieure à un montant fixé par décret » | **VÉRIFIÉ** | Aucun : l'article 8, II, renvoie à un décret en Conseil d'État. La page ne chiffre pas le seuil, ce qui est prudent — il a été fixé à 1 000 € HT par le décret n° 2025-1137, applicable depuis le 1er janvier 2026. | Loi n° 2023-451, art. 8, II ; décret n° 2025-1137 du 28 novembre 2025 | Aucune (le seuil peut être ajouté) | idem |
+| « l'annonceur, son mandataire et l'influenceur — et, le cas échéant, son agent — sont solidairement responsables des dommages causés aux tiers dans l'exécution du contrat d'influence » | **VÉRIFIÉ** | Aucun : c'est l'article 8, III, et la page en tire la bonne conséquence — être solidaire n'est pas être couvert. | Loi n° 2023-451, art. 8, III | Aucune | idem |
+| « L'article 5 impose une indication claire, lisible et compréhensible de l'intention commerciale. Son absence est qualifiée de pratique commerciale trompeuse au sens de l'article L121-3 du code de la consommation » | **VÉRIFIÉ** | Aucun : l'article 5 vise expressément la pratique commerciale trompeuse par omission. | Loi n° 2023-451, art. 5 ; code de la consommation, art. L121-3 | Aucune | section « Ce que la loi impose de mentionner » |
+| « Les interdictions de l'article 4. Certaines promotions sont interdites, notamment les actes esthétiques à risque, les produits de nicotine, certains produits financiers et crypto-actifs » | **VÉRIFIÉ** | Aucun : l'article 4 vise les actes à visée esthétique de l'article L1151-2 du code de la santé publique, les produits de nicotine et, au V, les produits financiers et crypto-actifs. | Loi n° 2023-451, art. 4 | Aucune | idem |
+| « L'article 9 impose aux influenceurs non établis dans l'Union européenne, l'EEE ou la Suisse de désigner un représentant et de souscrire une assurance de responsabilité civile professionnelle auprès d'un assureur établi dans l'Union. Aucune obligation équivalente ne pèse sur une agence française du seul fait de son activité » | **VÉRIFIÉ** | Aucun : les deux obligations sont celles de l'article 9, I et II, et la page refuse explicitement d'en étendre une à une agence française. | Loi n° 2023-451, art. 9 | Aucune | idem et FAQ |
+
+**Synthèse P098** : 8 affirmations vérifiées, aucune erreur. **Note : 93/100.** La page la plus inattendue du lot : un site d'assurance qui produit une analyse exacte d'une loi de 2023 sur l'influence, article par article, en distinguant l'obligation d'écrit, la mention commerciale, les interdictions et la seule obligation d'assurance du texte. Elle refuse aussi de transformer une solidarité légale en couverture.
+
+**Corrections prioritaires** : aucune.
+
+### 11.9 P099 — Freelance informatique — `/metiers/services-conseil/freelance-informatique/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article 28 du RGPD […] le traitement est encadré par un contrat ou un autre acte juridique qui précise l'objet et la durée du traitement, la nature et la finalité, le type de données personnelles, les catégories de personnes concernées, ainsi que les obligations et droits du responsable » | **VÉRIFIÉ** | Aucun : c'est l'énumération de l'article 28, paragraphe 3. | RGPD, art. 28, § 3 | Aucune | section « Données d'un client » |
+| « Ce contrat doit prévoir, au minimum, que le prestataire ne traite les données que sur instruction documentée du responsable, garantit la confidentialité des personnes habilitées, prend les mesures de l'article 32, assiste le responsable […] supprime ou restitue les données au terme de la prestation, met à disposition les informations nécessaires et permet des audits » | **VÉRIFIÉ** | Aucun : les obligations a) à h) du paragraphe 3 sont toutes présentes. | RGPD, art. 28, § 3, a à h | Aucune | idem |
+| « Il ne peut pas recourir à un autre sous-traitant sans autorisation écrite préalable » | **VÉRIFIÉ** | Aucun : article 28, paragraphe 2. | RGPD, art. 28, § 2 | Aucune | idem |
+| « L'article 32 ajoute le contenu technique : pseudonymisation et chiffrement, capacité à assurer la confidentialité, l'intégrité, la disponibilité et la résilience des systèmes, moyens de rétablir la disponibilité après un incident et procédure de test et d'évaluation réguliers » | **VÉRIFIÉ** | Aucun : ce sont les quatre branches du paragraphe 1. | RGPD, art. 32, § 1 | Aucune | idem |
+| « le délai de soixante-douze heures de notification d'une violation incombe au responsable de traitement (article 33), pas au prestataire. Le freelance doit notifier l'incident à son client sans délai injustifié » | **VÉRIFIÉ** | Aucun, et c'est une distinction rarement faite : l'article 33, paragraphe 2, impose au sous-traitant de notifier « dans les meilleurs délais ». | RGPD, art. 33, § 1 et 2 | Aucune | idem |
+| « Une RC professionnelle couvre-t-elle un incident cyber ? Pas nécessairement » | **VÉRIFIÉ** | Aucun : réponse prudente, conforme à la pratique des garanties distinctes. | Conditions du contrat | Aucune | FAQ |
+
+**Synthèse P099** : 6 affirmations vérifiées, aucune erreur. **Note : 93/100.** Page courte, sans emphase, et exacte sur les trois articles du RGPD qui structurent la relation entre un freelance et son client. Le point sur la chaîne de notification — 72 heures pour le client, « meilleurs délais » pour le prestataire — est l'apport le plus concret du lot.
+
+**Corrections prioritaires** : aucune.
+
+### 11.10 P100 — E-commerce — `/metiers/e-commerce/`
+
+| Information publiée | Statut | Problème | Source officielle | Correction proposée | Texte concerné |
+|---|---|---|---|---|---|
+| « L'article L221-5 impose […] de fournir au consommateur, de manière lisible et compréhensible : les caractéristiques essentielles du bien ou du service ; le prix ; la date ou le délai d'exécution ; l'identité et les coordonnées postales, téléphoniques et électroniques, les modalités de résiliation, les modes de règlement des litiges […] » | **VÉRIFIÉ** | Aucun : la liste correspond aux 1° à 10° de l'article, y compris les « modalités de résiliation » du 4°. | Code de la consommation, art. L221-5, I | Aucune | section « Ce qu'une boutique doit afficher » |
+| « L'article L221-13 ajoute l'étape d'après : la confirmation du contrat sur support durable, dans un délai raisonnable et au plus tard à la livraison ou avant le début de l'exécution, reprenant les informations précontractuelles » | **VÉRIFIÉ** | Aucun. | Code de la consommation, art. L221-13 | Aucune | idem |
+| « Quatorze jours, sans motivation ; pour une prestation de services, à compter de la conclusion du contrat — L221-18 » | **VÉRIFIÉ** | Aucun : le point de départ diffère bien selon qu'il s'agit d'un bien ou d'un service. | Code de la consommation, art. L221-18 | Aucune | tableau des exceptions |
+| « Information manquante : délai prolongé de douze mois ; si l'information arrive pendant cette période, quatorze jours à compter de sa réception — L221-20 » | **VÉRIFIÉ** | Aucun. | Code de la consommation, art. L221-20 | Aucune | idem |
+| « Service pleinement exécuté : pas de rétractation si l'exécution a commencé avec l'accord exprès du client et sa reconnaissance de la perte du droit — L221-28, 1° » | **VÉRIFIÉ** | Aucun : les deux consentements distincts sont exigés par le texte. | Code de la consommation, art. L221-28, 1° | Aucune | idem |
+| « Bien personnalisé : pas de rétractation pour un bien confectionné selon les spécifications du client ou nettement personnalisé — L221-28, 3° » | **VÉRIFIÉ** | Aucun. | Code de la consommation, art. L221-28, 3° | Aucune | idem |
+| « Bien descellé : pas de rétractation pour un bien descellé après livraison qui ne peut être renvoyé pour des raisons d'hygiène ou de santé, ni pour un logiciel ou un enregistrement descellé — L221-28, 5° et 9° » | **VÉRIFIÉ** | Aucun : le 5° vise l'hygiène et la santé, le 9° les enregistrements audio ou vidéo et les logiciels descellés. | Code de la consommation, art. L221-28, 5° et 9° | Aucune | idem |
+| « Contenu numérique : pas de rétractation si l'exécution a commencé avant la fin du délai, avec accord exprès et reconnaissance de la perte du droit — L221-28, 13° » | **VÉRIFIÉ** | Aucun. | Code de la consommation, art. L221-28, 13° | Aucune | idem |
+
+**Synthèse P100** : 8 affirmations vérifiées, aucune erreur. **Note : 94/100.** Page la plus opérationnelle du lot commerces : le tableau des exceptions de rétractation associe chaque situation à son numéro de 1° à 13°, ce qui est rare, et la page insiste sur le point que les boutiques oublient — informer, avant la commande, lorsque le droit ne s'applique pas.
+
+**Corrections prioritaires** : aucune.
+
+### 11.11 Tableau récapitulatif des anomalies du lot 10
+
+| # | Page(s) | Anomalie | Statut | Priorité |
+|---|---|---|---|---|
+| A80 | P093 | Renvoi par intervalle « D233-11 à D233-13 » pour les dispenses de formation, alors que D233-11 fixe le champ des établissements et que D233-12 a été réécrit par le décret n° 2025-922 pour soumettre la dispensation à autorisation préfectorale | À NUANCER | FAIBLE |
+| A81 | P091 | « Un signalement suffit à déclencher un contrôle et, parfois, une fermeture » : enchaînement présenté comme automatique, sans base textuelle identifiable | NON VÉRIFIABLE | FAIBLE |
+
+### 11.12 Formulations corrigées prêtes à intégrer
+
+1. **P091** — « Le fait, pour un débitant de boissons, de donner à boire à une personne manifestement ivre — ou de la recevoir dans l'établissement — est puni de l'amende prévue pour les contraventions de la quatrième classe (article R3353-2 du code de la santé publique). »
+2. **P091** — « Un signalement peut déclencher un contrôle ; une fermeture éventuelle relève ensuite d'une décision préfectorale motivée. »
+3. **P093** — « Deux dispenses existent : justifier d'au moins trois ans d'expérience comme gestionnaire ou exploitant d'une entreprise du secteur alimentaire, ou détenir un diplôme ou titre figurant sur la liste fixée par l'arrêté du 18 novembre 2024 et délivré après le 1er janvier 2006. »
+4. **P098** — « Une dispense d'écrit est prévue lorsque la rémunération ou la valeur cumulée des avantages reste inférieure à un montant fixé par décret, porté à 1 000 € hors taxes par le décret du 28 novembre 2025. »
+
+### 11.13 Sources officielles consultées pour ce lot
+
+| Source | Objet de la vérification | Référence / URL | Date |
+|---|---|---|---|
+| Code civil, art. 1952, 1953 et 1954 | Dépôt nécessaire hôtelier : remise en mains propres, plafonds de cent et cinquante fois le prix de location, force majeure, vice de la chose, animaux vivants | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000006136400 | version en vigueur (1953 modifié par la loi n° 2009-526 du 12 mai 2009) |
+| Code civil, art. 1112-1 et 1231-1 | Devoir d'information précontractuelle et responsabilité pour inexécution ou retard | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code civil, art. 1240 | Responsabilité délictuelle de droit commun | https://www.legifrance.gouv.fr (Code civil) | 17/12/2026 |
+| Code rural et de la pêche maritime, art. L233-4 et D233-11 à D233-13 | Obligation de formation en hygiène alimentaire : effectif, secteurs concernés, dispenses | https://www.legifrance.gouv.fr (code rural) | 17/12/2026 |
+| Décret n° 2011-731 du 24 juin 2011 | Champ de l'obligation, entrée en vigueur au 1er octobre 2012, conditions des organismes de formation | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024266465 | JORF du 26/06/2011 |
+| Arrêté du 12 février 2024 (NOR AGRG2401551A) | Cahier des charges de la formation hygiène alimentaire : quatorze heures, deux heures de mise en situation par sept heures, abrogation de l'arrêté du 5 octobre 2011 | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049171606 ; JORF n° 0043 du 21/02/2024 | en vigueur depuis le 22/02/2024 |
+| Conseil d'État, 1er juillet 2025, n° 493547 | Annulation des articles 3 à 8 et de l'annexe II de l'arrêté du 12 février 2024, durée et contenu maintenus | https://www.legifrance.gouv.fr (jurisprudence administrative) | 01/07/2025 |
+| Décret n° 2025-922 du 6 septembre 2025 | Soumission de la dispensation de la formation à autorisation préfectorale (réécriture de l'article D233-12) | https://www.legifrance.gouv.fr | 06/09/2025 |
+| Arrêté du 18 novembre 2024 | Liste des diplômes et titres dispensant de la formation en hygiène alimentaire | https://www.legifrance.gouv.fr | 17/12/2026 |
+| Règlement (CE) n° 852/2004, annexe II, chap. XII, art. 5 et 6 | Instructions ou formation des manipulateurs d'aliments, procédures HACCP, enregistrement des établissements | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0852 | version consolidée |
+| Code du travail, art. L6316-1, L6316-3, R6316-1 et R6316-2 ; décret n° 2019-564 du 6 juin 2019 | Certification qualité des prestataires d'actions concourant au développement des compétences : champ du financement, sept critères, durée de trois ans | https://www.legifrance.gouv.fr (code du travail) | 17/12/2026 |
+| Code du sport, art. L321-1, L321-2, L321-3-1, L321-4, L321-5 et L321-7 | Obligation d'assurance des associations et fédérations sportives, responsabilité des pratiquants, établissements d'activités physiques et sportives | https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071318/LEGISCTA000006151574 | 17/12/2026 |
+| Code de la santé publique, art. R3353-2 ; code pénal, art. 131-13, 4° | Service de boissons à une personne manifestement ivre : contravention de quatrième classe | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006912209 | en vigueur depuis le 27/05/2003 |
+| Loi n° 2023-451 du 9 juin 2023, art. 1er, 4, 5, 8 et 9 | Influence commerciale : définition, interdictions de promotion, mention de l'intention commerciale, contrat écrit et solidarité, représentation et assurance des influenceurs établis hors UE | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047663185 | modifiée par l'ordonnance n° 2024-978 du 06/11/2024 |
+| Décret n° 2025-1137 du 28 novembre 2025 | Seuil de dispense d'écrit du contrat d'influence : 1 000 € HT, applicable au 1er janvier 2026 | https://www.legifrance.gouv.fr | 28/11/2025 |
+| Code de la consommation, art. L121-3 | Pratique commerciale trompeuse par omission | https://www.legifrance.gouv.fr (code de la consommation) | 17/12/2026 |
+| RGPD, art. 4, 5°, 28, 32 et 33 | Sous-traitant, contenu du contrat, sécurité du traitement, notification des violations (72 heures) | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679 | version consolidée |
+| Code de la consommation, art. L221-5, L221-13, L221-18, L221-20 et L221-28 | Information précontractuelle à distance, confirmation sur support durable, délai de rétractation et exceptions (1°, 3°, 5°, 9°, 13°) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563141 | L221-5 modifié par l'ordonnance n° 2026-2 du 05/01/2026, en vigueur au 19/06/2026 |
+
+### 11.14 Ce que le lot révèle
+
+1. **Le meilleur score de page de l'audit revient au dépôt hôtelier.** P092 obtient 95/100, à égalité avec P079. Elle restitue un article du Code civil de 1804 dans ses six branches — remise en mains propres, plafond de cent fois, plafond de cinquante fois, force majeure, vice de la chose, animaux vivants — sans en oublier une seule, et convertit chaque règle en geste : un reçu de dépôt, un refus écrit et motivé. C'est le type de page qui protège réellement son lecteur.
+2. **Les pages savent refuser de généraliser.** P095 aurait pu écrire « les associations doivent s'assurer » ; elle écrit l'inverse, en distinguant le sport du reste et en concluant que l'absence d'obligation n'est pas l'absence de risque. P098 refuse d'étendre à une agence française l'obligation d'assurance que l'article 9 impose aux seuls influenceurs établis hors Union européenne. P094 conditionne Qualiopi au financement par les tiers visés, là où la plupart des pages du web la présentent comme obligatoire pour toute formation. Ce réflexe est la qualité la plus constante du site, et le lot 10 en donne trois exemples nets.
+3. **Les régimes spéciaux sont maniés avec précision.** Le lot 10 touche cinq codes différents. Aucun article n'est attribué au mauvais code — contrairement au lot 09, où le renvoi L241-1 errait sur quatre pages. Les numéros de 1° à 13° de l'article L221-28, les sept critères du R6316-1, les obligations a) à h) de l'article 28 du RGPD sont tous exacts.
+4. **Une seule imprécision de renvoi, et elle est de forme.** P093 renvoie « aux articles D233-11 à D233-13 » pour les dispenses, alors que cet intervalle contient le champ des établissements et l'autorisation des organismes. C'est le type de renvoi qui ne se voit pas à la lecture et qui fait perdre du temps à celui qui vérifie.
+5. **Un motif du lot 07 réapparaît, une seule fois.** P091 décrit une pratique administrative (« un signalement suffit à déclencher un contrôle et, parfois, une fermeture ») comme un enchaînement automatique. C'est la catégorie NON VÉRIFIABLE « par absence » du lot 07 : non pas une erreur, mais une affirmation qu'aucun texte ne porte et qu'un lecteur pourrait prendre pour une règle.
+
+### 11.15 Synthèse du lot 10
+
+**Périmètre contrôlé** : 10 pages, 70 affirmations vérifiables isolées.
+
+| Statut | Nombre | Part |
+|---|---|---|
+| VÉRIFIÉ | 68 | 97 % |
+| PARTIELLEMENT EXACT | 0 | — |
+| INCORRECT | 0 | — |
+| OBSOLÈTE | 0 | — |
+| À NUANCER | 1 | 1 % |
+| NON VÉRIFIABLE | 1 | 1 % |
+
+**Note moyenne du lot : 92,7/100** (P092 95 · P095 94 · P100 94 · P094 93 · P096 93 · P098 93 · P099 93 · P093 92 · P097 92 · P091 88).
+
+**Ce que ce lot change dans la lecture du site** : c'est le lot le plus propre de l'audit après le lot 06 (92,9/100), et le seul où aucune affirmation n'est fausse sur cinq codes différents. Il confirme que la fiabilité du site dépend d'un facteur unique — la présence ou non d'un texte opposable derrière la phrase. Quand la page cite un article et s'y tient, elle est exacte ; quand elle décrit une pratique, elle dérive.
+
+**Corrections à valider en priorité**
+
+| Rang | Page(s) | Correction | Effet attendu |
+|---|---|---|---|
+| 1 | P091 | Citer l'article R3353-2 du code de la santé publique pour le service à une personne ivre | Remplace une formulation floue par l'infraction réelle |
+| 2 | P093 | Remplacer le renvoi « D233-11 à D233-13 » par l'article de chaque dispense | Rend le renvoi utilisable |
+| 3 | P091 | Nuancer l'effet d'un signalement sur un contrôle ou une fermeture | Supprime une affirmation invérifiable |
+| 4 | P098 | Ajouter le seuil de 1 000 € HT du décret du 28 novembre 2025 | Complète une dispense sans en donner la mesure |
+
+**Cumul après dix lots** : 100 pages sur 111 (90 %), **656 affirmations** contrôlées, note moyenne provisoire **88,0/100**.
+
+**Suite** : lot 11 — P101 à P111 (santé et professions libérales, immobilier, transport et logistique, agriculture, industrie, pages résiduelles). Ce sera le dernier lot de l'audit. Aucune modification n'a été apportée au site.
