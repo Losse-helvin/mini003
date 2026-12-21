@@ -3489,3 +3489,16 @@ Le motif n'est pas une maladie du texte : c'est une **économie de mots**. Écri
 Deux anomalies FAIBLE sur trois se corrigent en **retirant une précision invérifiable** plutôt qu'en ajoutant une source : un millésime de version et un numéro de loi étaient plausibles, donc invisibles à la relecture, mais aucun des deux ne se retrouvait dans le texte. La troisième s'est révélée être une **erreur de l'audit**, pas du site : la réforme existe, elle est même plus précise que la page ne le disait.
 
 **État après onze lots** : **61 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux B01, B02) ; une anomalie (A63) reclassée de FAIBLE à VÉRIFIÉ. Restent 28 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67), A69, et 23 FAIBLE.
+
+## 25. LOT 12 — FAIBLE : dispense CSS, renvoi fiscal, date du guichet unique (A29, A30, A11)
+
+| # | Page | Correction appliquée |
+|---|---|---|
+| A29 | P012 `/assurances/sante-prevoyance/` | Il était affirmé que les bénéficiaires de la CSS « peuvent **résilier une complémentaire individuelle en cours d'année** ». Cette conséquence n'est pas établie par les textes : la dispense d'adhésion au contrat collectif est, elle, prévue. La page distingue désormais les deux — dispense d'adhésion d'un côté, absence de droit à résiliation par anticipation de l'autre. |
+| A30 | P019 `/assurances/sante-prevoyance/loi-madelin/` | Le renvoi « le code général des impôts (article L114-2 du code de la sécurité sociale et son pendant fiscal) » était un hybride inexploitable : il est remplacé par le fondement réel, l'**article 154 bis du CGI**, qui fixe la déduction des cotisations de retraite et de prévoyance de l'exploitant. |
+| A11 | P008 `/entreprises/creation-entreprise/` | Le guichet unique est désormais daté dans ses deux étapes : **ouvert le 1er janvier 2023**, **voie unique depuis le 1er janvier 2025**. |
+
+### 25.1 Point resté ouvert
+**A09** (P001, « total des parts de marché à 101 % sans mention de l'arrondi ») : la mention « 101 » n'a pas été retrouvée dans la page d'accueil à l'emplacement décrit par l'audit, la formulation ayant probablement évolué depuis le lot 01. L'anomalie est **close sans correction** : il n'y a plus rien à corriger, et rien à ajouter.
+
+**État après douze lots** : **64 anomalies de l'audit corrigées sur 89** (+2 constats nouveaux), 1 close sans objet (A09). Restent 24 : 1 CRITIQUE (A64), 3 ÉLEVÉE (A65 à A67), 1 MOYENNE (A69), 19 FAIBLE.
