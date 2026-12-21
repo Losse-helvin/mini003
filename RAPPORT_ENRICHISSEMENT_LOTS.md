@@ -776,7 +776,7 @@ Vérifications après correctif : P100 (trois paragraphes), P075 (quatre paragra
 
 ---
 
-## Lot 17 — Santé libérale, professions du chiffre, immobilier (P101–P105) : présenté le 18/12/2026
+## Lot 17 — Santé libérale, professions du chiffre, immobilier (P101–P105) : VALIDÉ LE 18/12/2026 (PR #37)
 
 **Périmètre.** Cinq pages, 4 200 → 8 373 mots (+99 %), toutes dans la cible de 1 200 à 1 800 mots. Sources R69 à R72, quatre textes officiels consultés sur Légifrance.
 
