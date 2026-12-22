@@ -3586,5 +3586,8 @@ Le classeur `www.comparateurpro.fr/site-assurances` (onglet *Suivi*) porte 111 U
 - **0 bloc JSON-LD invalide**, aucune URL modifiée, aucune information supprimée.
 - 111 fichiers touchés (en-tête), 1 fichier pour les textes, 1 feuille de style (règle d'en-tête et d'ancrage seulement).
 
+### 29.4 Encadrés réellement encadrés (PR #55)
+La première passe avait raccourci les textes mais laissait une liste éditoriale sans cadre. Deuxième passe, **CSS seul** : chaque lien de niveau 2 devient un encadré (bordure 1 px, rayon 2 px, padding interne, état de survol et de focus visible), titres ramenés à `clamp(1.18rem, 1.7vw, 1.5rem)`, décalages `nth-child` supprimés. Vérifié au navigateur en 1280 px et 430 px : en-tête collant à `top: 0` (93 px de haut) après 900 px de défilement, CTA « Devis » avec `aria-label`.
+
 ### 29.3 Retour au classeur
 La cellule G2 (validation) passe de « À corriger » à « **À valider** » : la correction est faite, la validation reste à Marie. La cellule H2 conserve **le commentaire d'origine intact**, suivi d'une ligne de traitement datée.
