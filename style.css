@@ -991,24 +991,31 @@ h3 {
 
 .home-page .home-univers-nav li {
   max-width: 39rem;
-  padding: 0.85rem 0 1.2rem;
+  margin: 0 0 0.85rem;
+  padding: 1.15rem 1.45rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: transparent;
+  transition: border-color 160ms ease, background-color 160ms ease;
 }
 
-.home-page .home-univers-nav li:nth-child(2) {
-  margin-left: 9%;
+.home-page .home-univers-nav li:last-child {
+  margin-bottom: 0;
 }
 
-.home-page .home-univers-nav li:nth-child(3) {
-  margin-left: 18%;
+.home-page .home-univers-nav li:hover,
+.home-page .home-univers-nav li:focus-within {
+  border-color: var(--ink-soft);
+  background: rgba(16, 24, 20, 0.03);
 }
 
 .home-page .home-univers-nav h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.6rem, 2.7vw, 2.55rem);
+  font-size: clamp(1.18rem, 1.7vw, 1.5rem);
   font-weight: 520;
-  letter-spacing: -0.025em;
-  line-height: 1.14;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 .home-page .home-univers-nav a {
@@ -1497,11 +1504,11 @@ h3 {
   .home-page .home-univers-nav li:nth-child(3) {
     max-width: none;
     margin-left: 0;
-    padding: 0.8rem 0 1rem;
+    padding: 1rem 1.15rem 1.1rem;
   }
 
   .home-page .home-univers-nav h3 {
-    font-size: 1.8rem;
+    font-size: 1.2rem;
   }
 
   .home-page .home-needs-list {
