@@ -479,9 +479,16 @@ h3 {
 
 /* Shared navigation, with the browser's own disclosure marker. */
 .site-header {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 30;
   background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+/* L'en-tête reste visible : les ancres ne doivent pas passer dessous. */
+[id] {
+  scroll-margin-top: 6.5rem;
 }
 
 .header-inner {
