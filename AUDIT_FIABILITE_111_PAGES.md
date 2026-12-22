@@ -3566,3 +3566,25 @@ Les deux pages publiques de l'éditeur ont été ouvertes et lues : `comparateur
 - **A74** (accessibilité) : aucun état de conformité n'est publié par l'éditeur.
 
 **État après quinze lots** : **A64 et A65 corrigées — 75 anomalies corrigées sur 89**, 1 close sans objet. Restent 13 : A66, A67, A69, A74 (partielle), A12, A16, A27, A43, A44, A54, A57, A59, A89.
+
+## 29. LOT 16 — DIRECTIVE DU CLASSEUR DE SUIVI (colonne H, ligne 2)
+
+Le classeur `www.comparateurpro.fr/site-assurances` (onglet *Suivi*) porte 111 URLs qui correspondent une à une aux 111 pages du dépôt : la colonne E donne les URLs, la colonne G la validation, la colonne H les commentaires directifs. **Un seul commentaire existe**, sur la ligne de l'accueil :
+
+> « faire en sorte que le menu du haut soit une ligne figée toujours accessible et visible avec un CTA "Devis" sur cette page mettre des encadrés avec peu de texte et renvoyant chacun à une page de niveau 2 du site cf https://www.allianz.fr/assurances-professionnels-entreprises.html »
+
+### 29.1 Ce qui a été appliqué
+
+| Directive | Mise en œuvre |
+|---|---|
+| En-tête « ligne figée » | `.site-header` passe de `position: relative` à **`position: sticky; top: 0`**, avec un filet de séparation (`border-bottom`) pour rester lisible au-dessus du contenu. Ajout de `scroll-margin-top: 6.5rem` sur les ancres : une cible de lien ne se cache plus sous l'en-tête collant. |
+| CTA « Devis » | Les **111 pages** portent le même en-tête ; les CTA d'en-tête hétérogènes (« Demander des devis », « Consulter les parcours disponibles », profondeurs de liens différentes) sont normalisés en **« Devis »**, avec `aria-label="Demander des devis"` pour conserver un nom accessible complet (WCAG 2.5.3). Les URLs de destination ne changent pas. |
+| Encadrés courts vers le niveau 2 | Les trois encadrés de la section « Vos responsabilités. Vos locaux. Vos équipes. » sont ramenés à une ligne chacun (12, 7 et 8 mots au lieu de 18, 17 et 20), et pointent déjà vers les pages de **niveau 2** du classeur : `/assurances/activite-professionnelle`, `/assurances/protection-sociale`, `/assurances/epargne-retraite`. |
+
+### 29.2 Contrôles
+- Structure HTML de l'accueil équilibrée : `section` 8/8, `ul` 33/33, `li` 130/130, `p` 44/44.
+- **0 bloc JSON-LD invalide**, aucune URL modifiée, aucune information supprimée.
+- 111 fichiers touchés (en-tête), 1 fichier pour les textes, 1 feuille de style (règle d'en-tête et d'ancrage seulement).
+
+### 29.3 Retour au classeur
+La cellule G2 (validation) passe de « À corriger » à « **À valider** » : la correction est faite, la validation reste à Marie. La cellule H2 conserve **le commentaire d'origine intact**, suivi d'une ligne de traitement datée.
