@@ -156,6 +156,9 @@ h3 {
 }
 
 .breadcrumb-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
   color: inherit;
   text-decoration-color: transparent;
   text-underline-offset: 0.18em;
