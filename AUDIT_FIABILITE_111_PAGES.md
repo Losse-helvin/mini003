@@ -3647,3 +3647,26 @@ Le seuil du dossier : image pleine à gauche, panneau de papier à droite, filet
 
 ### 31.6 Fichier touché
 `style.css` seul (couche ajoutée en fin de feuille, ≈ 1 000 lignes, responsive 1080/900/820/700/420, `@media print`). **Aucun texte éditorial et aucune URL modifiés.**
+
+## 32. LOT 19 — CORRECTION DES CHEVAUCHEMENTS ET FINITIONS (colonne O)
+
+Retour de relecture sur trois captures : un filet d'or qui mordait le texte d'introduction, un en-tête de tableau posé sur la première ligne, un encadré collé au bouton. Passe de correction **CSS seule**, plus une remise à plat du rythme des pages métier.
+
+### 32.1 Ce qui était cassé, et pourquoi
+| Symptôme | Cause | Correction |
+|---|---|---|
+| Le filet d'or sous le `h1` traversait le chapô | le pseudo-élément était placé **sous** la boîte du titre (`bottom: -0.3em`) alors que le chapô n'avait que 21 px de marge | filet ramené **dans** le rembourrage du titre (`padding-bottom: 0.55em`, filet à `0.26em`), chapô à `clamp(1.35rem, 2.2vw, 1.9rem)` |
+| L'en-tête noir du tableau recouvrait la première ligne (« Préparation ») | `thead th { position: sticky; top: 4.5rem }` : dans un conteneur `overflow: auto`, le `top` se mesure **par rapport au conteneur**, pas à la fenêtre — les cellules étaient décalées de 72 px vers le bas | en-tête **statique**, fond d'encre conservé, filets et survol ajoutés |
+| L'encadré « À retenir » touchait le bouton | aucune marge entre deux frères, et l'encadré était centré (`margin-inline: auto`) alors que la liste démarrait au bord de colonne | marge `1.9rem`, `margin-inline: 0` sur tous les enfants de section (liste, encadré, tableau, visuel, bouton) |
+| Les sections apparaissaient à demi effacées | animation d'apparition au défilement (`reveal-pending`, opacité 0 → 1) | apparition **supprimée** : le contenu est rendu d'emblée, sans transition |
+| Les pages métier laissaient une colonne vide à droite | elles étaient restées en flux simple (titre puis contenu plafonné à 74 caractères) | elles rejoignent la grille **sommaire collant + contenu** des autres familles |
+
+### 32.2 Finitions
+- Légendes d'images : bande de papier assumée (rembourrage interne), au lieu d'un texte collé au cadre.
+- Encadrés : une seule famille visuelle — le bloc d'encre bordé d'or, y compris `editorial-validation-note` (avec variante imprimable).
+- Numéro d'or resserré contre son titre (`0.55rem`).
+- Alternance très légère des travées (papier / papier clair) sur les familles à deux colonnes, pour donner un rythme de chapitres.
+- En-tête mobile : hauteur ramenée à 154 px (marque + devis sur une ligne, menu sur deux).
+
+### 32.3 Mesures
+111 pages en 1440 / 1280 / 1024 / 768 / 390 px : **0 débordement horizontal, 0 texte tronqué, 0 cible tactile sous 24 px**, aucune combinaison de contraste sous 4,5:1. Fichier touché : `style.css`. Aucun texte éditorial, aucune URL.
