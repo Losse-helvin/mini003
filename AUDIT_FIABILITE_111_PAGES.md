@@ -3591,3 +3591,28 @@ La première passe avait raccourci les textes mais laissait une liste éditorial
 
 ### 29.3 Retour au classeur
 La cellule G2 (validation) passe de « À corriger » à « **À valider** » : la correction est faite, la validation reste à Marie. La cellule H2 conserve **le commentaire d'origine intact**, suivi d'une ligne de traitement datée.
+
+## 30. LOT 17 — MISE EN PAGE ET DESIGN (colonne O du classeur)
+
+La colonne O du classeur (« Mise en page et Design (=>Helvin) ») était à « En cours » sur les 111 lignes, sans commentaire associé (colonne Q vide). Passe de contrôle et de correction sur la mise en page des 111 pages.
+
+### 30.1 Contrôle automatisé (111 pages)
+| Contrôle | Résultat |
+|---|---|
+| `lang="fr"`, `viewport` avec `width=device-width` | 111/111 |
+| Un seul `h1` par page, hiérarchie de titres sans saut | 111/111 |
+| `alt` sur toutes les images ; `width`/`height` renseignés | 0 image sans `alt`, 0 page sans dimensions |
+| `title` (20–75 car.) et meta description (80–200 car.) | 111/111 |
+| `rel="canonical"`, lien d'évasion, en-tête et pied de page | 111/111 |
+| Ressources et liens internes résolus (CSS, JS, images, cibles) | 0 cible manquante |
+| Identifiants dupliqués | 0 |
+
+### 30.2 Rendu réel (Chromium, 1280 px et 390 px, 222 mesures)
+- **Débordement horizontal : 2 pages avant correction, 0 après.** `/informations/` débordait de 78 px sur mobile, `/metiers/btp/` de 3 px : la cause était un tableau nu, plus large que l'écran.
+- **29 tableaux sur 29 pages** étaient écrits `<table class="rich-table">` sans l'enveloppe `.rich-table-wrap` que la feuille de style attend : ils s'affichaient donc **sans habillage** (ni bandeau d'en-tête, ni filets, ni padding) et ne défilaient pas. Chacun est enveloppé ; l'habillage du site s'applique et le tableau défile horizontalement sur mobile au lieu de pousser la page.
+- **Cibles tactiles : 110 pages** avaient un lien de fil d'Ariane haut de 18 px, sous le minimum de 24 px (WCAG 2.5.8). Les liens du fil d'Ariane passent à 24 px (`inline-flex`, `min-height`), sans décaler la mise en page.
+- Contenu tronqué (texte coupé par `overflow: hidden`) : 0. Texte principal : 13,12 px minimum, conforme.
+- Contraste du texte sur son fond : aucune combinaison sous 4,5:1 sur la page la plus dense en tableaux.
+
+### 30.3 Fichiers touchés
+`style.css` (fil d'Ariane) + 29 `index.html` (enveloppe des tableaux), soit **30 fichiers, aucun texte modifié, aucune URL changée**.
