@@ -3616,3 +3616,34 @@ La colonne O du classeur (« Mise en page et Design (=>Helvin) ») était à « 
 
 ### 30.3 Fichiers touchés
 `style.css` (fil d'Ariane) + 29 `index.html` (enveloppe des tableaux), soit **30 fichiers, aucun texte modifié, aucune URL changée**.
+
+## 31. LOT 18 — DIRECTION ARTISTIQUE « L'ENCRE ET L'OR » (colonne O du classeur)
+
+La colonne O demandait un design premium propre au site, et non une correction mécanique. Le parti pris : **l'encre et l'or** — un papier chaud, une encre végétale presque noire, un or mat employé comme un filet de imprimeur, jamais comme un dégradé. La refonte est **exclusivement CSS** (`style.css`) : aucun texte éditorial, aucune URL, aucun balisage modifié.
+
+### 31.1 Système
+| Élément | Choix |
+|---|---|
+| Palette | encre `#10140f`, encre de bandeau `#12160f`, papier `#f7f3e9`, papier clair `#fdfbf4`, sable `#efe7d6`, filet `#ded5c1`, or d'aplat `#ebc65f`, or d'écriture `#7d5f10` (5,4:1 sur papier), sauge `#46564f` |
+| Typographie | Jost pour les titres (`font-weight: 460`, `letter-spacing: -0.028em`, `h1` en `clamp(2.5rem, 4.2vw, 3.9rem)`), Instrument Sans pour le texte (1,015 rem / 1,7), colonnes de lecture plafonnées à 66–68 caractères |
+| Étiquettes | petites capitales d'or précédées d'un carré d'or : une seule signature répétée, pas un composant de plus |
+| Numérotation | chaque `h2` de dossier reçoit un numéro d'or (`counter(dossier, decimal-leading-zero)`) ; l'accueil numérote ses quatre chapitres |
+
+### 31.2 Une ouverture par famille de page
+Quatre humeurs, une seule grille : `product` ouvre sur papier sable (texte à gauche, image à droite) ; `trade` sur un **bandeau d'encre** avec image bordée d'or et appel à l'action or ; `universe` et `guide` sur papier clair, la lecture d'abord ; `place` et `journey` sur papier. Le titre d'ouverture est souligné d'un filet d'or court, comme une signature.
+
+### 31.3 Corps éditorial
+Figures numérotées séparées par des filets ; grille à deux colonnes (sommaire collant de 21 rem + contenu) pour les familles documentaires, colonne unique centrée de 56 rem avec lettrine pour les guides, bandes de sable alternées pour les métiers ; listes à puces carrées d'or et filets intercalaires ; étapes en numéros d'or de 3,4 rem ; tableaux à en-tête d'encre collant ; FAQ en accordéon `+ / –` or ; encadré « À retenir » en encre bordée d'or ; cartes de renvoi traitées en index (filet supérieur, flèche), pas en cartes empilées.
+
+### 31.4 Accueil
+Le seuil du dossier : image pleine à gauche, panneau de papier à droite, filet d'or sous le titre ; les trois grands sujets deviennent des encadrés numérotés d'or (01–03) ; la travée « Que cherchez-vous à protéger ? » passe en bande d'encre bordée d'or, ses trois entrées en ligne de sommaire ; les quatre chapitres éditoriaux adoptent la grille sommaire/contenu avec numéro d'or, sources alignées sous un filet.
+
+### 31.5 Mesures (Chromium, 111 pages)
+- Débordement horizontal : **0 page** en 1440, 1280, 1024, 768 et 390 px.
+- Cibles tactiles sous 24 px : **0** ; contenu tronqué : **0**.
+- Contraste du texte : **aucune combinaison sous 4,5:1** sur six pages représentatives (accueil, `rc-pro`, `btp`, FAQ, mentions légales, devis) ; l'or d'écriture a été assombri de `#b98f22` à `#7d5f10` pour cette raison.
+- Un seul `h1` par page, fil d'Ariane à 24 px, menu méga conservé : contrôles du lot 17 toujours au vert.
+- En-tête mobile : marque et bouton « Devis » sur la même ligne, menu sur deux lignes (hauteur ramenée de 215 à 165 px).
+
+### 31.6 Fichier touché
+`style.css` seul (couche ajoutée en fin de feuille, ≈ 1 000 lignes, responsive 1080/900/820/700/420, `@media print`). **Aucun texte éditorial et aucune URL modifiés.**
